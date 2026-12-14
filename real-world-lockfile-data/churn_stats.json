@@ -1,0 +1,4241 @@
+[
+  {
+    "repo": "voidzero-dev/vite-task",
+    "branch": "main",
+    "lockfile": "pnpm-lock.yaml",
+    "window_commits": 300,
+    "span_days": 147.01,
+    "lock_commits": 68,
+    "lock_churn_pct": 22.67,
+    "bot_lock_commits": 52,
+    "human_lock_commits": 16,
+    "bot_share_pct": 76.5,
+    "lock_commits_per_week": 3.24,
+    "median_commit_gap": 3,
+    "median_hour_gap": 41.5,
+    "eligible_merged_prs": 78,
+    "prs_straddling_lock_commit": 36,
+    "pr_straddle_pct": 46.2,
+    "median_pr_lifetime_hr": 3.0,
+    "open_prs_sampled": 52,
+    "open_prs_older_than_latest_lock": 51,
+    "open_prs_stale_pct": 98.1,
+    "lock_shas": [
+      {
+        "sha": "4dea13d988989d6d537b7cc442a5ee2237b61e81",
+        "parent": "b8a6ddeb153acbfdd85f90eb0ceed60c6b823696",
+        "date": "2026-12-02T02:20:02Z",
+        "msg": "chore(deps): update dependency oxlint to v1.96.0 (#1042)",
+        "bot": true
+      },
+      {
+        "sha": "d534b2ad5fb092b0770f8dd7d7a51e749cea501d",
+        "parent": "aa62e91d4ffbf86e344c168ca033cbf5a84d4644",
+        "date": "2026-11-29T22:52:18Z",
+        "msg": "chore(deps): update dependency @tsconfig/strictest to v2.0.9 (#1000)",
+        "bot": true
+      },
+      {
+        "sha": "aa62e91d4ffbf86e344c168ca033cbf5a84d4644",
+        "parent": "8b158fe8237b6fc6a6c17733d4717b13815918e0",
+        "date": "2026-11-29T22:40:30Z",
+        "msg": "chore(deps): update @voidzero-dev/vite-plus-remote-cache-cloudflare digest to 89ee860 (#1035)",
+        "bot": true
+      },
+      {
+        "sha": "8b158fe8237b6fc6a6c17733d4717b13815918e0",
+        "parent": "1f989a7785592939f3c458558242a20c3879b46f",
+        "date": "2026-11-27T17:17:15Z",
+        "msg": "chore(deps): update dependency oxlint-tsgolint to v7.0.2009 (#1033)",
+        "bot": true
+      },
+      {
+        "sha": "1f989a7785592939f3c458558242a20c3879b46f",
+        "parent": "2bd878a9941bad5e9c66e44f74ec957253bfa99b",
+        "date": "2026-11-26T15:53:59Z",
+        "msg": "chore(deps): update oxc apps (#1013)",
+        "bot": true
+      },
+      {
+        "sha": "38e15a5f79b4c2dd667acce167385b27e6b225ea",
+        "parent": "3021d7a3be4ff7cbf16f7b7ec572c6c0f62dfdf4",
+        "date": "2026-11-24T05:16:47Z",
+        "msg": "chore(deps): update dependency oxlint to v1.95.0 (#1012)",
+        "bot": true
+      },
+      {
+        "sha": "3021d7a3be4ff7cbf16f7b7ec572c6c0f62dfdf4",
+        "parent": "36fabfc2c5900643d800cd7a3b9124d2f639a2aa",
+        "date": "2026-11-23T01:04:47Z",
+        "msg": "chore(deps): update @voidzero-dev/vite-plus-remote-cache-cloudflare digest to b0c6302 (#979)",
+        "bot": true
+      },
+      {
+        "sha": "36fabfc2c5900643d800cd7a3b9124d2f639a2aa",
+        "parent": "6a23096aa2f04eb59225c6467b15c2965ee6ae33",
+        "date": "2026-11-22T23:10:05Z",
+        "msg": "chore(deps): update dependency oxlint-tsgolint to v7.0.2008 (#1011)",
+        "bot": true
+      },
+      {
+        "sha": "f6ea9d7d63029939e61b4f34c2fa66679aaa2748",
+        "parent": "2011a0b9decc8ac330b2415d6dba6f3e0749721d",
+        "date": "2026-11-18T04:28:03Z",
+        "msg": "chore(deps): update dependency oxlint to v1.94.0 (#1002)",
+        "bot": true
+      },
+      {
+        "sha": "2011a0b9decc8ac330b2415d6dba6f3e0749721d",
+        "parent": "bd11071c9b80ae8b50f658f39cc1e42afbdc73f5",
+        "date": "2026-11-14T04:27:59Z",
+        "msg": "chore(deps): update dependency oxlint-tsgolint to v7.0.2007 (#998)",
+        "bot": true
+      },
+      {
+        "sha": "95d8da2fc1f06cfe8d176b30b608ed540efab066",
+        "parent": "dc849637a964052e8ab251347e13b10a4d67ac7b",
+        "date": "2026-11-10T18:11:43Z",
+        "msg": "chore(deps): update dependency oxlint to v1.93.0 (#989)",
+        "bot": true
+      },
+      {
+        "sha": "ff8a2c4b40f530f0007a00eb09c2120d0fa20751",
+        "parent": "8130debf28f8cb048a972b3de3b163abeed3e5ab",
+        "date": "2026-11-08T20:36:08Z",
+        "msg": "chore(deps): update @voidzero-dev/vite-plus-remote-cache-cloudflare digest to 2f0c821 (#978)",
+        "bot": true
+      },
+      {
+        "sha": "f863da7b7c3a386abd9e980063192abf0ee7e0e5",
+        "parent": "4183f8001b3f6fb124187c05edc697e7eb466c96",
+        "date": "2026-11-07T12:45:56Z",
+        "msg": "chore(deps): update dependency oxlint to v1.92.0 (#972)",
+        "bot": true
+      },
+      {
+        "sha": "4183f8001b3f6fb124187c05edc697e7eb466c96",
+        "parent": "ae97061661b1bd7e41d02775069f69818ee7cc16",
+        "date": "2026-11-07T12:10:56Z",
+        "msg": "chore(deps): pin remote cache backend to its latest main (#971)",
+        "bot": true
+      },
+      {
+        "sha": "b53a70a7d726469f54e9e7b6ae4ed8fa5b1f43bc",
+        "parent": "e28b7890052dd666026031dee22fb1637df6ca4e",
+        "date": "2026-11-07T11:14:50Z",
+        "msg": "feat(cache): read several remote cache entries per key (#955)",
+        "bot": false
+      },
+      {
+        "sha": "e28b7890052dd666026031dee22fb1637df6ca4e",
+        "parent": "8b70f11b7c3b48f69569ec004769c690e28ebd30",
+        "date": "2026-11-07T11:14:49Z",
+        "msg": "test(cache): run the remote cache e2e tests against the Cloudflare Worker (#811)",
+        "bot": false
+      },
+      {
+        "sha": "a4958bfae2db283b12d0380fb4f6e36c4a5d8744",
+        "parent": "4a77f65bcd2bab1d486193965b559b660e20fe26",
+        "date": "2026-11-07T11:14:47Z",
+        "msg": "test(cache): give each remote cache e2e case a long-lived backend (#807)",
+        "bot": false
+      },
+      {
+        "sha": "4a77f65bcd2bab1d486193965b559b660e20fe26",
+        "parent": "b3e731029c31312410c951b84da2d8e6cc8e43af",
+        "date": "2026-11-06T20:29:58Z",
+        "msg": "chore(deps): update oxc apps (#953)",
+        "bot": true
+      },
+      {
+        "sha": "0b37399f1c449b8d8229ad59e0e73aa7a5af78eb",
+        "parent": "cad03260ae911a0586549fba0ceda88c940d43ec",
+        "date": "2026-11-05T12:05:20Z",
+        "msg": "chore: follow up on rebuildable inputs (#946)",
+        "bot": false
+      },
+      {
+        "sha": "4aa6b1fc279d3315c794cde883d550b6edd2d8a6",
+        "parent": "51d9977ab04faf3a2b77e05bcacadef91de2e69c",
+        "date": "2026-11-05T10:43:47Z",
+        "msg": "feat(cache): let a hit rebuild empty folders the task made (#917)",
+        "bot": false
+      },
+      {
+        "sha": "0591b138b8dce5412b38c27923a6a5632db574bd",
+        "parent": "6570fdc19b89fa7d768d3b8746fa960d3f4e61c5",
+        "date": "2026-11-05T10:43:45Z",
+        "msg": "feat(cache): let a hit rebuild folders that hold only the task's outputs (#914)",
+        "bot": false
+      },
+      {
+        "sha": "c4b2aacf486602643fd40b10cd894d21e0f5bc5f",
+        "parent": "c6c91f96be985b95585ab83be4130f9da5aa0687",
+        "date": "2026-11-04T23:55:03Z",
+        "msg": "chore(deps): update dependency oxlint to v1.91.0 (#935)",
+        "bot": true
+      },
+      {
+        "sha": "e1ae00aa854451b9e4ce46e81a1913fb37f41dfe",
+        "parent": "40cb9cac46bddbf8aa5ce5373df1a6a1980acc38",
+        "date": "2026-10-30T01:32:39Z",
+        "msg": "fix(cache): restore symlinks in task outputs as links (#885)",
+        "bot": false
+      },
+      {
+        "sha": "40cb9cac46bddbf8aa5ce5373df1a6a1980acc38",
+        "parent": "321fabb85cdaa984b8fc1cb70697dfefef8e72c3",
+        "date": "2026-10-28T11:13:24Z",
+        "msg": "chore(deps): update dependency oxlint to v1.90.0 (#899)",
+        "bot": true
+      },
+      {
+        "sha": "0346c268c75f7ffd4dd83e2137ee331754a17844",
+        "parent": "9b7dd80be27d1927f9ed849639a0e52e7e13344b",
+        "date": "2026-10-24T06:33:44Z",
+        "msg": "chore(deps): update dependency oxlint-tsgolint to v7.0.2005 (#880)",
+        "bot": true
+      },
+      {
+        "sha": "66c51c72f5a3a3bf354a66f0f7759e62d4232cb0",
+        "parent": "8db455ef9c2b1c7b33cf70d8ba370c1f2c49d4c9",
+        "date": "2026-10-21T00:56:53Z",
+        "msg": "chore(deps): update dependency oxlint to v1.89.0 (#870)",
+        "bot": true
+      },
+      {
+        "sha": "b182c9be70caa69332ed59f51590d258b7de6768",
+        "parent": "8f29881aa45bf55235a21f5993f141c5d19b3cda",
+        "date": "2026-10-14T23:24:09Z",
+        "msg": "chore(deps): update oxc apps (#852)",
+        "bot": true
+      },
+      {
+        "sha": "4a0f130ff367070f8fe5231d3e0d8862be05c208",
+        "parent": "55d0cc1f57b47671363885f98401c236d1afa63c",
+        "date": "2026-10-12T07:23:56Z",
+        "msg": "test(cache): run the remote cache e2e tests on Windows (#841)",
+        "bot": false
+      },
+      {
+        "sha": "2d7180402267e9dd5f95e5a410bc9834036bff11",
+        "parent": "43b1c50731ebe0b93df1e4d83e09daa8d7816302",
+        "date": "2026-10-12T06:51:33Z",
+        "msg": "fix(fspy): keep the main executable at dyld image index 0 on macOS (#840)",
+        "bot": false
+      },
+      {
+        "sha": "43b1c50731ebe0b93df1e4d83e09daa8d7816302",
+        "parent": "d7bde1af20b5f48dc0ed99c6e84524efa2cd0f7b",
+        "date": "2026-10-12T06:31:08Z",
+        "msg": "fix(cache): stop tracking pnpm's workspace state files (#825)",
+        "bot": false
+      },
+      {
+        "sha": "ef34c34011fcded26872a093150c869f39d596e0",
+        "parent": "5fc094118269fd16ec5bb0facf659ae72e63b349",
+        "date": "2026-10-12T02:08:42Z",
+        "msg": "chore(deps): update dependency oxlint-tsgolint to v7.0.2004 (#831)",
+        "bot": true
+      },
+      {
+        "sha": "555a125efe60bc8f0d37e30c8dfeeca8256ac54e",
+        "parent": "634ee5228349b13e0945e422f345b23346ed9927",
+        "date": "2026-10-07T22:47:24Z",
+        "msg": "chore(deps): update oxc apps (#814)",
+        "bot": true
+      },
+      {
+        "sha": "634ee5228349b13e0945e422f345b23346ed9927",
+        "parent": "16511510ddd1863717e76d414c547d66c27b7c4a",
+        "date": "2026-10-07T16:37:12Z",
+        "msg": "chore(deps): update vite+ to v1.1.0 (#819)",
+        "bot": true
+      },
+      {
+        "sha": "e96a0501c4330e2d6c7385916480bef3d8e83432",
+        "parent": "c7091b4bf464392b734f4bc0da3454844587c886",
+        "date": "2026-10-05T01:01:42Z",
+        "msg": "chore(deps): update npm packages (#802)",
+        "bot": true
+      },
+      {
+        "sha": "e604d2fb8f3fa7e128f0bdad4bdc9d1151757944",
+        "parent": "c3d07b10fa8e1310ae9ebea2af48116584798c70",
+        "date": "2026-10-01T21:27:33Z",
+        "msg": "chore(deps): update vite+ (major) (#710)",
+        "bot": true
+      },
+      {
+        "sha": "c3d07b10fa8e1310ae9ebea2af48116584798c70",
+        "parent": "dd7b3165e2604459da62ae230084b8493c080133",
+        "date": "2026-10-01T16:52:44Z",
+        "msg": "chore(deps): update oxc apps (#776)",
+        "bot": true
+      },
+      {
+        "sha": "7eedc25295a4ea5dd71cec0391c9b036dda5b239",
+        "parent": "f4d6067df83884ee265c362073ba7e7bb802cc8d",
+        "date": "2026-09-27T16:44:18Z",
+        "msg": "chore(deps): update npm packages (#737)",
+        "bot": true
+      },
+      {
+        "sha": "a0f06f8f4b4cc1dda77fb5ccb60127664e1c5ccf",
+        "parent": "8dd41bc8d8130b0d298b2e9d6bb5ef7840755c89",
+        "date": "2026-09-25T23:13:43Z",
+        "msg": "chore(deps): update dependency oxlint-tsgolint to v7.0.2003 (#760)",
+        "bot": true
+      },
+      {
+        "sha": "7d69d6577ecf6bd83deee32186de59918a712873",
+        "parent": "0e1decc489e167c5fe2c6f5484f73a465437180d",
+        "date": "2026-09-24T03:03:41Z",
+        "msg": "chore(deps): update oxc apps (#742)",
+        "bot": true
+      },
+      {
+        "sha": "2d1dace2e494d917ae4504d2b95b277af763f35d",
+        "parent": "fab74a4b73e131e1eb8d13ebd2007f9a586a4956",
+        "date": "2026-09-20T20:26:13Z",
+        "msg": "chore(deps): update npm packages (#721)",
+        "bot": true
+      },
+      {
+        "sha": "c878876ff6127125d4a23c92c4f0399ad332ed80",
+        "parent": "13aa80a0dac698023ce68ba16497b16e5330600b",
+        "date": "2026-09-19T10:56:31Z",
+        "msg": "chore(deps): update dependency oxlint-tsgolint to v7.0.2002 (#733)",
+        "bot": true
+      },
+      {
+        "sha": "c90dc78eb562e0379eb8a7b7998ee64222ddb704",
+        "parent": "6134c29d30d560310cdecd68a727af6398b09c11",
+        "date": "2026-09-18T06:41:45Z",
+        "msg": "chore(deps): update vite+ to v0.3.3 (#728)",
+        "bot": true
+      },
+      {
+        "sha": "6134c29d30d560310cdecd68a727af6398b09c11",
+        "parent": "0b5381f6f5f9181e9d4d191c30d4647e9b276c1d",
+        "date": "2026-09-17T05:49:12Z",
+        "msg": "test(cache): add in-memory remote cache backend (#726)",
+        "bot": false
+      },
+      {
+        "sha": "b504dac24a29c152b29db2c287ea8576c2fe07bf",
+        "parent": "4bb26d83eaedb4a4fc0c0107406f2e1754e23884",
+        "date": "2026-09-16T08:48:07Z",
+        "msg": "chore(deps): update vite+ to v0.3.2 (#723)",
+        "bot": true
+      },
+      {
+        "sha": "4bb26d83eaedb4a4fc0c0107406f2e1754e23884",
+        "parent": "c514bb265bd48416045031025047e868859380f5",
+        "date": "2026-09-16T08:34:43Z",
+        "msg": "chore(deps): update oxc apps (#722)",
+        "bot": true
+      },
+      {
+        "sha": "de9bd9c04268095610600a25f902de4ca94c1ec2",
+        "parent": "df2a6fcb86d7ed92c5294d3bf26e47dc2e52ce41",
+        "date": "2026-09-13T21:01:14Z",
+        "msg": "chore(deps): update npm packages (#707)",
+        "bot": true
+      },
+      {
+        "sha": "df2a6fcb86d7ed92c5294d3bf26e47dc2e52ce41",
+        "parent": "975af7aa3d944cf595b11fcce1947150e147b7fc",
+        "date": "2026-09-10T10:50:16Z",
+        "msg": "chore(deps): update oxc apps (#712)",
+        "bot": true
+      },
+      {
+        "sha": "975af7aa3d944cf595b11fcce1947150e147b7fc",
+        "parent": "9a1d32cfc833c46772f29c10958794b1d55e2141",
+        "date": "2026-09-10T03:55:24Z",
+        "msg": "chore(deps): update vite+ to v0.3.1 (#714)",
+        "bot": true
+      },
+      {
+        "sha": "6cd7e46a1ab50123cf8f4b5ec491e5506a65b847",
+        "parent": "669ee7e95cac75cf8a11f82815dd7f85144451fb",
+        "date": "2026-09-03T02:36:28Z",
+        "msg": "chore(deps): update oxc apps (#709)",
+        "bot": true
+      },
+      {
+        "sha": "669ee7e95cac75cf8a11f82815dd7f85144451fb",
+        "parent": "1c03aa0ac96b81a7961649e218809729541ab766",
+        "date": "2026-09-01T11:47:41Z",
+        "msg": "chore(deps): update oxc apps (#574)",
+        "bot": true
+      },
+      {
+        "sha": "12204e4672c0a3f88cb015c4d3f1ce05afa14f89",
+        "parent": "44186c84706f3ab6b9c67d2d45eacd621037af84",
+        "date": "2026-08-30T22:14:04Z",
+        "msg": "chore(deps): update npm packages (#621)",
+        "bot": true
+      },
+      {
+        "sha": "44186c84706f3ab6b9c67d2d45eacd621037af84",
+        "parent": "3f1dab8c2eea7de769c707edf75e00096b281b77",
+        "date": "2026-08-25T14:09:42Z",
+        "msg": "chore(deps): update vite+ (#686)",
+        "bot": true
+      },
+      {
+        "sha": "a8bf86a0300909e530b79dc11b810a7265f8003c",
+        "parent": "76e5de32efcb6236aaf5089328b6554d9b85ef79",
+        "date": "2026-08-12T16:27:08Z",
+        "msg": "chore(deps): update vite+ to v0.2.9 (#654)",
+        "bot": true
+      },
+      {
+        "sha": "76e5de32efcb6236aaf5089328b6554d9b85ef79",
+        "parent": "e123f98fd569ca22ef993aa40e122ebf05039d95",
+        "date": "2026-08-12T09:01:41Z",
+        "msg": "test(e2e): cover TypeScript 7 auto inputs (#652)",
+        "bot": false
+      },
+      {
+        "sha": "99c0637cb9c872da5ca1c89f22e013c4d6c2ba88",
+        "parent": "d068d4428c65144db1909ea77909211bb1ab35e0",
+        "date": "2026-08-10T08:42:26Z",
+        "msg": "chore(deps): update vite+ to v0.2.8 (#593)",
+        "bot": true
+      },
+      {
+        "sha": "a1a90f2ec219ba778c915dbcb43781dd4edd76e1",
+        "parent": "6b90debe4051eeef3bcb05f8c8975e93dfc9b8bc",
+        "date": "2026-08-02T21:16:46Z",
+        "msg": "chore(deps): update npm packages (#584)",
+        "bot": true
+      },
+      {
+        "sha": "6b90debe4051eeef3bcb05f8c8975e93dfc9b8bc",
+        "parent": "7b44c42e4e0ff3d99c06a4a28af9c9881e152ba2",
+        "date": "2026-07-31T14:38:41Z",
+        "msg": "chore(deps): update dependency vite-plus to v0.2.7 (#580)",
+        "bot": true
+      },
+      {
+        "sha": "2b94e165f18bd129a6d2ec0de640170aaf1e930b",
+        "parent": "5c1d02c750ac21c6f4cf0528062590a145e87fd1",
+        "date": "2026-07-26T22:15:41Z",
+        "msg": "chore(deps): update npm packages (#572)",
+        "bot": true
+      },
+      {
+        "sha": "e7c057cbb164fd106492a878953f5e9d3b4bc7df",
+        "parent": "ea5ce860254e0987ebee5883abe8b34999b9a7ae",
+        "date": "2026-07-23T16:00:27Z",
+        "msg": "test(e2e): cover fspy in agent sandboxes (#564)",
+        "bot": false
+      },
+      {
+        "sha": "ea5ce860254e0987ebee5883abe8b34999b9a7ae",
+        "parent": "9a104c1c66b4a97f829436a0b394f8c469b788ec",
+        "date": "2026-07-23T15:48:53Z",
+        "msg": "chore(deps): update dependency oxlint-tsgolint to v7 (#558)",
+        "bot": true
+      },
+      {
+        "sha": "9a104c1c66b4a97f829436a0b394f8c469b788ec",
+        "parent": "a1bbc882908eee47587f3e43cd4d83ebeccbec6c",
+        "date": "2026-07-23T15:40:58Z",
+        "msg": "chore(deps): update oxc apps (#513)",
+        "bot": true
+      },
+      {
+        "sha": "639da68e7c681ddbda9fe9dbe2c485dc147b183f",
+        "parent": "85d4e734c64c96c2ce60e734b3e202b5add53696",
+        "date": "2026-07-23T13:00:53Z",
+        "msg": "chore(deps): update dependency vite-plus to v0.2.6 (#559)",
+        "bot": true
+      },
+      {
+        "sha": "aa2ef9621e80dc850530604e11a08f5bd6410044",
+        "parent": "526f384d54f7a15759da49e8fea2510c379639b2",
+        "date": "2026-07-19T20:57:22Z",
+        "msg": "chore(deps): update npm packages (#549)",
+        "bot": true
+      },
+      {
+        "sha": "526f384d54f7a15759da49e8fea2510c379639b2",
+        "parent": "4003f65a3e5e3d957ff81b157e85e6ee41cc59fc",
+        "date": "2026-07-17T16:03:52Z",
+        "msg": "chore(deps): update dependency vite-plus to v0.2.5 (#546)",
+        "bot": true
+      },
+      {
+        "sha": "4003f65a3e5e3d957ff81b157e85e6ee41cc59fc",
+        "parent": "2ba033c3bbf764015e4512414dcef5960dfacc48",
+        "date": "2026-07-13T05:00:26Z",
+        "msg": "fix(fspy): track Bun file accesses on macOS (#542)",
+        "bot": false
+      },
+      {
+        "sha": "2ba033c3bbf764015e4512414dcef5960dfacc48",
+        "parent": "c844cf0a3f91279df42eaa0298c4a049672f73b4",
+        "date": "2026-07-13T04:54:19Z",
+        "msg": "test(fspy): run node fs tests with Deno (#541)",
+        "bot": false
+      },
+      {
+        "sha": "56a73d6d0faf2860caf7daaa82f8315d0b86e813",
+        "parent": "bee8aa002f4e8507e16f73c83154990327cb1770",
+        "date": "2026-07-11T03:42:59Z",
+        "msg": "test(e2e): cover Vitest browser caching (#537)",
+        "bot": false
+      },
+      {
+        "sha": "cda404d1f12cb9fa4a73f93bd863a636ebc4dcd9",
+        "parent": "ef49b4ac8f5ade478f66083aafed94cb7bab4913",
+        "date": "2026-07-08T10:28:12Z",
+        "msg": "chore(deps): update dependency vite-plus to v0.2.4 (#514)",
+        "bot": true
+      }
+    ]
+  },
+  {
+    "repo": "voidzero-dev/vite-plus",
+    "branch": "main",
+    "lockfile": "pnpm-lock.yaml",
+    "window_commits": 300,
+    "span_days": 43.45,
+    "lock_commits": 36,
+    "lock_churn_pct": 12.0,
+    "bot_lock_commits": 26,
+    "human_lock_commits": 10,
+    "bot_share_pct": 72.2,
+    "lock_commits_per_week": 5.8,
+    "median_commit_gap": 6,
+    "median_hour_gap": 20.6,
+    "eligible_merged_prs": 72,
+    "prs_straddling_lock_commit": 45,
+    "pr_straddle_pct": 62.5,
+    "median_pr_lifetime_hr": 9.5,
+    "open_prs_sampled": 62,
+    "open_prs_older_than_latest_lock": 49,
+    "open_prs_stale_pct": 79.0,
+    "lock_shas": [
+      {
+        "sha": "a4b1552287cd5e9c45e59a130b005f44bc6a53da",
+        "parent": "32737c48683bc07f6b499ea5a9fa3e06f392daf4",
+        "date": "2026-12-02T14:51:48Z",
+        "msg": "revert(deps): restore Vite 8.4.0 (#3654)",
+        "bot": false
+      },
+      {
+        "sha": "d775e4630e6d1fbe79977ccd962a792370d063a3",
+        "parent": "e8597163af1a32acbebd0344add44491853495b9",
+        "date": "2026-12-02T11:38:17Z",
+        "msg": "feat(deps): upgrade Vite to 8.4.1 (#3651)",
+        "bot": false
+      },
+      {
+        "sha": "e8597163af1a32acbebd0344add44491853495b9",
+        "parent": "1e971fd6c54683e83b05b474f7bc306e3c35bafa",
+        "date": "2026-12-02T11:38:17Z",
+        "msg": "fix(pack): respect outExtensions in declaration-only builds (#3648)",
+        "bot": false
+      },
+      {
+        "sha": "34e4c725eb36faf768f032d7d7ce2618bce937b1",
+        "parent": "ccd37c3ebe052c54ded69faafa66d58d3001b752",
+        "date": "2026-12-01T18:18:32Z",
+        "msg": "feat(deps): upgrade upstream dependencies (#3633)",
+        "bot": true
+      },
+      {
+        "sha": "a7d0ea63bc19674e98f170e9b51560e385bf4088",
+        "parent": "ff3b70ba6479e068919af1307f3826c468940bdf",
+        "date": "2026-12-01T15:00:35Z",
+        "msg": "feat(deps): upgrade to Vite 8.4, Rolldown 1.3, and tsdown 0.23.7 (#3511)",
+        "bot": false
+      },
+      {
+        "sha": "08d98e2e041457dc27fe0ba0c44296daceae5290",
+        "parent": "ea0a2d883fc478419c4b492d24f0478a7db4d643",
+        "date": "2026-11-25T06:22:35Z",
+        "msg": "feat(create): use Cloudflare\u2019s Oxlint preset in new monorepos (#3539)",
+        "bot": false
+      },
+      {
+        "sha": "a9b17ec40780022213d6fe7bfe212505fefa91bc",
+        "parent": "ec75224968636c1ca84ce408b7dba4a6a204df47",
+        "date": "2026-11-24T08:44:08Z",
+        "msg": "chore(lint): adopt the Cloudflare Oxlint preset (#3562)",
+        "bot": false
+      },
+      {
+        "sha": "ec75224968636c1ca84ce408b7dba4a6a204df47",
+        "parent": "36bd4819a784b70f1a60821d841f28b32575a573",
+        "date": "2026-11-24T06:49:14Z",
+        "msg": "feat(deps): upgrade upstream dependencies (#3559)",
+        "bot": true
+      },
+      {
+        "sha": "7dbec2e86211278d283555f0f4acc848e1be0f89",
+        "parent": "286f320062834ad43a953fbf7ccd41840c0406b8",
+        "date": "2026-11-23T05:35:11Z",
+        "msg": "chore(deps): update lint-staged to 17.6.2 (#3546)",
+        "bot": true
+      },
+      {
+        "sha": "8fb324506233837e1f4b1a53c06a854edf694408",
+        "parent": "6ebb9462b714e8a91e2759f7625ff7c0c46acdcb",
+        "date": "2026-11-22T05:02:48Z",
+        "msg": "chore(lint): remove the legacy tsgolint backend (#3531)",
+        "bot": true
+      },
+      {
+        "sha": "998241bb2364a3aab0eacc951f933833b4b7569e",
+        "parent": "39fb4e5391fa01527a53fd318bcea85340621196",
+        "date": "2026-11-21T05:52:39Z",
+        "msg": "feat(deps): upgrade upstream dependencies (#3513)",
+        "bot": true
+      },
+      {
+        "sha": "2229a83a36aeb3a8282b726bb395f1a4db604272",
+        "parent": "2fe87591458b42fb10265b877e96a84b70636725",
+        "date": "2026-11-20T09:13:19Z",
+        "msg": "feat(deps): upgrade upstream dependencies (#3502)",
+        "bot": true
+      },
+      {
+        "sha": "fd72c55b93affd7d6bdebe3852c9c770f71168f1",
+        "parent": "290b11cbbbf70940d9fdcc235fd94027495a8d63",
+        "date": "2026-11-19T05:54:12Z",
+        "msg": "feat(deps): upgrade upstream dependencies (#3490)",
+        "bot": true
+      },
+      {
+        "sha": "e8b5cc8aa6a198a0e07996e666611ccb68a60fa1",
+        "parent": "37858ea61f7e294a27a4ef10935ccdd117cd6833",
+        "date": "2026-11-17T06:43:49Z",
+        "msg": "feat(deps): upgrade upstream dependencies (#3472)",
+        "bot": true
+      },
+      {
+        "sha": "77feb44670cec438902a77233fcd34d30cbea585",
+        "parent": "60ab6e5b6e2a5d2279d4ae0320d7f9c53475a0ff",
+        "date": "2026-11-16T17:03:42Z",
+        "msg": "feat(lint): replace tsgolint with tsrs-lint (#3352)",
+        "bot": false
+      },
+      {
+        "sha": "60ab6e5b6e2a5d2279d4ae0320d7f9c53475a0ff",
+        "parent": "80f491205f2ee8917aa82216c01428d29603127f",
+        "date": "2026-11-16T15:42:04Z",
+        "msg": "feat(deps): upgrade upstream dependencies (#3470)",
+        "bot": true
+      },
+      {
+        "sha": "686234a972c97726ec232c14b3932e46a31e46d8",
+        "parent": "9e15294a99320a9fa55aa13b940430f8fc6c9151",
+        "date": "2026-11-16T02:09:06Z",
+        "msg": "feat(deps): upgrade upstream dependencies (#3463)",
+        "bot": true
+      },
+      {
+        "sha": "0dda2bc80409292ad437b0b5de9eadeea2aaa0e6",
+        "parent": "4dc066a44a7aa8d4d9ff6b50b86bbc83dc16df71",
+        "date": "2026-11-14T15:21:37Z",
+        "msg": "feat(deps): upgrade upstream dependencies (#3452)",
+        "bot": true
+      },
+      {
+        "sha": "aa69f5e6f806b3da9b98450b9ef72180e19200d0",
+        "parent": "3d1b1d3ad682061de6212a0062b1a8c583622a08",
+        "date": "2026-11-13T12:27:26Z",
+        "msg": "feat(deps): upgrade upstream dependencies (#3440)",
+        "bot": true
+      },
+      {
+        "sha": "655627b583d327f72e79e40795f4ae27af07686e",
+        "parent": "851a1e0d9bf20ffb1a9f52e465fee39c447ff7a2",
+        "date": "2026-11-12T15:51:58Z",
+        "msg": "chore(deps): update npm packages (#3392)",
+        "bot": true
+      },
+      {
+        "sha": "851a1e0d9bf20ffb1a9f52e465fee39c447ff7a2",
+        "parent": "fc32837f15cbbd164cfe88b0cfe86c6ff53f58f9",
+        "date": "2026-11-12T12:52:07Z",
+        "msg": "fix(prompts): end an interrupted spinner with the signal status (#3432)",
+        "bot": false
+      },
+      {
+        "sha": "2dd4cfe1c01c85aeccd1e1ebe82eeeb2723e4a04",
+        "parent": "5cdfe9e73ad1e1f2d2d9e82901ae14bde6fe7f6e",
+        "date": "2026-11-12T05:10:48Z",
+        "msg": "feat(deps): upgrade upstream dependencies (#3436)",
+        "bot": true
+      },
+      {
+        "sha": "ff957e8a8784413bbbac536d446874f4dabdc202",
+        "parent": "798c7a97fafe61344d8cc44c27710d50efbcb299",
+        "date": "2026-11-10T15:45:16Z",
+        "msg": "feat(deps): upgrade upstream dependencies (#3416)",
+        "bot": true
+      },
+      {
+        "sha": "8c97ad7be5009b7260b0e308ed05d8161bb887cd",
+        "parent": "1c2e34375c2237397afb16b534ea39e94f1eef8e",
+        "date": "2026-11-09T10:58:43Z",
+        "msg": "chore(deps): upgrade Vite, Rolldown, and PostCSS (#3390)",
+        "bot": true
+      },
+      {
+        "sha": "482d8e8254df32cd94ce5eb6f6059fa1feade2c5",
+        "parent": "4b4baa34f647c254afefbc0d5bc6cb32ca5059a7",
+        "date": "2026-11-08T14:55:41Z",
+        "msg": "fix(ci): allow dependency upgrades to update workflows (#3384)",
+        "bot": false
+      },
+      {
+        "sha": "a32a8cec2fab3875a182a66281867f2a8ace3c45",
+        "parent": "637dc515b213df5212f1d0ba180a77e53265b11f",
+        "date": "2026-11-04T09:12:44Z",
+        "msg": "fix(build): use the napi-cross sysroot for native Linux builds (#3349)",
+        "bot": false
+      },
+      {
+        "sha": "7034b7a44a40b5beb3c91a6b37294bb86e80fcb9",
+        "parent": "0bea91491d9972987d266bbab713e34a2b8f5387",
+        "date": "2026-11-04T02:58:16Z",
+        "msg": "feat(deps): upgrade Oxlint to 1.91.0 (#3338)",
+        "bot": true
+      },
+      {
+        "sha": "62ea11faa0392782bb125e48ba7dca434665774e",
+        "parent": "13b8fd2661237dcd5db4dd76c4b2c1cc501af4ce",
+        "date": "2026-11-03T16:03:44Z",
+        "msg": "feat(deps): upgrade upstream dependencies (#3330)",
+        "bot": true
+      },
+      {
+        "sha": "e1d4272d6a73e474266851e45a11de18b5a50a63",
+        "parent": "5deeca157469192893308d67e4019c01b74b2b2a",
+        "date": "2026-11-03T12:46:25Z",
+        "msg": "chore(deps): update dependency minimatch to v11 [security] (#3328)",
+        "bot": true
+      },
+      {
+        "sha": "5deeca157469192893308d67e4019c01b74b2b2a",
+        "parent": "94d4e6f34990ad3449a5730c35358dac2190953e",
+        "date": "2026-11-03T11:45:57Z",
+        "msg": "chore(deps): upgrade Vitest to 5.1.0 (#3206)",
+        "bot": true
+      },
+      {
+        "sha": "6ed0647c6fda436748fcac1c6fa401ca4d1c28c3",
+        "parent": "0245b40375baddab20543c8367bcf9fd3c0a2e10",
+        "date": "2026-10-29T01:03:12Z",
+        "msg": "feat(deps): upgrade upstream dependencies (#3261)",
+        "bot": true
+      },
+      {
+        "sha": "a0b138a6214a75fe4b45b931bd8223d52d0efde3",
+        "parent": "60ba76b8df7a17de71b8d8d7cba986d0959988a1",
+        "date": "2026-10-26T06:58:03Z",
+        "msg": "fix(deps): synchronize upstream requirements and remove unused dependencies (#3234)",
+        "bot": true
+      },
+      {
+        "sha": "16e876746a6240d7b7af1da3dae37e6ad24622bd",
+        "parent": "7c55137e8282f6fb2b57c45f6ef48c3941adf925",
+        "date": "2026-10-26T05:41:38Z",
+        "msg": "feat(deps): upgrade upstream dependencies (#3236)",
+        "bot": true
+      },
+      {
+        "sha": "7243578b1f833254640e80a7d3d8923e86b11320",
+        "parent": "0654be56a2ef94f25fc12461150c75b2363c8495",
+        "date": "2026-10-23T14:11:38Z",
+        "msg": "feat(deps): upgrade upstream dependencies (#3205)",
+        "bot": true
+      },
+      {
+        "sha": "2162b2858f6d1aff2688ed725068fc99143166da",
+        "parent": "f8d9da8eefa7f9228052c2e4ddc47fc0abc79167",
+        "date": "2026-10-22T00:05:41Z",
+        "msg": "feat(deps): upgrade upstream dependencies (#3175)",
+        "bot": true
+      },
+      {
+        "sha": "b84836a5d26b464aab8e4b019ea532cc87482f90",
+        "parent": "9233420a1737b124629629c805d007136058bea4",
+        "date": "2026-10-21T05:43:24Z",
+        "msg": "feat(deps): upgrade upstream dependencies (#3158)",
+        "bot": true
+      }
+    ]
+  },
+  {
+    "repo": "vitejs/vite",
+    "branch": "main",
+    "lockfile": "pnpm-lock.yaml",
+    "window_commits": 300,
+    "span_days": 69.61,
+    "lock_commits": 54,
+    "lock_churn_pct": 18.0,
+    "bot_lock_commits": 34,
+    "human_lock_commits": 20,
+    "bot_share_pct": 63.0,
+    "lock_commits_per_week": 5.43,
+    "median_commit_gap": 3,
+    "median_hour_gap": 15.9,
+    "eligible_merged_prs": 61,
+    "prs_straddling_lock_commit": 31,
+    "pr_straddle_pct": 50.8,
+    "median_pr_lifetime_hr": 15.5,
+    "open_prs_sampled": 100,
+    "open_prs_older_than_latest_lock": 98,
+    "open_prs_stale_pct": 98.0,
+    "lock_shas": [
+      {
+        "sha": "342ad0432d913909a497c5352b34434594bc6841",
+        "parent": "54307dd110ffbeb56efd1738ef6afef0184836f1",
+        "date": "2026-12-02T08:17:07Z",
+        "msg": "chore(deps): bump cross-spawn from 7.0.6 to 7.1.2 (#24270)",
+        "bot": true
+      },
+      {
+        "sha": "14c73999a67cf498c028ef169f3f5345ddb4ec6c",
+        "parent": "10889fad8973de24900212c2c487de433aa66763",
+        "date": "2026-12-01T06:50:44Z",
+        "msg": "fix(deps): update @polka/compression to 1.0.0-next.28 (#24267)",
+        "bot": true
+      },
+      {
+        "sha": "fe22a738265a85ca063572b4159a4d4b7c2c125b",
+        "parent": "6761388d0d19d2389ad13470053f1915649b833f",
+        "date": "2026-11-30T10:54:11Z",
+        "msg": "fix: fallback to non-wasm es-module-lexer if wasm simd is not available (#24234)",
+        "bot": false
+      },
+      {
+        "sha": "781d55843e9a51d324a844b66c6e485d14a9a22c",
+        "parent": "f2943ba173394d48484e5f3dadf1268489ec7624",
+        "date": "2026-11-30T06:46:25Z",
+        "msg": "fix(deps): update all non-major dependencies (#24252)",
+        "bot": true
+      },
+      {
+        "sha": "bd60bef4932adf497c477fcb208f30fbcb58dc69",
+        "parent": "7d0c054f41ba1107a1d7d9ddae23930d9d6b4f8e",
+        "date": "2026-11-30T03:50:54Z",
+        "msg": "fix(deps): update rolldown-related dependencies (#24191)",
+        "bot": true
+      },
+      {
+        "sha": "e16ca5a13d74dddd005763df9d4db9fa01c74a4d",
+        "parent": "dc058d661a71b68a56f2ee9b1f1dd8a1050ef7b6",
+        "date": "2026-11-24T09:23:12Z",
+        "msg": "chore(deps): update vue34 to vue35 (#24199)",
+        "bot": true
+      },
+      {
+        "sha": "dc058d661a71b68a56f2ee9b1f1dd8a1050ef7b6",
+        "parent": "87d8a5a96f048ae3bbcd2d19e0449d176e636107",
+        "date": "2026-11-24T08:04:43Z",
+        "msg": "chore(lint): use tsrs for type-aware linting (#24178)",
+        "bot": false
+      },
+      {
+        "sha": "87d8a5a96f048ae3bbcd2d19e0449d176e636107",
+        "parent": "e1e1ac831a5f8e5259287796858a854eb2326312",
+        "date": "2026-11-24T06:46:25Z",
+        "msg": "fix(deps): update all non-major dependencies (#24190)",
+        "bot": true
+      },
+      {
+        "sha": "942f6d73df1c990865550bf4fafae3b8893b0f66",
+        "parent": "24eb35ad15694f1145b405c20a36a265f37a34f7",
+        "date": "2026-11-24T03:56:11Z",
+        "msg": "build(deps): bump body-parser from 2.3.0 to 2.4.0 (#24198)",
+        "bot": true
+      },
+      {
+        "sha": "9f9211b40b949b2cfe3fd1517893755808be7eb4",
+        "parent": "3eabee5c97e0ea802ebbaed71276d23f73e5b158",
+        "date": "2026-11-24T03:11:09Z",
+        "msg": "chore(deps): update miniflare (#24179)",
+        "bot": true
+      },
+      {
+        "sha": "dbce0c6715f26ae602ebf983f87f153a3a8a6e60",
+        "parent": "9a8d1a98922c5e445e8a618b8c27f84c63b9fbff",
+        "date": "2026-11-17T03:26:04Z",
+        "msg": "perf(build): shift source maps for preload rewrites instead of re-tracing them (#24049)",
+        "bot": false
+      },
+      {
+        "sha": "c11a671c2af3a0fa8db8345e684798a91fa105d7",
+        "parent": "2decae3422bfbb6357e3cc95ec8ee9c97f29e7f0",
+        "date": "2026-11-16T03:57:04Z",
+        "msg": "fix(deps): update all non-major dependencies (#24103)",
+        "bot": true
+      },
+      {
+        "sha": "140416668690c1f21cdf85394376f4764b51b2de",
+        "parent": "f898888222297aa56d6fc281c585d4d4e4d51f58",
+        "date": "2026-11-16T02:57:19Z",
+        "msg": "fix(deps): update rolldown-related dependencies (#24104)",
+        "bot": true
+      },
+      {
+        "sha": "f898888222297aa56d6fc281c585d4d4e4d51f58",
+        "parent": "4bf4f32f7ff02d2b08a83688bed0f8d0479c5235",
+        "date": "2026-11-13T09:27:35Z",
+        "msg": "fix(css): no-externalize by default even for SSR (#24075)",
+        "bot": false
+      },
+      {
+        "sha": "4bf4f32f7ff02d2b08a83688bed0f8d0479c5235",
+        "parent": "4db98449a802abd67a6975fb4fdf260fa8f82979",
+        "date": "2026-11-13T09:26:46Z",
+        "msg": "perf: use native binary for getting process start time on windows (#24087)",
+        "bot": false
+      },
+      {
+        "sha": "c1cc047e5b7f4158b123e30c16fee53554ff89e0",
+        "parent": "4d21dc4ebcabecc13a35d73ef7dcac704cdbc817",
+        "date": "2026-11-13T08:17:24Z",
+        "msg": "refactor: correct `shouldServe` return type in sirv patch (#24088)",
+        "bot": false
+      },
+      {
+        "sha": "5ff255e5b9f1460dd844ccf7a82d6f59f8899033",
+        "parent": "f0a0b5a42b62289b172632a0103ce2dda78c0829",
+        "date": "2026-11-13T06:38:04Z",
+        "msg": "feat: support bundled dev mode in ssr (#21626)",
+        "bot": false
+      },
+      {
+        "sha": "39c3cb864c5a2c9c2cff5b94455245152cf17228",
+        "parent": "0512d780a3d1046419666e814dd6d28b63bf3bff",
+        "date": "2026-11-12T07:10:22Z",
+        "msg": "refactor: use `tinyexec` instead of `execa` (#24079)",
+        "bot": false
+      },
+      {
+        "sha": "d5470c137ecf5c0196612e8fdf6b627ffa658860",
+        "parent": "9bf5965864a31f9a324ad676caae19e0dc3cbbb7",
+        "date": "2026-11-12T04:21:10Z",
+        "msg": "chore: exclude pnpm test fixture from workspace packages (#24076)",
+        "bot": false
+      },
+      {
+        "sha": "785b0add368b212881617ab093cff4c4fde133ea",
+        "parent": "e719122cf6758086c1c228c14ad016358337cf09",
+        "date": "2026-11-11T05:17:27Z",
+        "msg": "chore(deps): update dependency es-module-lexer to v3 (#23603)",
+        "bot": true
+      },
+      {
+        "sha": "a1b813be91d48b0a978aaacab875b274770d7bf4",
+        "parent": "b39e6e63dcbfc3cf4be871acf3554efbd6d0e268",
+        "date": "2026-11-11T04:53:15Z",
+        "msg": "fix(deps): update rolldown-related dependencies (#24028)",
+        "bot": true
+      },
+      {
+        "sha": "dd780cd761221a0c5fa4810335f0190ecb9c7294",
+        "parent": "b6430466c57f4783b707fd14a43c237082094081",
+        "date": "2026-11-10T02:54:38Z",
+        "msg": "chore(deps): update dependency @types/node to v26 (#24029)",
+        "bot": true
+      },
+      {
+        "sha": "a13aa045d1cf2a28e9a5dd2bcb008236f4eaf19a",
+        "parent": "ef2343355b29a3f389e4af51147b767331bd7a5b",
+        "date": "2026-11-10T02:13:20Z",
+        "msg": "fix(deps): update all non-major dependencies (#24027)",
+        "bot": true
+      },
+      {
+        "sha": "517affb174632db347a6a2426f12eab020277946",
+        "parent": "825c00e272e5309fbafd01c9a539b9d82f0c71ce",
+        "date": "2026-11-09T10:16:34Z",
+        "msg": "fix(deps): update Rolldown to v1.2.18 (#24038)",
+        "bot": true
+      },
+      {
+        "sha": "1f60d62b83e2ba3d2ca600eac5cf790e84080843",
+        "parent": "7a425e8781faffd8f5c82baf2c9c91702d8be97a",
+        "date": "2026-11-04T12:32:07Z",
+        "msg": "build(deps): bump follow-redirects from 1.16.1 to 1.16.2 (#23991)",
+        "bot": true
+      },
+      {
+        "sha": "0fdd81e9460dd44806b2b6290603ee2c8366a54e",
+        "parent": "8069835ac32ae7682b34de55fdba6c5d2484bae0",
+        "date": "2026-11-04T08:00:44Z",
+        "msg": "fix(optimizer): resolve subpath imports (#) with Vite's resolver (#23959)",
+        "bot": false
+      },
+      {
+        "sha": "b3cb0575aff63004a71301a1ec798aeea2aa05d7",
+        "parent": "0105733e610dd5b770bb5397e8d9fbc54a9f6312",
+        "date": "2026-11-02T06:34:43Z",
+        "msg": "fix(deps): update all non-major dependencies (#23966)",
+        "bot": true
+      },
+      {
+        "sha": "0105733e610dd5b770bb5397e8d9fbc54a9f6312",
+        "parent": "90bc034a97e7eccd0f3cbc69904fffa625a4c34d",
+        "date": "2026-11-02T06:26:52Z",
+        "msg": "fix(deps): update rolldown-related dependencies (#23967)",
+        "bot": true
+      },
+      {
+        "sha": "46b91c5bf9c2901b8511c893bc3fc38b8bba6e4f",
+        "parent": "e954a9cda0b5254be495a937333a0be1b8503d8f",
+        "date": "2026-10-27T04:39:43Z",
+        "msg": "fix(deps): update all non-major dependencies (#23896)",
+        "bot": true
+      },
+      {
+        "sha": "ac9a56d8925bf05d0b18bca0b273362d697bb4f4",
+        "parent": "82e7aa0374a15e1c67594557ab5893c91578f897",
+        "date": "2026-10-26T00:57:30Z",
+        "msg": "chore(deps): update dependency tsdown to ^0.23.2 (#23895)",
+        "bot": true
+      },
+      {
+        "sha": "ac67ede773f4cfee32b6cef4fbcadd072f26f248",
+        "parent": "67c965b1df64249bceb747037e87d22f75b3e471",
+        "date": "2026-10-23T07:37:12Z",
+        "msg": "test: move the dynamic-import cases of optimize-deps to dynamic-import (#23877)",
+        "bot": false
+      },
+      {
+        "sha": "67c965b1df64249bceb747037e87d22f75b3e471",
+        "parent": "6de44f35ded04fb0659a59403431ab842a320d84",
+        "date": "2026-10-23T07:03:28Z",
+        "msg": "fix(deps): update `@rollup/plugin-alias` to v6.0.1 (#23862)",
+        "bot": true
+      },
+      {
+        "sha": "96d157838f7e3be44c1350644b9fd3a2757c7f5b",
+        "parent": "e9f985aba68f0ec8043e0007bccd8ccdadf9597d",
+        "date": "2026-10-22T04:59:38Z",
+        "msg": "fix(deps): update dependency @node-rs/bcrypt to v2 (#23866)",
+        "bot": true
+      },
+      {
+        "sha": "a711f1c6328ca7f59857ed99e32853cf49b19a15",
+        "parent": "0672bf86b5963de640c8ca7a05c11848577547c9",
+        "date": "2026-10-22T04:25:23Z",
+        "msg": "fix(ssr): convert external require against built-in modules to import for `ssr.target=webworker` (#23759)",
+        "bot": false
+      },
+      {
+        "sha": "a63eb8722e7d47d1efb710b6410c8d5e5a04a18f",
+        "parent": "1b6ed05397c0670e6114e3e1380188f0313ae590",
+        "date": "2026-10-22T03:59:34Z",
+        "msg": "fix(deps): update rolldown-related dependencies (#23868)",
+        "bot": true
+      },
+      {
+        "sha": "77d8373510da1b26ce057eb2248e570b7f63fde9",
+        "parent": "9df8bbcbc5307158a3562039fb82ad29e2b232f7",
+        "date": "2026-10-19T07:24:13Z",
+        "msg": "fix(deps): update all non-major dependencies (#23826)",
+        "bot": true
+      },
+      {
+        "sha": "c2e04187e49aab7ab809989f0537b4906653acab",
+        "parent": "a3001c5e3f4febb3099b097f4828ea567e1b253f",
+        "date": "2026-10-19T05:32:57Z",
+        "msg": "fix(deps): update rolldown-related dependencies (#23827)",
+        "bot": true
+      },
+      {
+        "sha": "928e721b36690ac0f3f118290a21fc0cc4349055",
+        "parent": "8d7623d9b5647714a5b20cbd787a5401ca846229",
+        "date": "2026-10-15T11:45:21Z",
+        "msg": "chore(deps): use typescript v7 (#23778)",
+        "bot": true
+      },
+      {
+        "sha": "5b73935881424ed5919571036dd89d3868590f92",
+        "parent": "50b382d31835b8b4bc8b6964738ac03146e44261",
+        "date": "2026-10-15T10:48:53Z",
+        "msg": "chore: migrate to Oxlint (#23746)",
+        "bot": false
+      },
+      {
+        "sha": "ce4293f15cc5cd221c5ed60f5cd64e82ca5cbaf5",
+        "parent": "bd3253387fe1dc96831950f9894a456e9cbfe2f8",
+        "date": "2026-10-15T10:30:29Z",
+        "msg": "refactor(deps): replace `@vercel/detect-agent` with `std-env` (#23744)",
+        "bot": false
+      },
+      {
+        "sha": "c2c9ef4dcd05b3e4d88844ea3a13dc23819ca2a5",
+        "parent": "4ea708a3ae9a324c6aabca59fade4082bf72f3e5",
+        "date": "2026-10-14T08:28:17Z",
+        "msg": "fix(server): handle socket errors on upgrade requests not taken by the HMR server (#23728)",
+        "bot": false
+      },
+      {
+        "sha": "4ea708a3ae9a324c6aabca59fade4082bf72f3e5",
+        "parent": "38f3cb45b1490ed24775547ceafa677b91a57714",
+        "date": "2026-10-14T08:10:17Z",
+        "msg": "fix(resolve): update resolve.exports to 2.0.4 (#23739)",
+        "bot": false
+      },
+      {
+        "sha": "cf80aa552cac02eac0293330ccd5fde3c7ae8d29",
+        "parent": "43f0d052e514c3ad2dea2f7dc44b0720e1f62f48",
+        "date": "2026-10-13T09:39:36Z",
+        "msg": "fix(deps): update all non-major dependencies (#23731)",
+        "bot": true
+      },
+      {
+        "sha": "43f0d052e514c3ad2dea2f7dc44b0720e1f62f48",
+        "parent": "726aca5a5390776b563741003a46ac8ea5706f16",
+        "date": "2026-10-13T09:13:00Z",
+        "msg": "fix(deps): update rolldown-related dependencies (#23733)",
+        "bot": true
+      },
+      {
+        "sha": "bc0f21c56a2e003a4d2dd23ccb9da3ec8c706c4e",
+        "parent": "fa7146938b0ca703653c90c20907191a01c032ba",
+        "date": "2026-10-08T10:46:52Z",
+        "msg": "feat(bundled-dev): support `import.meta.hot.acceptExports` (#23463)",
+        "bot": false
+      },
+      {
+        "sha": "8a4c19cfc035f2dd203f2fa6d00ab9256a5e77c9",
+        "parent": "182f5b2a65391da5bee05f9c3df1aeb3794e98d9",
+        "date": "2026-10-07T08:23:00Z",
+        "msg": "fix(deps): update all non-major dependencies (#23648)",
+        "bot": true
+      },
+      {
+        "sha": "794516d50cff80e405bc9b3e5faac1c82987566c",
+        "parent": "12bb28c22379c8d2fe90088fa0eefbfa2ab3fb80",
+        "date": "2026-10-07T08:05:39Z",
+        "msg": "fix(deps): update rolldown-related dependencies (#23649)",
+        "bot": true
+      },
+      {
+        "sha": "22fd1d5238cce2ee9db0eb4122f9e8feb6b06097",
+        "parent": "7dafd8e56f152403a3230608fa4005273c2e9e17",
+        "date": "2026-10-06T03:28:48Z",
+        "msg": "fix(deps): update launch-editor to v2.14.2 (#23654)",
+        "bot": true
+      },
+      {
+        "sha": "5e4b9ca3dcb24b51f58a765fd2d852614bbf3574",
+        "parent": "64e0a215c24f0522b27b91f93cfd93e317b94481",
+        "date": "2026-09-30T04:14:00Z",
+        "msg": "fix(optimize-deps): avoid \"unsupported\" warnings for browser:false mappings (#23590)",
+        "bot": false
+      },
+      {
+        "sha": "a2bd6fa897c35c8a691671a7d70061c1cdd5c688",
+        "parent": "eb7aa9a8816a1e926d5d9b4cbe7e796b61314ce2",
+        "date": "2026-09-29T07:16:50Z",
+        "msg": "fix(optimizer): preserve excluded optional peer require fallbacks (#23600)",
+        "bot": false
+      },
+      {
+        "sha": "24339f4339d64fd8b5bc37654ac14ccff5aee584",
+        "parent": "ddd0ff1f9d3a8ba97500c7960838aa2708bddf9a",
+        "date": "2026-09-29T02:25:34Z",
+        "msg": "chore(deps): update vitest monorepo to v5 (#23604)",
+        "bot": true
+      },
+      {
+        "sha": "88c17415af221b3a13e778f4f2c0e907c8287baf",
+        "parent": "9944fa6033873f13ae88f59e023ab642c50fee2b",
+        "date": "2026-09-28T02:19:04Z",
+        "msg": "fix(deps): update rolldown-related dependencies (#23602)",
+        "bot": true
+      },
+      {
+        "sha": "9944fa6033873f13ae88f59e023ab642c50fee2b",
+        "parent": "bc598a6a8a6b7d6e157e9f19c16911cff8d2360c",
+        "date": "2026-09-28T01:29:24Z",
+        "msg": "fix(deps): update all non-major dependencies (#23601)",
+        "bot": true
+      },
+      {
+        "sha": "db915e5c0edbe1359dcf0cea340c9571dc7f4ad9",
+        "parent": "bbc88129c967a8b8eedebd93acc82bee63b86b2a",
+        "date": "2026-09-25T08:05:20Z",
+        "msg": "refactor: use `tinyexec` instead of `cross-spawn` (#23583)",
+        "bot": false
+      }
+    ]
+  },
+  {
+    "repo": "vitest-dev/vitest",
+    "branch": "main",
+    "lockfile": "pnpm-lock.yaml",
+    "window_commits": 300,
+    "span_days": 62.08,
+    "lock_commits": 44,
+    "lock_churn_pct": 14.67,
+    "bot_lock_commits": 33,
+    "human_lock_commits": 11,
+    "bot_share_pct": 75.0,
+    "lock_commits_per_week": 4.96,
+    "median_commit_gap": 4,
+    "median_hour_gap": 3.4,
+    "eligible_merged_prs": 56,
+    "prs_straddling_lock_commit": 25,
+    "pr_straddle_pct": 44.6,
+    "median_pr_lifetime_hr": 14.7,
+    "open_prs_sampled": 29,
+    "open_prs_older_than_latest_lock": 20,
+    "open_prs_stale_pct": 69.0,
+    "lock_shas": [
+      {
+        "sha": "f7dca92142b6b8bc52e5d7d284b8d9c272f1c1be",
+        "parent": "6c9e3229f81264a5f0eb0df0b84cacdd23eefd90",
+        "date": "2026-12-01T12:39:47Z",
+        "msg": "chore(deps): update es-module-lexer to v3 (#12162)",
+        "bot": true
+      },
+      {
+        "sha": "6c9e3229f81264a5f0eb0df0b84cacdd23eefd90",
+        "parent": "05a2fea30a9a80165557574e81e969ebccdb7980",
+        "date": "2026-12-01T11:16:58Z",
+        "msg": "chore(deps): update dependency typescript to v7 (#11734)",
+        "bot": true
+      },
+      {
+        "sha": "7830c757387a85f1ea79a1b3b20347c62788381d",
+        "parent": "fbab752f9e1dcbec6491b45e8ae7002d0108721b",
+        "date": "2026-12-01T10:18:31Z",
+        "msg": "chore(deps): update oxc packages (#12140)",
+        "bot": true
+      },
+      {
+        "sha": "ee2c595b577387a54b03abf4d0fe15b329e264f6",
+        "parent": "1f950e463a3c3bbec6670917603f43e345c5c761",
+        "date": "2026-12-01T08:53:40Z",
+        "msg": "fix(ui): upgrade vue-virtual-scroller to fix flaky tests (#12155)",
+        "bot": false
+      },
+      {
+        "sha": "57175a4f88e8ace8b1f79cf2eacbc49047f63b9e",
+        "parent": "ed890b4c8dacc05c4207b859668846d6f82b0e7a",
+        "date": "2026-11-30T11:11:11Z",
+        "msg": "feat(experimental): add `seed` option and `context.random` (#11930)",
+        "bot": false
+      },
+      {
+        "sha": "1715fb54697c9c857fa610d844369b5bb53662b3",
+        "parent": "d2108acc517f9d5aa3ae58ecad2b30255b43efe8",
+        "date": "2026-11-30T07:48:25Z",
+        "msg": "fix(deps): update all non-major dependencies (#12139)",
+        "bot": true
+      },
+      {
+        "sha": "ff6b4275fd760184955713c940f7bbeba5f30be7",
+        "parent": "8b0ca603a8342aff1851a37ce0c0ae8cf4fa6b56",
+        "date": "2026-11-23T07:54:01Z",
+        "msg": "fix(deps): update all non-major dependencies (#12050)",
+        "bot": true
+      },
+      {
+        "sha": "45d199c586bff37bac3cb653ab37f85ef1e3537a",
+        "parent": "c8b7d156978dfa2c294907a0f6451ac8073cb6c7",
+        "date": "2026-11-19T14:27:35Z",
+        "msg": "fix(coverage): prevent duplicate metrics caused by source map end column differences (#12040)",
+        "bot": false
+      },
+      {
+        "sha": "10856626d997987120982771379ecc2f3b3e3531",
+        "parent": "8441259b65b365937639b8a04081c906013e1be6",
+        "date": "2026-11-10T08:22:46Z",
+        "msg": "devops: send playwright test results to flakiness dashboard (#11902)",
+        "bot": false
+      },
+      {
+        "sha": "3a76b87324ecb8d25509cd009aa87fbe56819c39",
+        "parent": "4e05922798437e0791145d553f3dbaedaf492f16",
+        "date": "2026-11-09T16:22:10Z",
+        "msg": "chore(deps): update dependency @types/node to v26 (#11920)",
+        "bot": true
+      },
+      {
+        "sha": "4e05922798437e0791145d553f3dbaedaf492f16",
+        "parent": "d7d0eb4b957fa8f7b1ee2201021569136f430fef",
+        "date": "2026-11-09T15:49:07Z",
+        "msg": "chore(deps): update all non-major dependencies (#11814)",
+        "bot": true
+      },
+      {
+        "sha": "d7d0eb4b957fa8f7b1ee2201021569136f430fef",
+        "parent": "2ff817164739ae365f05048bb2e88fcedf4c6301",
+        "date": "2026-11-09T14:51:37Z",
+        "msg": "chore(deps): update dependency happy-dom to v21.0.4 [security] (#11736)",
+        "bot": true
+      },
+      {
+        "sha": "2ff817164739ae365f05048bb2e88fcedf4c6301",
+        "parent": "485cd627d3cfa5ccfcf0b056d45700eaf6ddbd90",
+        "date": "2026-11-09T14:50:56Z",
+        "msg": "chore(deps): update oxc packages (#11919)",
+        "bot": true
+      },
+      {
+        "sha": "5bdc347f9a89cb031f7e6acd7d95d9a3d5ccedd4",
+        "parent": "9e23ce57cc112205126b7d37d68126860126b953",
+        "date": "2026-11-02T09:53:52Z",
+        "msg": "chore(deps): update vite to 8.3.5 (#11828)",
+        "bot": true
+      },
+      {
+        "sha": "edf00b588c884e6a21deadea2556d317ea5945a3",
+        "parent": "fd145d8d60fd877a2eb9622b6771edc08ef26372",
+        "date": "2026-11-02T06:58:43Z",
+        "msg": "chore(deps): update oxc packages (#11815)",
+        "bot": true
+      },
+      {
+        "sha": "2debb4e514f74d53ad85eabe47782e799e66b6c7",
+        "parent": "7fa169bae437da7e863e1b908bc7ab4e05020cda",
+        "date": "2026-11-01T16:45:02Z",
+        "msg": "perf(coverage): istanbul to not store input source maps in coverage data (#11686)",
+        "bot": false
+      },
+      {
+        "sha": "7fa169bae437da7e863e1b908bc7ab4e05020cda",
+        "parent": "605bf22b7937421bc279bdccd9d8be5ad4a7c908",
+        "date": "2026-11-01T08:11:23Z",
+        "msg": "chore(deps): dedupe pnpm dependencies (#11806)",
+        "bot": true
+      },
+      {
+        "sha": "62ef1d588afd7af6b65960b6e1170974ae8a8362",
+        "parent": "274ab70c4d50c98de9d04d9569505c7ece2d4ca7",
+        "date": "2026-10-30T07:21:15Z",
+        "msg": "devops: upload test results to the dashboard (#11786)",
+        "bot": false
+      },
+      {
+        "sha": "5ea35816c6121272df3f4ca1d9555461147acce4",
+        "parent": "5901fb458eb0d3ea134ccec5f79b0e12bdadf181",
+        "date": "2026-10-28T07:57:40Z",
+        "msg": "chore(deps): update dependency vite-plugin-pwa to v2 (#11741)",
+        "bot": true
+      },
+      {
+        "sha": "ff5e20eb3fd9bd879938014a697c5889142ba071",
+        "parent": "810ec66e1a38e62564254cd91eed352ceda81b98",
+        "date": "2026-10-26T03:49:38Z",
+        "msg": "chore(deps): update dependency vitest-browser-vue to v3 (#11742)",
+        "bot": true
+      },
+      {
+        "sha": "fcb4e2f5f76af28567b1406333165c46c10a3163",
+        "parent": "9a232956229f506050ac10adc29e563bbeeb0728",
+        "date": "2026-10-26T01:44:15Z",
+        "msg": "chore(deps): update dependency unplugin-swc to v2 (#11735)",
+        "bot": true
+      },
+      {
+        "sha": "9a232956229f506050ac10adc29e563bbeeb0728",
+        "parent": "8a5f94d52d95b58ab56d01785b7a7b08d20be947",
+        "date": "2026-10-26T01:01:54Z",
+        "msg": "chore(deps): update dependency happy-dom to v21 (#11733)",
+        "bot": true
+      },
+      {
+        "sha": "8a5f94d52d95b58ab56d01785b7a7b08d20be947",
+        "parent": "77c122c6bc3c6bb0322f80f5affa6a43c2db7f0b",
+        "date": "2026-10-26T01:01:10Z",
+        "msg": "chore(deps): update all non-major dependencies (#11732)",
+        "bot": true
+      },
+      {
+        "sha": "2470befec6b6deeab10422e1f033a657d5562dbf",
+        "parent": "e1b0d33f0588df729f64aa63378c777ab3dbf635",
+        "date": "2026-10-20T07:46:03Z",
+        "msg": "perf(coverage): istanbul to use `magic-string`+`rolldown` for instrumentation (#11648)",
+        "bot": false
+      },
+      {
+        "sha": "fbe973cae68343f9478d6f8532f9ef38486e53fb",
+        "parent": "6819008ce05465de8166576f7b9fbc673efd4729",
+        "date": "2026-10-19T14:42:45Z",
+        "msg": "feat: support fake timers for `node:timers` and `node:timers/promise` (#10899)",
+        "bot": false
+      },
+      {
+        "sha": "2b18e3724e839ff5d3a27b07c651bd38a9e56e6c",
+        "parent": "5dc09f0eafa41fff058ece415458bfee43219997",
+        "date": "2026-10-19T08:53:08Z",
+        "msg": "fix(deps): update all non-major dependencies (#11637)",
+        "bot": true
+      },
+      {
+        "sha": "b5399b5ec6ea82d3d722250e8d7074b173197a18",
+        "parent": "2abed8ee20fd311d2de0b5be684048f7d839a95e",
+        "date": "2026-10-19T08:34:02Z",
+        "msg": "chore(deps): update oxc packages (#11638)",
+        "bot": true
+      },
+      {
+        "sha": "fb150158b3499ae9e2bd52defd90b0a09b860424",
+        "parent": "a967d8f39e2085fa1753a562d327eb9611359dab",
+        "date": "2026-10-16T16:17:50Z",
+        "msg": "fix: reference chai types in every d.ts chunk (#11618)",
+        "bot": false
+      },
+      {
+        "sha": "f15bdac4f05d2838855d4bd4f47e4076036ea18b",
+        "parent": "45da010ed44a1293b03d2118ed2867d21f487be8",
+        "date": "2026-10-12T18:04:45Z",
+        "msg": "chore(deps): update oxc packages (#11551)",
+        "bot": true
+      },
+      {
+        "sha": "58c86edb92ec4d470dc87c060002cbd5725900de",
+        "parent": "5c95521730bbc58ab20052f7ff807c29a8fbeb65",
+        "date": "2026-10-12T07:22:47Z",
+        "msg": "chore(deps): update all non-major dependencies (#11550)",
+        "bot": true
+      },
+      {
+        "sha": "a19f466cb9af18d7700bc921279086de84266a7d",
+        "parent": "2297d93a854968d2ffee6025700c69099e6b7f80",
+        "date": "2026-10-06T06:13:00Z",
+        "msg": "chore: add `@vitest/ui` to `test/unit`'s `devDependencies` (#11507)",
+        "bot": false
+      },
+      {
+        "sha": "fe025b26616904c1e35636cb43b74ceb41002c41",
+        "parent": "cb8f271626375059ab4d05a427128a47279478de",
+        "date": "2026-10-05T12:21:41Z",
+        "msg": "chore(deps): update dependency msw to v3 (#11482)",
+        "bot": true
+      },
+      {
+        "sha": "cb8f271626375059ab4d05a427128a47279478de",
+        "parent": "d42b967e53df15b0e4b90bf3ccbf2fa5c4382bee",
+        "date": "2026-10-05T12:20:46Z",
+        "msg": "chore(deps): update dependency temporal-polyfill to v1 (#11483)",
+        "bot": true
+      },
+      {
+        "sha": "d42b967e53df15b0e4b90bf3ccbf2fa5c4382bee",
+        "parent": "5abba1e1b4e28926cdc15fab459efd8820509cc5",
+        "date": "2026-10-05T11:54:03Z",
+        "msg": "chore(deps): update all non-major dependencies (#11477)",
+        "bot": true
+      },
+      {
+        "sha": "6052c053088929c7e50fed79666e762a31bc8b0d",
+        "parent": "4f7e1799bf1a8cee70d5d6ff07f5dc2cadca113c",
+        "date": "2026-10-05T07:59:04Z",
+        "msg": "chore(deps): update oxc packages (#11478)",
+        "bot": true
+      },
+      {
+        "sha": "17ea3e9a9cfed808b1cc279376e19b9cea68149a",
+        "parent": "964e1a4404c31bf8fd37cb05ea0095483b506802",
+        "date": "2026-10-05T06:27:09Z",
+        "msg": "test: move module-diagnostic test to e2e (#11479)",
+        "bot": false
+      },
+      {
+        "sha": "c74e099a9d17e24e9816878165af4818df84a631",
+        "parent": "8ea59df0d390876e5a96fb98f29cc0c25fdebb17",
+        "date": "2026-10-01T08:33:58Z",
+        "msg": "fix(deps): update all non-major dependencies (#11167)",
+        "bot": true
+      },
+      {
+        "sha": "8ea59df0d390876e5a96fb98f29cc0c25fdebb17",
+        "parent": "b59d64f96e155ad353a1caf18878c74c64c521ac",
+        "date": "2026-10-01T08:06:21Z",
+        "msg": "chore(deps): update dependency bumpp to v12 (#11258)",
+        "bot": true
+      },
+      {
+        "sha": "b59d64f96e155ad353a1caf18878c74c64c521ac",
+        "parent": "ff5bf2bc0bd99ccac7c40168397be26485700aa9",
+        "date": "2026-10-01T08:05:53Z",
+        "msg": "chore(deps): update dependency cookie to v2 (#11318)",
+        "bot": true
+      },
+      {
+        "sha": "ff5bf2bc0bd99ccac7c40168397be26485700aa9",
+        "parent": "021296ba5e2596517adf8975d53c99e4cf76af81",
+        "date": "2026-10-01T08:05:28Z",
+        "msg": "chore(deps): update dependency obug to v3 (#11373)",
+        "bot": true
+      },
+      {
+        "sha": "021296ba5e2596517adf8975d53c99e4cf76af81",
+        "parent": "c87878ffc797e293b323c1eed8cf95961a957f56",
+        "date": "2026-10-01T08:04:59Z",
+        "msg": "chore(deps): update dependency fastify to v5.12.5 [security] (#11420)",
+        "bot": true
+      },
+      {
+        "sha": "c87878ffc797e293b323c1eed8cf95961a957f56",
+        "parent": "6e4a48e1f7956434892c527c6ee12cfb4937aa14",
+        "date": "2026-10-01T07:03:23Z",
+        "msg": "chore(deps): update dependency strip-literal to v4 (#11374)",
+        "bot": true
+      },
+      {
+        "sha": "6e4a48e1f7956434892c527c6ee12cfb4937aa14",
+        "parent": "aecbb15475b74acfb0ad7d7216cf78d550b8f264",
+        "date": "2026-10-01T06:59:30Z",
+        "msg": "chore(deps): update dependency @vite-pwa/assets-generator to v2 (#11255)",
+        "bot": true
+      },
+      {
+        "sha": "aecbb15475b74acfb0ad7d7216cf78d550b8f264",
+        "parent": "c13eac0e96479c734bacb073604955cf78c40590",
+        "date": "2026-10-01T06:58:42Z",
+        "msg": "chore(deps): update dependency @vitejs/plugin-react to v6 (#11256)",
+        "bot": true
+      }
+    ]
+  },
+  {
+    "repo": "withastro/astro",
+    "branch": "main",
+    "lockfile": "pnpm-lock.yaml",
+    "window_commits": 300,
+    "span_days": 55.24,
+    "lock_commits": 106,
+    "lock_churn_pct": 35.33,
+    "bot_lock_commits": 81,
+    "human_lock_commits": 25,
+    "bot_share_pct": 76.4,
+    "lock_commits_per_week": 13.43,
+    "median_commit_gap": 1,
+    "median_hour_gap": 2.3,
+    "eligible_merged_prs": 63,
+    "prs_straddling_lock_commit": 50,
+    "pr_straddle_pct": 79.4,
+    "median_pr_lifetime_hr": 67.2,
+    "open_prs_sampled": 80,
+    "open_prs_older_than_latest_lock": 77,
+    "open_prs_stale_pct": 96.2,
+    "lock_shas": [
+      {
+        "sha": "5597c09e55427feb0d9c16dfe74752dc920e716f",
+        "parent": "045b83df67968e2c4eaf055d7b93e9981ce5da0a",
+        "date": "2026-12-02T19:02:35Z",
+        "msg": "Fix experimentalReactChildren dropping whitespace and top-level text nodes (#18911)",
+        "bot": true
+      },
+      {
+        "sha": "f245b3d0c7ab85f3b4993496dff62b095afcb3c1",
+        "parent": "ba9eebc2ffc4cdf83a9005e620a1627ca5f428bf",
+        "date": "2026-12-01T20:53:18Z",
+        "msg": "Fix missing or duplicate island CSS by attributing client CSS to each page that loads it (#18769)",
+        "bot": true
+      },
+      {
+        "sha": "72edcee46b4744ede01eedc016d3ac933a4d94ed",
+        "parent": "399c94cb40a11011c351dd79a266c76f93b85c79",
+        "date": "2026-12-01T18:45:59Z",
+        "msg": "[ci] release (#18783)",
+        "bot": true
+      },
+      {
+        "sha": "0b56452dad082ad45e6378338d2bf79c5dd64778",
+        "parent": "13bdce78bf417e16d7067f53be742190324708a1",
+        "date": "2026-11-30T13:37:51Z",
+        "msg": "Update all non-major dependencies (#18889)",
+        "bot": true
+      },
+      {
+        "sha": "a51d0111d2255e56151c1060e91c6e5acdb35f7b",
+        "parent": "d5af08b89ffd1dd0bafe6eb08be8cb7d821a021b",
+        "date": "2026-11-30T10:24:27Z",
+        "msg": "Update dependency @fastify/static to v11 (#18890)",
+        "bot": true
+      },
+      {
+        "sha": "2ea59fd336e9486c0a5e1595a0182a8e7e95ee05",
+        "parent": "c6adb7be8706896c7f6c1cb491bf220f05b2e91c",
+        "date": "2026-11-25T09:31:18Z",
+        "msg": "Update all non-major dependencies (#18845)",
+        "bot": true
+      },
+      {
+        "sha": "f70283dc70c05ef862bc3c5d115efd273cab8cd7",
+        "parent": "7b408922e6f0c8c102a9cd028ae5ce15e1396923",
+        "date": "2026-11-19T16:02:57Z",
+        "msg": "Fix text and attributes escaped twice by experimentalReactChildren (#18786)",
+        "bot": false
+      },
+      {
+        "sha": "88ae47e4d05b26e8d6ca620ea5228b6a4b3f0c2a",
+        "parent": "6fb274ee5026f00df2b140a5acb3d1aacfab68af",
+        "date": "2026-11-19T08:19:17Z",
+        "msg": "Remove server-destroy dependency (#18666)",
+        "bot": false
+      },
+      {
+        "sha": "6fb274ee5026f00df2b140a5acb3d1aacfab68af",
+        "parent": "49d7ab655036ed06ed66121eb43b13b31b580315",
+        "date": "2026-11-18T19:49:12Z",
+        "msg": "feat(solid): Solid 2.0 support \u2014 @astrojs/solid-js v8 (#17891)",
+        "bot": false
+      },
+      {
+        "sha": "49d7ab655036ed06ed66121eb43b13b31b580315",
+        "parent": "c7a2f1d16a08bab8c9e2d380e0991fb22a5bafc1",
+        "date": "2026-11-18T17:30:38Z",
+        "msg": "[ci] release (#18752)",
+        "bot": true
+      },
+      {
+        "sha": "b4de3b5e229c3ea5fb0c651c9a9953240b54d0ed",
+        "parent": "c6ab3c583a98dc2033cfa41085546f88979cbf7f",
+        "date": "2026-11-18T14:47:25Z",
+        "msg": "fix(@astrojs/node): share unhandledRejection listener across handlers (#18636)",
+        "bot": false
+      },
+      {
+        "sha": "d116e3d6897c03d6749f35acdfc42a1b4edb1745",
+        "parent": "2d9ea32bcef5d1fc78e727d169d272f8d10faeda",
+        "date": "2026-11-17T17:37:39Z",
+        "msg": "fix(cloudflare): don't re-apply CLOUDFLARE_ENV when starting the prerender preview server (#18720)",
+        "bot": true
+      },
+      {
+        "sha": "9d475f633be13000ac8bef08ee5a9b7a36a8cec8",
+        "parent": "33c931ef1d594508fe9ed8e2a98d41bec36c6abf",
+        "date": "2026-11-16T10:12:32Z",
+        "msg": "fix(deps): update all non-major dependencies (#18751)",
+        "bot": true
+      },
+      {
+        "sha": "d04436561ab1cc214a92f9a06b6f1c669865ed13",
+        "parent": "75ac226035c5fccf5fcc0c69e07cebba1dda7ad7",
+        "date": "2026-11-16T09:10:55Z",
+        "msg": "fix(content): tree-shake unused render() out of server bundles (#18536)",
+        "bot": false
+      },
+      {
+        "sha": "f931d7bb0ed3fd39bf71918cf777ab3b09bfff5d",
+        "parent": "7a83fd198048ea85ecd56092b04b5c704f51a57c",
+        "date": "2026-11-16T08:56:26Z",
+        "msg": "Update dependency autocannon to v9 (#18675)",
+        "bot": true
+      },
+      {
+        "sha": "7a83fd198048ea85ecd56092b04b5c704f51a57c",
+        "parent": "5b7c3275cf2f4aa0d1685495f943cb19039a2e83",
+        "date": "2026-11-16T08:54:29Z",
+        "msg": "Update dependency @hono/node-server to v2.1.6 [SECURITY] (#18682)",
+        "bot": true
+      },
+      {
+        "sha": "5b7c3275cf2f4aa0d1685495f943cb19039a2e83",
+        "parent": "6f1a2a82735a1d75799d241276050e71493d656a",
+        "date": "2026-11-13T18:53:07Z",
+        "msg": "[ci] release (#18714)",
+        "bot": true
+      },
+      {
+        "sha": "59052e72668578a341a2c412769ead56d570fbe5",
+        "parent": "d68e4f6340409a201df7c5f77d5d322abfe6c377",
+        "date": "2026-11-12T13:12:28Z",
+        "msg": "Use `workspace:^` for monorepo deps (#18713)",
+        "bot": false
+      },
+      {
+        "sha": "d68e4f6340409a201df7c5f77d5d322abfe6c377",
+        "parent": "2e83637a36789a72508575227e1510cffcfd4348",
+        "date": "2026-11-11T17:30:33Z",
+        "msg": "[ci] release (#18699)",
+        "bot": true
+      },
+      {
+        "sha": "ed3ef40f9e074f52b3ab4da1754b962ab08678b5",
+        "parent": "4f8e19aa28b9d67519a5fad84303c725654cbb4f",
+        "date": "2026-11-10T20:06:04Z",
+        "msg": "[ci] release (#18693)",
+        "bot": true
+      },
+      {
+        "sha": "ad5450d4a3dc607fb23d20d3225cfda7f553a2a6",
+        "parent": "ad77e9e085c3caf67089feb3d9ee0f4794e56fdb",
+        "date": "2026-11-10T15:01:59Z",
+        "msg": "[ci] release (#18684)",
+        "bot": true
+      },
+      {
+        "sha": "1999c842f8c9e2cd577207550359941f6a2e5691",
+        "parent": "bf1828be165eacff239f752c394d9048ecc02ee5",
+        "date": "2026-11-10T00:32:55Z",
+        "msg": "Log mid-stream page errors through the configured logger instead of console.error (#18688)",
+        "bot": true
+      },
+      {
+        "sha": "9fd05b66f573380ced8fc784496bb2e51f6c7b91",
+        "parent": "ff1cf65c7a9d7f7603d371e08bda8dbc4cf106bf",
+        "date": "2026-11-09T18:23:03Z",
+        "msg": "Fix the lockfile: pin rolldown to ~1.2.16 in @astrojs/vite-plugin-astro (#18683)",
+        "bot": false
+      },
+      {
+        "sha": "ff1cf65c7a9d7f7603d371e08bda8dbc4cf106bf",
+        "parent": "f98e8a8a90d25d0423763c61badc005c92c282d9",
+        "date": "2026-11-09T17:30:22Z",
+        "msg": "Add framework renderers for the Astro Vite plugin (#18612)",
+        "bot": false
+      },
+      {
+        "sha": "f98e8a8a90d25d0423763c61badc005c92c282d9",
+        "parent": "5083c6540cfe47fb9658ce71f424a3a03448ffaf",
+        "date": "2026-11-09T17:30:21Z",
+        "msg": "Render Astro components in any Vite project (#18611)",
+        "bot": false
+      },
+      {
+        "sha": "5083c6540cfe47fb9658ce71f424a3a03448ffaf",
+        "parent": "486f9ea7fb45259b16d8302e14b334ae433f7067",
+        "date": "2026-11-09T17:30:20Z",
+        "msg": "Use @astrojs/runtime and @astrojs/vite-plugin-astro in astro (#18610)",
+        "bot": false
+      },
+      {
+        "sha": "2aa8ea410578cf8f2fadecc99d9b5dd82bfe41e7",
+        "parent": "4141862addf9cafa8afff833d21769cbf9412af4",
+        "date": "2026-11-09T14:47:36Z",
+        "msg": "[ci] release (#18643)",
+        "bot": true
+      },
+      {
+        "sha": "4141862addf9cafa8afff833d21769cbf9412af4",
+        "parent": "a87d458a893f6444c2cfe1ec82bb5edab12a6544",
+        "date": "2026-11-09T14:43:35Z",
+        "msg": "Rely on astro2tsx for its WASM runtime dependency (#18679)",
+        "bot": false
+      },
+      {
+        "sha": "c92decc758c115ce23dd037591a0733c742ecec4",
+        "parent": "ec682a7d82a0878f8062562f010d089e33374ef3",
+        "date": "2026-11-09T09:01:39Z",
+        "msg": "Update all non-major dependencies (#18669)",
+        "bot": true
+      },
+      {
+        "sha": "f1c5a5fa8f7478f1424efbc0883e8bbfe75e6e86",
+        "parent": "21288058cc365da6a0a3e3719c2d13c000509053",
+        "date": "2026-11-06T19:34:01Z",
+        "msg": "Use compiler-rs for TypeScript plugin TSX conversion (#18647)",
+        "bot": false
+      },
+      {
+        "sha": "21288058cc365da6a0a3e3719c2d13c000509053",
+        "parent": "7347f1d99b8167ed6666a251821ccf0d21c6e764",
+        "date": "2026-11-06T09:38:12Z",
+        "msg": "Update dependency vscode-jsonrpc to v10 (#18645)",
+        "bot": true
+      },
+      {
+        "sha": "7347f1d99b8167ed6666a251821ccf0d21c6e764",
+        "parent": "d747a535f523b92b6514a9f4b25f49922d748bcf",
+        "date": "2026-11-06T09:37:46Z",
+        "msg": "Update dependency vscode-languageclient to v11 (#18646)",
+        "bot": true
+      },
+      {
+        "sha": "d747a535f523b92b6514a9f4b25f49922d748bcf",
+        "parent": "6fb4d74c499cfe1ed42de3cbccd9fdfbce8d18f4",
+        "date": "2026-11-06T08:49:43Z",
+        "msg": "Use mri for Astro CLI argument parsing (#18616)",
+        "bot": false
+      },
+      {
+        "sha": "6fb4d74c499cfe1ed42de3cbccd9fdfbce8d18f4",
+        "parent": "26d9a3861cf383236e90a47a36671b9df46a4afc",
+        "date": "2026-11-06T08:46:26Z",
+        "msg": "Update dependency sitemap to v10 (#18626)",
+        "bot": true
+      },
+      {
+        "sha": "cd30ae26e00232cad5ae0ad485d0f7c1c257ab8c",
+        "parent": "7da442bb286e0c29e1c9e1add6727b7cbf434f1a",
+        "date": "2026-11-05T19:55:05Z",
+        "msg": "[ci] release (#18637)",
+        "bot": true
+      },
+      {
+        "sha": "7a1255f1e6149f9542f083681cf1654414606e41",
+        "parent": "3106e0ad80573b507ee64ce38ff9310a5924c2bf",
+        "date": "2026-11-05T16:11:25Z",
+        "msg": "[ci] release (#18582)",
+        "bot": true
+      },
+      {
+        "sha": "f55a704edabaf015825373182fd76d1149f9f4fe",
+        "parent": "78eddf9f68d0fa87a972e8b9b1c33bc7e33ea105",
+        "date": "2026-11-05T14:12:39Z",
+        "msg": "Update dependency muggle-string to v1 (#18618)",
+        "bot": true
+      },
+      {
+        "sha": "78eddf9f68d0fa87a972e8b9b1c33bc7e33ea105",
+        "parent": "5e3ddbe305630ef5d8de0013de14f1003dc21979",
+        "date": "2026-11-05T13:22:25Z",
+        "msg": "Update dependency p-queue to v10 (#18619)",
+        "bot": true
+      },
+      {
+        "sha": "5e3ddbe305630ef5d8de0013de14f1003dc21979",
+        "parent": "ff1e2fb2f908d637e6b60a293c26db552c88f562",
+        "date": "2026-11-05T13:20:39Z",
+        "msg": "Update dependency chokidar to v6 (#18617)",
+        "bot": true
+      },
+      {
+        "sha": "ff1e2fb2f908d637e6b60a293c26db552c88f562",
+        "parent": "babd96d1f16b8ea5a699693fb725a759d9fa03de",
+        "date": "2026-11-04T14:12:23Z",
+        "msg": "Update dependency undici to v8 [SECURITY] (#18519)",
+        "bot": true
+      },
+      {
+        "sha": "b64567f2e6b0bf120309ccf48be0ce1d417910fb",
+        "parent": "bc2d4e24e3d0a3b341c064f933a38ab657f89821",
+        "date": "2026-11-04T13:58:28Z",
+        "msg": "Update all non-major dependencies (#18615)",
+        "bot": true
+      },
+      {
+        "sha": "59543c3ad52e7141bcd6365cd70e8b51f18ccbd4",
+        "parent": "e71c038f31194280b44515bf53cf449a5313baf9",
+        "date": "2026-11-04T11:57:54Z",
+        "msg": "Fix i18n fallback for on-demand pages reached through a fallback route (#18474)",
+        "bot": false
+      },
+      {
+        "sha": "b21d72469403c7bac8b0000829dd3582d135a174",
+        "parent": "9591b52d2f27b9325ce2df25f69dfc387ee0a97c",
+        "date": "2026-11-03T16:25:24Z",
+        "msg": "fix(react): preserve component-rendered link tags in island output (#18535)",
+        "bot": false
+      },
+      {
+        "sha": "54fcdd5dedc982a77f1590e26247d57dd1802da9",
+        "parent": "da0f149de58001fa5564d083acbae34e7b4a1b1f",
+        "date": "2026-11-02T17:51:28Z",
+        "msg": "fix(build): preserve mtime of public/ files and cached fonts (#18503)",
+        "bot": false
+      },
+      {
+        "sha": "d354ffba8df77ab9d89480bb5d0ca6efe249573e",
+        "parent": "3ef9fea973c3a21c65a320407fbb2cf4e947b495",
+        "date": "2026-11-02T14:18:46Z",
+        "msg": "[ci] release (#18547)",
+        "bot": true
+      },
+      {
+        "sha": "3ef9fea973c3a21c65a320407fbb2cf4e947b495",
+        "parent": "10dae2f31486cc0a6a04d1f3d7f5ab7fa8889b30",
+        "date": "2026-11-02T06:45:17Z",
+        "msg": "Fix NFT over-tracing in monorepo projects (#18554)",
+        "bot": false
+      },
+      {
+        "sha": "883e672fd0beb575b14776bc842bdee84433e6af",
+        "parent": "df838da6c6d965504fae0d89e12d3e67bdd0f4c6",
+        "date": "2026-10-28T20:16:50Z",
+        "msg": "[ci] release (#18540)",
+        "bot": true
+      },
+      {
+        "sha": "fda754dde84542613001602763892f162f6023ad",
+        "parent": "776b9a6124a8d5aef8e280a8af4f8ba68c80e65b",
+        "date": "2026-10-28T14:45:51Z",
+        "msg": "[ci] release (#18478)",
+        "bot": true
+      },
+      {
+        "sha": "5e476365378e41aa2745d003b2383d02008d7b44",
+        "parent": "290b196ddb48de11783ff128e2b7272c61490a20",
+        "date": "2026-10-28T00:50:05Z",
+        "msg": "Merge commit from fork",
+        "bot": false
+      },
+      {
+        "sha": "9c889945820781a336217aa84a507e320445aabd",
+        "parent": "d0240b9d5738a97f0b8ad100b76bce8b7527e4cd",
+        "date": "2026-10-27T21:09:07Z",
+        "msg": "Pass the React id prefix to `renderToString` when streaming is disabled (#18482)",
+        "bot": false
+      },
+      {
+        "sha": "75248890363ce7de03e5d9b56605958323752dc4",
+        "parent": "d0504c272deadc02a97a1078504f9a4698c09553",
+        "date": "2026-10-27T17:33:19Z",
+        "msg": "Fix type errors in shipped components under the `strictest` TypeScript preset (#18524)",
+        "bot": true
+      },
+      {
+        "sha": "1151b9e0d05e850fa3638a927ac9f66179010e00",
+        "parent": "785473bc2e18a3dff3f278f812024f1b1ac19411",
+        "date": "2026-10-27T14:57:51Z",
+        "msg": "fix(csp): include hashes inserted by body components in the CSP meta tag for non-streaming renders (#18512)",
+        "bot": false
+      },
+      {
+        "sha": "d6ecc154794aea5927523eb5b04d16f4d988d54e",
+        "parent": "377394179293d1f898c49d38a5b28cf9b21641a9",
+        "date": "2026-10-27T13:48:10Z",
+        "msg": "Update @astrojs/markdoc (#18513)",
+        "bot": true
+      },
+      {
+        "sha": "377394179293d1f898c49d38a5b28cf9b21641a9",
+        "parent": "efb28c51a7f238cfc3781ace3674b33483bac342",
+        "date": "2026-10-26T20:21:54Z",
+        "msg": "Restore CSS tree-shaking for unused barrel-imported Astro components (#18493)",
+        "bot": true
+      },
+      {
+        "sha": "34c953555749223022e6bb2f02019d3515749a24",
+        "parent": "cf27e70a9057ce29ade2a8a843bd9275a696e9ab",
+        "date": "2026-10-21T14:10:22Z",
+        "msg": "[ci] release (#18459)",
+        "bot": true
+      },
+      {
+        "sha": "e0d71824f69805d5df2d42b42266bee524631bd3",
+        "parent": "1efb9d60e59ba7081f28e1f99d557468a5ea48eb",
+        "date": "2026-10-21T08:05:27Z",
+        "msg": "Update @astrojs/node (#18440)",
+        "bot": true
+      },
+      {
+        "sha": "1efb9d60e59ba7081f28e1f99d557468a5ea48eb",
+        "parent": "5e0eaa4415a9081efdaeb3d9af3717ce3226ad18",
+        "date": "2026-10-21T08:04:38Z",
+        "msg": "Update dependency @playwright/test to v1.64.1 (#18441)",
+        "bot": true
+      },
+      {
+        "sha": "829fc00629ef715fc606b89c6e684ca93f9253b9",
+        "parent": "07700d41fef1e5872b80d25e4226da867eca1c6f",
+        "date": "2026-10-20T12:05:08Z",
+        "msg": "Skip server island manifest in CSS ensureModulesLoaded to fix late-discovery 500 in dev (#18399)",
+        "bot": true
+      },
+      {
+        "sha": "3e80f0408d1eabb4c8f9cc6430a0837bc61f1184",
+        "parent": "4a10ff405ae78b2438d40aeebe204b2e001e5203",
+        "date": "2026-10-20T11:58:42Z",
+        "msg": "Update Partytown to 1.0.1 (#18439)",
+        "bot": false
+      },
+      {
+        "sha": "4a10ff405ae78b2438d40aeebe204b2e001e5203",
+        "parent": "e943003259c3bb4d528d3d49c8ccd3eb8f84b8b5",
+        "date": "2026-10-20T11:51:00Z",
+        "msg": "fix(deps): update vitest monorepo to v5 (#18403)",
+        "bot": true
+      },
+      {
+        "sha": "e990df87fb74b71a94b50fbc83a26a189391e300",
+        "parent": "c55134c1d3c238a43e17cfeff136375a4d9d5d35",
+        "date": "2026-10-19T14:08:24Z",
+        "msg": "[ci] release (#18405)",
+        "bot": true
+      },
+      {
+        "sha": "9669d811cb3e60c91d4eee7823222d6a34c1cb34",
+        "parent": "484822fbba652745c4f2da5ef434a350203578e2",
+        "date": "2026-10-16T18:08:12Z",
+        "msg": "fix(cloudflare): move prismjs to dependencies (#18351)",
+        "bot": true
+      },
+      {
+        "sha": "c2c43a99f4d50676456c137ff88359579f78bf5c",
+        "parent": "f698e18ac4a1ed50bb7856b28cebb88f45c48e31",
+        "date": "2026-10-15T14:42:57Z",
+        "msg": "[ci] release (#18354)",
+        "bot": true
+      },
+      {
+        "sha": "42f4da540b41cfffec29444f6abbd5949b030ea9",
+        "parent": "d09b2c2b01f30cc072b7b2bffe86474e686e5488",
+        "date": "2026-10-15T12:57:57Z",
+        "msg": "Update dependency vitest to ^5.0.4 (#18397)",
+        "bot": true
+      },
+      {
+        "sha": "d09b2c2b01f30cc072b7b2bffe86474e686e5488",
+        "parent": "9c2eaaa84548749d6aeb2d5e8003761b2cfdae32",
+        "date": "2026-10-15T12:41:59Z",
+        "msg": "Update @astrojs/cloudflare (#18395)",
+        "bot": true
+      },
+      {
+        "sha": "9c2eaaa84548749d6aeb2d5e8003761b2cfdae32",
+        "parent": "3ca332e46ad8016809d847de6d7777309fb44b20",
+        "date": "2026-10-15T12:41:25Z",
+        "msg": "Update dependency zod to ^4.6.6 (#18396)",
+        "bot": true
+      },
+      {
+        "sha": "3ca332e46ad8016809d847de6d7777309fb44b20",
+        "parent": "83f5f4d2e8609c7eddd3dcd8620267785d4b91c0",
+        "date": "2026-10-15T12:03:36Z",
+        "msg": "Update dependency zod to ^4.6.6 (#18394)",
+        "bot": true
+      },
+      {
+        "sha": "83f5f4d2e8609c7eddd3dcd8620267785d4b91c0",
+        "parent": "858938a3d5e3f16bf58f89386d3ec9bf1d57881e",
+        "date": "2026-10-15T12:03:15Z",
+        "msg": "Update dependency vite to ^8.3.4 (#18393)",
+        "bot": true
+      },
+      {
+        "sha": "858938a3d5e3f16bf58f89386d3ec9bf1d57881e",
+        "parent": "1f04637a6ca23b59e8982424248ead47d6a3ec31",
+        "date": "2026-10-15T11:44:11Z",
+        "msg": "Update astro (#18390)",
+        "bot": true
+      },
+      {
+        "sha": "1f04637a6ca23b59e8982424248ead47d6a3ec31",
+        "parent": "c96d07ee3244241ac1d76b53b1318a99de89f76f",
+        "date": "2026-10-15T08:33:50Z",
+        "msg": "feat: use tinyps for process finding (#18368)",
+        "bot": false
+      },
+      {
+        "sha": "c96d07ee3244241ac1d76b53b1318a99de89f76f",
+        "parent": "f8cf14325347e1b06b2487bb281feae194aa8a2d",
+        "date": "2026-10-15T08:19:39Z",
+        "msg": "Update dependency preact to v11 (#18389)",
+        "bot": true
+      },
+      {
+        "sha": "f8cf14325347e1b06b2487bb281feae194aa8a2d",
+        "parent": "5c48d3bded03a705c0c4e318c073fd6c62cf0b2f",
+        "date": "2026-10-15T07:53:35Z",
+        "msg": "Update dependency rolldown to ^1.2.13 (#18388)",
+        "bot": true
+      },
+      {
+        "sha": "5c48d3bded03a705c0c4e318c073fd6c62cf0b2f",
+        "parent": "73b3c26d5b0f3739cf1a68defb692e25efeb7724",
+        "date": "2026-10-15T07:42:00Z",
+        "msg": "Update dependency devalue to v6 (#18385)",
+        "bot": true
+      },
+      {
+        "sha": "73b3c26d5b0f3739cf1a68defb692e25efeb7724",
+        "parent": "71e2b24bb365e5a8809fc0432716f91ecc6d8ab5",
+        "date": "2026-10-15T07:00:00Z",
+        "msg": "Update dependency rolldown to ^1.2.13 (#18384)",
+        "bot": true
+      },
+      {
+        "sha": "a937b0d3ec236c8dd1c62a7a4da7c65b2fdbb7c1",
+        "parent": "50abc5efc1dc0674b47d5dd74fdd9ebe69325222",
+        "date": "2026-10-14T18:22:11Z",
+        "msg": "feat(fonts): warn on invalid properties (#17830)",
+        "bot": false
+      },
+      {
+        "sha": "1d20074d8d70daa3b917e970b7a52100a2a7cb85",
+        "parent": "910ee69147c4c2460f2b31a294bc70c5269f44d4",
+        "date": "2026-10-14T16:11:43Z",
+        "msg": "Update dependency @qwik.dev/partytown to v1 (#18375)",
+        "bot": true
+      },
+      {
+        "sha": "b905ff1a8649b7a9a9056d9b05ca25ae7b3c07a1",
+        "parent": "92a70f1e1562ed3c177afb368e611eac7c0dddd2",
+        "date": "2026-10-14T12:47:49Z",
+        "msg": "feat(astro): add parallel prerender workers (#17932)",
+        "bot": false
+      },
+      {
+        "sha": "92a70f1e1562ed3c177afb368e611eac7c0dddd2",
+        "parent": "a542a1e6ee051e9158c1107cbc96ee5b503e66a7",
+        "date": "2026-10-14T12:09:30Z",
+        "msg": "Update dependency rolldown to ^1.2.13 (#18374)",
+        "bot": true
+      },
+      {
+        "sha": "a542a1e6ee051e9158c1107cbc96ee5b503e66a7",
+        "parent": "62edbf956d63f15b59c44cca131cd28a0d51683e",
+        "date": "2026-10-14T12:09:06Z",
+        "msg": "Update dependency @babel/core to ^8.0.7 (#18373)",
+        "bot": true
+      },
+      {
+        "sha": "cb48311a6d473c520518982508c9cae219fdd403",
+        "parent": "ff233de6b7539478800551c8137395d5f034b741",
+        "date": "2026-10-14T08:44:24Z",
+        "msg": "Update dependency @qwik.dev/partytown to ^0.15.0 (#18372)",
+        "bot": true
+      },
+      {
+        "sha": "ff233de6b7539478800551c8137395d5f034b741",
+        "parent": "196d52ac633c1c89aefd0c07e1f803afb6ac1a1a",
+        "date": "2026-10-14T08:43:48Z",
+        "msg": "Update dependency solid-js to ^1.9.17 (#18371)",
+        "bot": true
+      },
+      {
+        "sha": "196d52ac633c1c89aefd0c07e1f803afb6ac1a1a",
+        "parent": "0ff4009e13b6c7bf526f036061bb1c31a37c7525",
+        "date": "2026-10-14T08:42:56Z",
+        "msg": "Update dependency @vitejs/plugin-vue to ^6.0.10 (#18370)",
+        "bot": true
+      },
+      {
+        "sha": "0ff4009e13b6c7bf526f036061bb1c31a37c7525",
+        "parent": "749c50ea52dd159d6c1a06d94086040a0f6cefc0",
+        "date": "2026-10-14T08:06:04Z",
+        "msg": "Update dependency prettier to ^3.9.10 (#18365)",
+        "bot": true
+      },
+      {
+        "sha": "749c50ea52dd159d6c1a06d94086040a0f6cefc0",
+        "parent": "1dd0f038051e7b7d8d6b2c053cd92aa801425a11",
+        "date": "2026-10-14T08:05:09Z",
+        "msg": "Update dependency smol-toml to ^1.9.1 (#18367)",
+        "bot": true
+      },
+      {
+        "sha": "1dd0f038051e7b7d8d6b2c053cd92aa801425a11",
+        "parent": "af54bfaebff9180cb96822c0da11737b4b26e65a",
+        "date": "2026-10-14T08:04:16Z",
+        "msg": "Update dependency rolldown to ^1.2.13 (#18366)",
+        "bot": true
+      },
+      {
+        "sha": "33104508c632dddb65ecda5e471a5fc4810fd4b2",
+        "parent": "bba6662c463154df955c46bca38a309df4cdb77b",
+        "date": "2026-10-13T14:41:05Z",
+        "msg": "Update dependency svelte to ^5.57.2 (#18363)",
+        "bot": true
+      },
+      {
+        "sha": "2f4acf46676f70b8aed43cffc1f622c06693f232",
+        "parent": "59b9cc00726495bb45f5c4b000dbbb7b5a19d662",
+        "date": "2026-10-13T14:40:24Z",
+        "msg": "Update @astrojs/node (#18361)",
+        "bot": true
+      },
+      {
+        "sha": "59b9cc00726495bb45f5c4b000dbbb7b5a19d662",
+        "parent": "74929741da27ea424e986dbb2cf92e6b6a8b9655",
+        "date": "2026-10-13T06:23:36Z",
+        "msg": "Fail the build when a prerender error is swallowed by a custom fetch handler (#18355)",
+        "bot": false
+      },
+      {
+        "sha": "6a9423224d3940cfc68fc87848f9971ffc44f3fd",
+        "parent": "3935f286ba91b0f65c24b572677a56d74589f8c5",
+        "date": "2026-10-12T16:30:52Z",
+        "msg": "Update dependency @playwright/test to v1.64.0 (#18350)",
+        "bot": true
+      },
+      {
+        "sha": "3935f286ba91b0f65c24b572677a56d74589f8c5",
+        "parent": "21feaab7ae808a0e6001865c71c3de3096fe13f2",
+        "date": "2026-10-12T16:15:28Z",
+        "msg": "Update examples (#18349)",
+        "bot": true
+      },
+      {
+        "sha": "21feaab7ae808a0e6001865c71c3de3096fe13f2",
+        "parent": "5cbbdd6b690228db64839fbc247fb49fbe7a85ca",
+        "date": "2026-10-12T15:03:16Z",
+        "msg": "Update language-tools (#18347)",
+        "bot": true
+      },
+      {
+        "sha": "866c17aab6812e6bc004198b224f5a1718c7cabc",
+        "parent": "882a28ac7c8afac54f9ccb322b21888d7a74e6a6",
+        "date": "2026-10-12T11:54:45Z",
+        "msg": "Update @astrojs/netlify (#18341)",
+        "bot": true
+      },
+      {
+        "sha": "882a28ac7c8afac54f9ccb322b21888d7a74e6a6",
+        "parent": "b1477d3e88f71a0f18454fda47c65cfaf71d98af",
+        "date": "2026-10-12T11:54:18Z",
+        "msg": "Update @astrojs/cloudflare (#18340)",
+        "bot": true
+      },
+      {
+        "sha": "3cbd72cfe8321a6b6585ff2c1fcbd1f74e1ee37f",
+        "parent": "421d4a670dfe109d491a2b82768c1dbc2d6f7403",
+        "date": "2026-10-09T07:25:59Z",
+        "msg": "Update dependency @cloudflare/workers-types to ^5.20261006.1 (#18322)",
+        "bot": true
+      },
+      {
+        "sha": "421d4a670dfe109d491a2b82768c1dbc2d6f7403",
+        "parent": "5646f438cc81e5115ec7ce4213dd5299bc039092",
+        "date": "2026-10-09T07:25:32Z",
+        "msg": "Update dependency @astrojs/language-server to ^2.17.1 (#18320)",
+        "bot": true
+      },
+      {
+        "sha": "5646f438cc81e5115ec7ce4213dd5299bc039092",
+        "parent": "1f0bfa18812dc36c4f4dd632a0d63923ce5ca711",
+        "date": "2026-10-09T07:20:49Z",
+        "msg": "Update dependency vite to ^8.3.3 (#18321)",
+        "bot": true
+      },
+      {
+        "sha": "1f0bfa18812dc36c4f4dd632a0d63923ce5ca711",
+        "parent": "36f93def68caa90dce760e302c982c3c4ff9f0b0",
+        "date": "2026-10-09T07:01:15Z",
+        "msg": "Update @astrojs/vercel (#18311)",
+        "bot": true
+      },
+      {
+        "sha": "36f93def68caa90dce760e302c982c3c4ff9f0b0",
+        "parent": "5f8082b9173b38027ea39fc59d9cf5a9bed718ea",
+        "date": "2026-10-09T06:22:15Z",
+        "msg": "Update examples (#18314)",
+        "bot": true
+      },
+      {
+        "sha": "5f8082b9173b38027ea39fc59d9cf5a9bed718ea",
+        "parent": "134af3e6d4a670046e56226b03436d6a1c8a2fa6",
+        "date": "2026-10-08T20:17:10Z",
+        "msg": "Update react monorepo to v19 (#18315)",
+        "bot": true
+      },
+      {
+        "sha": "134af3e6d4a670046e56226b03436d6a1c8a2fa6",
+        "parent": "41b04f4e866a09ed1dacca4dd8cc298240e14e53",
+        "date": "2026-10-08T16:20:36Z",
+        "msg": "Update language-tools (#18312)",
+        "bot": true
+      },
+      {
+        "sha": "41b04f4e866a09ed1dacca4dd8cc298240e14e53",
+        "parent": "f44454bae56f8a7e285de1c3ea7ca1109ed9b4a8",
+        "date": "2026-10-08T15:54:43Z",
+        "msg": "Update @astrojs/react (#18308)",
+        "bot": true
+      },
+      {
+        "sha": "f44454bae56f8a7e285de1c3ea7ca1109ed9b4a8",
+        "parent": "0c92f97006730eb247c8a8ca7bb3ae70b00c2662",
+        "date": "2026-10-08T15:54:03Z",
+        "msg": "Update @astrojs/preact (#18307)",
+        "bot": true
+      },
+      {
+        "sha": "0c92f97006730eb247c8a8ca7bb3ae70b00c2662",
+        "parent": "3571e2d2e80a66764254fa9b7750704a150ca3f6",
+        "date": "2026-10-08T15:53:25Z",
+        "msg": "Update dependency rolldown to ^1.2.12 (#18309)",
+        "bot": true
+      },
+      {
+        "sha": "3571e2d2e80a66764254fa9b7750704a150ca3f6",
+        "parent": "a85847edfe04619b130a7b3200d91fab7533ba88",
+        "date": "2026-10-08T15:35:14Z",
+        "msg": "[ci] release (#18292)",
+        "bot": true
+      },
+      {
+        "sha": "a85847edfe04619b130a7b3200d91fab7533ba88",
+        "parent": "60948ec5cbb142f6dcea4d1f364be9f31b26d6b8",
+        "date": "2026-10-08T15:31:32Z",
+        "msg": "Update repo tooling (#18301)",
+        "bot": true
+      },
+      {
+        "sha": "60948ec5cbb142f6dcea4d1f364be9f31b26d6b8",
+        "parent": "0e9e85728999907127e817287dc0a0e3accdbe8e",
+        "date": "2026-10-08T15:03:10Z",
+        "msg": "Update @astrojs/cloudflare (#18305)",
+        "bot": true
+      }
+    ]
+  },
+  {
+    "repo": "pnpm/pnpm",
+    "branch": "main",
+    "lockfile": "pnpm-lock.yaml",
+    "window_commits": 300,
+    "span_days": 12.02,
+    "lock_commits": 30,
+    "lock_churn_pct": 10.0,
+    "bot_lock_commits": 4,
+    "human_lock_commits": 26,
+    "bot_share_pct": 13.3,
+    "lock_commits_per_week": 17.47,
+    "median_commit_gap": 7,
+    "median_hour_gap": 3.4,
+    "eligible_merged_prs": 89,
+    "prs_straddling_lock_commit": 43,
+    "pr_straddle_pct": 48.3,
+    "median_pr_lifetime_hr": 3.2,
+    "open_prs_sampled": 7,
+    "open_prs_older_than_latest_lock": 4,
+    "open_prs_stale_pct": 57.1,
+    "lock_shas": [
+      {
+        "sha": "dc468ac25d3220b78596b3d643d446005545519f",
+        "parent": "73558b97e2ac6098c7262bff55ca3dab579e7932",
+        "date": "2026-12-02T11:52:41Z",
+        "msg": "chore: update dependencies, pnpm, and GitHub Actions (#18626)",
+        "bot": false
+      },
+      {
+        "sha": "73558b97e2ac6098c7262bff55ca3dab579e7932",
+        "parent": "4205fb6ec32a0f5fb15db01d2223816b03d18e99",
+        "date": "2026-12-02T11:15:55Z",
+        "msg": "fix(deps): move node-gyp to tar 8 for the tar advisories (#18627)",
+        "bot": true
+      },
+      {
+        "sha": "6afa30afe3cf279bca2fb08b0e6148d14836198b",
+        "parent": "dc4b88ae796737c7412955fcbce9698c15f8f344",
+        "date": "2026-12-01T22:00:12Z",
+        "msg": "fix(deps): patch tar 7 for GHSA-25mm-r35j-6hgm (#18619)",
+        "bot": true
+      },
+      {
+        "sha": "dc4b88ae796737c7412955fcbce9698c15f8f344",
+        "parent": "a760b49450585ab698f7007f70912774b10eebde",
+        "date": "2026-12-01T21:41:25Z",
+        "msg": "fix(deps): patch minimatch 10 for GHSA-c859-jr93-m5j4 (#18618)",
+        "bot": true
+      },
+      {
+        "sha": "cdba1ff3c6a17e91f6e369f677871fdd687adb2b",
+        "parent": "dda82936885c5faea01f40a44e53f35d8d2a08bd",
+        "date": "2026-12-01T11:00:52Z",
+        "msg": "chore: update dependencies and GitHub Actions (#18600)",
+        "bot": false
+      },
+      {
+        "sha": "af048900804fa3dd0d7c989a3ccf420aedc5e9e3",
+        "parent": "449c6cb2f43bf737bcd9ebeae88d114aee6d7f08",
+        "date": "2026-12-01T08:15:19Z",
+        "msg": "fix: keep bundled node-gyp on a compatible tar version (#18597)",
+        "bot": false
+      },
+      {
+        "sha": "23938ec15e916ca99cfcacc327208e0d9c9e6b1e",
+        "parent": "7626e8f9cf72919c3a94a8aafff44bfa17ce5e06",
+        "date": "2026-11-30T21:26:55Z",
+        "msg": "chore: update dependencies, Node.js, pnpm, and GitHub Actions (#18577)",
+        "bot": false
+      },
+      {
+        "sha": "8b4333b36de587aa34f4a70a69f8801fc54a81f3",
+        "parent": "96c737a3585c16cd8e83218c919a51b6cdcfb8b8",
+        "date": "2026-11-29T23:41:00Z",
+        "msg": "chore: install cargo-dylint with pnpm in just init (#18567)",
+        "bot": false
+      },
+      {
+        "sha": "909395f1bf73e1e6405bf01c07d60cb0d648f19e",
+        "parent": "ea45b7a57ea0d07dc93e0f4f2a11f125d23f10af",
+        "date": "2026-11-29T20:16:07Z",
+        "msg": "chore: update dependencies, Node.js, pnpm, and GitHub Actions (#18564)",
+        "bot": false
+      },
+      {
+        "sha": "0b9f8d6c50f9742b4cb60e455fdd73f89574840c",
+        "parent": "164ee7d8b9faa927cd6a16f19fffed2e085c3681",
+        "date": "2026-11-29T10:01:58Z",
+        "msg": "chore: update dependencies, Node.js, pnpm, and GitHub Actions (#18553)",
+        "bot": false
+      },
+      {
+        "sha": "be7600fc52a5940ab9b7964d2efc2743377c95bb",
+        "parent": "f459cd441447a4570b6c50ee738c18e46742b9e7",
+        "date": "2026-11-28T10:14:52Z",
+        "msg": "chore: update dependencies, Node.js, pnpm, and GitHub Actions (#18515)",
+        "bot": false
+      },
+      {
+        "sha": "6a2113104b15b1980aea8f9881b4fb9b669d1ef1",
+        "parent": "6b0867c554508bfacb7fbb360af6ab3e86dd4398",
+        "date": "2026-11-27T08:32:14Z",
+        "msg": "chore: update dependencies, Node.js, pnpm, and GitHub Actions (#18493)",
+        "bot": false
+      },
+      {
+        "sha": "f2024ea710ed5c0e8d74029173a9c2091fd67dec",
+        "parent": "098aa2c42235f119adc486469870ad9f5358c97e",
+        "date": "2026-11-26T14:49:55Z",
+        "msg": "chore: update dependencies, Node.js, pnpm, and GitHub Actions (#18471)",
+        "bot": false
+      },
+      {
+        "sha": "fb5f396eede9fe1d6ce6aa4ea8e69e85c4e80f91",
+        "parent": "370f889f369d57bb3884597ac91dde2cd40effaa",
+        "date": "2026-11-26T12:07:35Z",
+        "msg": "chore: update dependencies, Node.js, pnpm, and GitHub Actions (#18463)",
+        "bot": false
+      },
+      {
+        "sha": "69959e16efff4a9e7b5e67da9696ac9838a987f8",
+        "parent": "fd8b681032d583099fb412396b4e0466cd02fa27",
+        "date": "2026-11-25T11:20:04Z",
+        "msg": "chore: update dependencies, Node.js, pnpm, and GitHub Actions (#18426)",
+        "bot": false
+      },
+      {
+        "sha": "4710e1438c02ef9bb6b016249a6d4b75bb649b94",
+        "parent": "631a411c8eea2a12edbe9b31a53d69c73d1716b3",
+        "date": "2026-11-24T08:26:31Z",
+        "msg": "chore: update dependencies, Node.js, pnpm, and GitHub Actions (#18399)",
+        "bot": false
+      },
+      {
+        "sha": "c8d15267bd31e89b86d8c0f4d14929df63342f19",
+        "parent": "796ae2e2b6059581cfee7c700a4659c3b554bda5",
+        "date": "2026-11-24T07:44:39Z",
+        "msg": "fix(deps): move the @yarnpkg/pnp patch to 4.1.8 (#18396)",
+        "bot": true
+      },
+      {
+        "sha": "02a751cbc386628cc32ee86aa0d8e15c04f5b624",
+        "parent": "f923105d8547bf8259897963f12cb95512557ea1",
+        "date": "2026-11-22T20:48:34Z",
+        "msg": "chore: rename the pacquet workspace package to pnpm (#18363)",
+        "bot": false
+      },
+      {
+        "sha": "425c021c257847f01bfe6b8752764f1ac1318ad5",
+        "parent": "664d81d95b84d7fca2f91f737c5ab56e3784a81e",
+        "date": "2026-11-22T18:13:38Z",
+        "msg": "chore: move pnpm v11 off main to the release/11 branch (#18358)",
+        "bot": false
+      },
+      {
+        "sha": "664d81d95b84d7fca2f91f737c5ab56e3784a81e",
+        "parent": "cd6b2d8e38a937b147e552deeb68e03532018faf",
+        "date": "2026-11-22T17:02:38Z",
+        "msg": "test: stop reading the v11 tree from v12 tests and tooling (#18357)",
+        "bot": false
+      },
+      {
+        "sha": "cd6b2d8e38a937b147e552deeb68e03532018faf",
+        "parent": "2939f3827a5cfc0de8d1c4b678c7fae58a04cb9e",
+        "date": "2026-11-22T13:49:34Z",
+        "msg": "chore: update dependencies, Node.js, pnpm, and GitHub Actions (#18355)",
+        "bot": false
+      },
+      {
+        "sha": "af7f901a7ebb4e795c282ae319ab4b3b88cfe620",
+        "parent": "34936df50acb3cf833c3ab2509d0b2790e41cebf",
+        "date": "2026-11-22T10:31:15Z",
+        "msg": "chore: update dependencies, Node.js, pnpm, and GitHub Actions (#18348)",
+        "bot": false
+      },
+      {
+        "sha": "4e01fd7463c427ca7ef8e52c64a28feb295ef130",
+        "parent": "51d27120506494b4833700671e1e334a1ce0b9c1",
+        "date": "2026-11-22T10:22:42Z",
+        "msg": "fix: scope registry credentials and reuse remote tarball downloads (#18343)",
+        "bot": false
+      },
+      {
+        "sha": "484082c8ea945ad3aeab29de60585de801daa6fb",
+        "parent": "81b413e105c693d4b13decc13aa5ec1d90a512fe",
+        "date": "2026-11-22T01:27:55Z",
+        "msg": "fix: resolve a nested project's dependencies past the enclosing project (#18340)",
+        "bot": false
+      },
+      {
+        "sha": "81b413e105c693d4b13decc13aa5ec1d90a512fe",
+        "parent": "618408d9f699cf5897e35bf0aef3495fe4b702fb",
+        "date": "2026-11-22T01:27:27Z",
+        "msg": "fix: keep a hoisted package where its dependencies resolve (#18335)",
+        "bot": false
+      },
+      {
+        "sha": "efd0c136463ae218ba3b2aa88876ca533d9f4e64",
+        "parent": "033177064b5d93c3295d64ae32176ed78527e7d9",
+        "date": "2026-11-22T00:18:59Z",
+        "msg": "fix(pnp): restore package resolution and loader discovery (#18329)",
+        "bot": false
+      },
+      {
+        "sha": "63ec86cac6d3a132adc46006cf6cd7c9a408c204",
+        "parent": "691d13b136e8c9a3ef87e48f2aa40cd66b8bd3da",
+        "date": "2026-11-21T23:10:03Z",
+        "msg": "fix: preserve staged publication evidence and resolve the package registry (#18310)",
+        "bot": false
+      },
+      {
+        "sha": "843ca95bd9be84a60e88bd68bdcd2488f9da41b0",
+        "parent": "c484f5aeccf7ae8d2d2bdd85b6c3b7b0e10538ed",
+        "date": "2026-11-21T11:24:22Z",
+        "msg": "chore: update dependencies, Node.js, pnpm, and GitHub Actions (#18293)",
+        "bot": false
+      },
+      {
+        "sha": "7eb20f6c2ed03595fe99b80e8076db5064d2add7",
+        "parent": "e3763af50c183348d91f9d9ed59f093a1e0ba03c",
+        "date": "2026-11-20T23:50:23Z",
+        "msg": "chore(git/hooks): replace husky and commitlint with native dependency-free hooks (#12694)",
+        "bot": false
+      },
+      {
+        "sha": "3dd609e7c6f7d6d2cfa9ff342d0c8ca587bcfdce",
+        "parent": "9650b1105773249543c52b6be7de55e9c4251a08",
+        "date": "2026-11-20T23:31:40Z",
+        "msg": "chore: update dependencies, Node.js, pnpm, and GitHub Actions (#18287)",
+        "bot": false
+      }
+    ]
+  },
+  {
+    "repo": "vercel/turborepo",
+    "branch": "main",
+    "lockfile": "pnpm-lock.yaml",
+    "window_commits": 300,
+    "span_days": 49.26,
+    "lock_commits": 25,
+    "lock_churn_pct": 8.33,
+    "bot_lock_commits": 21,
+    "human_lock_commits": 4,
+    "bot_share_pct": 84.0,
+    "lock_commits_per_week": 3.55,
+    "median_commit_gap": 7.0,
+    "median_hour_gap": 23.7,
+    "eligible_merged_prs": 82,
+    "prs_straddling_lock_commit": 37,
+    "pr_straddle_pct": 45.1,
+    "median_pr_lifetime_hr": 26.5,
+    "open_prs_sampled": 20,
+    "open_prs_older_than_latest_lock": 20,
+    "open_prs_stale_pct": 100.0,
+    "lock_shas": [
+      {
+        "sha": "178ed0ed7d5f8ed2ebc9b4ba2c3bf8dd51c7d006",
+        "parent": "1ed4e37bcfdaeda194f6e4bc165a3df39d6a735a",
+        "date": "2026-12-03T04:21:15Z",
+        "msg": "chore(deps): Update dependency @vercel/geistdocs to v3.1.5 (#15182)",
+        "bot": true
+      },
+      {
+        "sha": "f24ea2a31d80ec05511446e890b5d675e1211fdd",
+        "parent": "9196df628225c66c1fffa560d35a4228146cb870",
+        "date": "2026-12-02T15:56:24Z",
+        "msg": "chore(deps): Update dependency @vercel/geistdocs to v3.1.2 (#15175)",
+        "bot": true
+      },
+      {
+        "sha": "942c950bde4f1664e19df9fea29dfce1fe5af8b3",
+        "parent": "e252d1f32b6a6bfd3e6b13a563adb3046adca194",
+        "date": "2026-12-01T18:07:43Z",
+        "msg": "chore: Remove @turbo/trace package (#15174)",
+        "bot": false
+      },
+      {
+        "sha": "2df2aae79d78becce050804c913c90bab8edb995",
+        "parent": "837a535676bbd77a018618de2f991ac6bc459f53",
+        "date": "2026-12-01T03:04:19Z",
+        "msg": "chore(deps): Update dependency @vercel/geistdocs to v3.1.0 (#15171)",
+        "bot": true
+      },
+      {
+        "sha": "62d4d971967186b0841ed45248e5be9823d77c58",
+        "parent": "84f0773c3fa6e0f8b301f99ab2c45fe8e76c3be9",
+        "date": "2026-12-01T00:28:16Z",
+        "msg": "feat: Add @turbo/trace, plugins that run the tests turbo trace selects in jest and vitest (#15106)",
+        "bot": false
+      },
+      {
+        "sha": "73b4fa41346d568b6c9241244630ba72e81253a2",
+        "parent": "8925172e7be90b3473a8c3d8003316a38bf5bddd",
+        "date": "2026-11-30T20:58:47Z",
+        "msg": "chore(deps): Update dependency @vercel/geistdocs to v3.0.7 (#15140)",
+        "bot": true
+      },
+      {
+        "sha": "c9df012b5aabe04d5f145138cfc14619b767f9c3",
+        "parent": "c7f0f7c977178165aa36bb11687cbc679e3799c7",
+        "date": "2026-11-20T22:32:22Z",
+        "msg": "chore(deps): Update dependency @vercel/geistdocs to v3 (#15098)",
+        "bot": true
+      },
+      {
+        "sha": "d4dfbcf3824133ccbb467ccbac38b125964b3ad0",
+        "parent": "14f0bd0f565427f1f39d8c93d3bfa6e2297a98b4",
+        "date": "2026-11-18T21:18:05Z",
+        "msg": "chore(deps): Update dependency @vercel/geistdocs to v2.16.0 (#15075)",
+        "bot": true
+      },
+      {
+        "sha": "f6c119c50d059dccf2aa3045252db56377949f56",
+        "parent": "7d048554f8fca7874523da49783e9e612d33d965",
+        "date": "2026-11-17T14:51:54Z",
+        "msg": "chore(deps): Update dependency @vercel/geistdocs to v2.15.4 (#15045)",
+        "bot": true
+      },
+      {
+        "sha": "0e337da198797dbc6ec285ac4216756a85cc4947",
+        "parent": "b7571c4e4b9fab26acfba1b2e0e6f87aefc3559f",
+        "date": "2026-11-14T04:06:37Z",
+        "msg": "chore(deps): Update dependency @vercel/geistdocs to v2.15.3 (#15020)",
+        "bot": true
+      },
+      {
+        "sha": "6f2caa706f750d8ae6935e25157a2640b6540b23",
+        "parent": "be50eb2eeca267920927fde9ad96267a60d87c03",
+        "date": "2026-11-12T19:20:26Z",
+        "msg": "chore(deps): Update dependency @vercel/geistdocs to v2.15.2 (#15013)",
+        "bot": true
+      },
+      {
+        "sha": "6bae7ae998b48b5bc3ba30818188edf554e0e69b",
+        "parent": "dd19d36549d5f38134c2861ac46e0ce850e2bb9c",
+        "date": "2026-11-12T15:28:19Z",
+        "msg": "chore(deps): Update dependency @vercel/geistdocs to v2.15.1 (#15001)",
+        "bot": true
+      },
+      {
+        "sha": "85b7046a58d6744ff363f9eb30d8b9ae69576820",
+        "parent": "4035cfeb4738e3d6ba2347803661385886476975",
+        "date": "2026-11-11T18:55:52Z",
+        "msg": "chore(deps): Update dependency @vercel/geistdocs to v2.14.7 (#14998)",
+        "bot": true
+      },
+      {
+        "sha": "352171925865f777ee16bff5d8000818eb0f4862",
+        "parent": "547320186513ac64d6dc6b773ee16514a3c1b667",
+        "date": "2026-11-10T18:56:40Z",
+        "msg": "chore(deps): Update dependency @vercel/geistdocs to v2.14.6 (#14991)",
+        "bot": true
+      },
+      {
+        "sha": "547320186513ac64d6dc6b773ee16514a3c1b667",
+        "parent": "ec358fa449ca8976b0150ab26e1b5d8d0d36d133",
+        "date": "2026-11-10T16:51:49Z",
+        "msg": "fix: Bump next, zod, undici, and dompurify to patched versions (#14982)",
+        "bot": false
+      },
+      {
+        "sha": "ba15d3d5f35e130b7a88a3e79ed7acaddf08ecc6",
+        "parent": "67f770432e13336520028c0698d84d2331e967d1",
+        "date": "2026-11-10T13:40:16Z",
+        "msg": "chore(deps): Update dependency @vercel/geistdocs to v2.14.5 (#14986)",
+        "bot": true
+      },
+      {
+        "sha": "1a588fc24666ca63bb858dd1a28f806d0d341a53",
+        "parent": "e8b32bb7c6d80cb6d357dda15d2256a2aaae92bf",
+        "date": "2026-11-04T19:43:49Z",
+        "msg": "chore(deps): Update dependency @vercel/geistdocs to v2.14.4 (#14912)",
+        "bot": true
+      },
+      {
+        "sha": "2bb439d8bf1750fda1fc293ec81b54eaf7850139",
+        "parent": "e158e859f804019fa48dd1af15bc247e4759d81e",
+        "date": "2026-10-29T20:22:27Z",
+        "msg": "chore(deps): Update dependency @vercel/geistdocs to v2.14.1 (#14905)",
+        "bot": true
+      },
+      {
+        "sha": "edace46216977186c109f26c9dd6137179d4a704",
+        "parent": "8757ae94d9eeeaf1eb93792d7c49e8f06e9c4983",
+        "date": "2026-10-27T19:10:52Z",
+        "msg": "chore(deps): Update dependency @vercel/geistdocs to v2.14.0 (#14900)",
+        "bot": true
+      },
+      {
+        "sha": "b2a98bd0981e020aac74b5b9ce622b8b7b2e1e7d",
+        "parent": "70cc3d1c8e2c13e237e39d5f88292511d1b30df3",
+        "date": "2026-10-26T19:49:19Z",
+        "msg": "chore(deps): Update dependency @vercel/geistdocs to v2.13.2 (#14892)",
+        "bot": true
+      },
+      {
+        "sha": "70cc3d1c8e2c13e237e39d5f88292511d1b30df3",
+        "parent": "ec028eae3472c7f4bb6944dc5fc1cf3811b3af46",
+        "date": "2026-10-26T15:02:52Z",
+        "msg": "chore(deps): Update dependency @vercel/geistdocs to v2.13.1 (#14883)",
+        "bot": true
+      },
+      {
+        "sha": "3f3bcadbd798e82223967183f37f6a8b6a339ff1",
+        "parent": "f066fd0c60fe1ddf420627ec53edda951e286bbd",
+        "date": "2026-10-21T21:46:55Z",
+        "msg": "chore(deps): Update dependency @vercel/geistdocs to v2.12.3 (#14869)",
+        "bot": true
+      },
+      {
+        "sha": "9330903fb870682d5c3239d2acac597fd4fb29e8",
+        "parent": "60480382670ce6ed882bb33ae59cc7be17f80279",
+        "date": "2026-10-19T15:02:45Z",
+        "msg": "docs: Generate the sitemap from Geistdocs sources (#14865)",
+        "bot": false
+      },
+      {
+        "sha": "bdfbb2141e5ce76d2300c52fe38c01e7eb42129a",
+        "parent": "9c9236efb673e9c2ebffd82940f419a168a84bd3",
+        "date": "2026-10-17T16:31:54Z",
+        "msg": "chore(deps): Update dependency @vercel/geistdocs to v2.11.0 (#14832)",
+        "bot": true
+      },
+      {
+        "sha": "516f995f1bb5600f67a597d78975b9d18c75cedc",
+        "parent": "ee546c605818db1e2d0f9cb66d049f3f052a77b1",
+        "date": "2026-10-16T19:36:39Z",
+        "msg": "chore(deps): Update dependency @vercel/geistdocs to v2 (#14417)",
+        "bot": true
+      }
+    ]
+  },
+  {
+    "repo": "vercel/next.js",
+    "branch": "canary",
+    "lockfile": "pnpm-lock.yaml",
+    "window_commits": 300,
+    "span_days": 15.68,
+    "lock_commits": 11,
+    "lock_churn_pct": 3.67,
+    "bot_lock_commits": 5,
+    "human_lock_commits": 6,
+    "bot_share_pct": 45.5,
+    "lock_commits_per_week": 4.91,
+    "median_commit_gap": 15.5,
+    "median_hour_gap": 27.2,
+    "eligible_merged_prs": 67,
+    "prs_straddling_lock_commit": 25,
+    "pr_straddle_pct": 37.3,
+    "median_pr_lifetime_hr": 8.0,
+    "open_prs_sampled": 100,
+    "open_prs_older_than_latest_lock": 67,
+    "open_prs_stale_pct": 67.0,
+    "lock_shas": [
+      {
+        "sha": "5b9d8af1c96ee68b30e2d0fdb8ec97d9efff2631",
+        "parent": "a2085ed8531532f67902b4b4205b1e645231ef65",
+        "date": "2026-12-01T16:23:55Z",
+        "msg": "Resolve bundled docs links and add a local llms.txt index (#102607)",
+        "bot": false
+      },
+      {
+        "sha": "15babf9b3d4d9a2053e665da1b69a6d9836b551b",
+        "parent": "751305e2bc3675e93b07571dfb5a9e21f201c8bf",
+        "date": "2026-12-01T01:42:40Z",
+        "msg": "Update pnpm from 12.9.1 to 12.23.0 (#102404)",
+        "bot": false
+      },
+      {
+        "sha": "751305e2bc3675e93b07571dfb5a9e21f201c8bf",
+        "parent": "05e4966ca119bc72a3cc04a706b322ced193659b",
+        "date": "2026-12-01T01:13:25Z",
+        "msg": "[image-optimizer] Update @next/safe-image-optimization to 0.0.5 (#102616)",
+        "bot": false
+      },
+      {
+        "sha": "1322c496e5e4aa29fb802536987eb6ec9b680b8b",
+        "parent": "2d316fa3f30e22b883c4fffd282352b0628fb671",
+        "date": "2026-11-30T20:23:37Z",
+        "msg": "chore(deps): bump sharp@0.35.6 (#102598)",
+        "bot": true
+      },
+      {
+        "sha": "b51a322a3b3afe961fc45dc1cee01f0845f90d58",
+        "parent": "e2f098ba76d0694e19a784e655c94f929141ef2b",
+        "date": "2026-11-30T19:51:02Z",
+        "msg": "Upgrade React from `edae846a-20261125` to `a1612768-20261130` (#102595)",
+        "bot": true
+      },
+      {
+        "sha": "cf73f8ca1b6b27a29acf064d401b177f7aa875bb",
+        "parent": "e3b6c6ab6134279d375962c0f27ab7b0645355b4",
+        "date": "2026-11-26T17:14:38Z",
+        "msg": "Upgrade React from `89d7b2b4-20261123` to `edae846a-20261125` (#102463)",
+        "bot": true
+      },
+      {
+        "sha": "3ba007dc572a421e89bf45b3462000dd1f895fe0",
+        "parent": "852dd12ff1099d8533ae665503afef0bfdca7cba",
+        "date": "2026-11-24T17:17:31Z",
+        "msg": "Upgrade React from `a8342585-20261117` to `89d7b2b4-20261123` (#102309)",
+        "bot": true
+      },
+      {
+        "sha": "a8c816a681bb008c0ce10a6c12d1bb9d73ac2603",
+        "parent": "5a28b3d3ba2f95aac2bde9091e78b2cbb77450cd",
+        "date": "2026-11-24T03:25:05Z",
+        "msg": "Introduce experimental @next/mcp package with auth and tool primitives (#101268)",
+        "bot": false
+      },
+      {
+        "sha": "257bb842e2e23819df813e86d9d0c92d6e08e05b",
+        "parent": "3f93ea13e53bb48857fdbf1b0cd5a17b0e845bc8",
+        "date": "2026-11-21T23:44:13Z",
+        "msg": "[image-optimizer] Add experimental support for @next/safe-image-optimization (#101254)",
+        "bot": false
+      },
+      {
+        "sha": "e186cd7098aa514bb44babe6c69feaf3ba9787d3",
+        "parent": "59164d1b22472a01efdc6c2ee26b5284023dc2f0",
+        "date": "2026-11-20T08:02:57Z",
+        "msg": "Replace jest-worker with custom worker pool (#100297)",
+        "bot": false
+      },
+      {
+        "sha": "e54ce34631efbe10eb8fe5306a721cdab98903f3",
+        "parent": "d3f0e2b18d5e51abec842dc0534a27283b2edc51",
+        "date": "2026-11-18T14:00:00Z",
+        "msg": "Upgrade React from `df6aa4ec-20261112` to `a8342585-20261117` (#101942)",
+        "bot": true
+      }
+    ]
+  },
+  {
+    "repo": "nrwl/nx",
+    "branch": "master",
+    "lockfile": "pnpm-lock.yaml",
+    "window_commits": 300,
+    "span_days": 30.44,
+    "lock_commits": 25,
+    "lock_churn_pct": 8.33,
+    "bot_lock_commits": 0,
+    "human_lock_commits": 25,
+    "bot_share_pct": 0.0,
+    "lock_commits_per_week": 5.75,
+    "median_commit_gap": 11.0,
+    "median_hour_gap": 17.1,
+    "eligible_merged_prs": 81,
+    "prs_straddling_lock_commit": 61,
+    "pr_straddle_pct": 75.3,
+    "median_pr_lifetime_hr": 25.8,
+    "open_prs_sampled": 100,
+    "open_prs_older_than_latest_lock": 83,
+    "open_prs_stale_pct": 83.0,
+    "lock_shas": [
+      {
+        "sha": "6b32ae0d34232d0181e5536a445e2873a09db6a4",
+        "parent": "c30ea5cef693ca2650a2ab8babe1ccfd47946058",
+        "date": "2026-12-02T20:34:02Z",
+        "msg": "chore(repo): enable typescript strict mode (#37995)",
+        "bot": false
+      },
+      {
+        "sha": "b5f724a7f328f657bf000c6b5da55ab03aba3300",
+        "parent": "2b0cdbcc892012262c83d3b79cc9f66080263397",
+        "date": "2026-12-02T15:04:44Z",
+        "msg": "chore(repo): migrate to nx 24.2.0-beta.1 (#38127)",
+        "bot": false
+      },
+      {
+        "sha": "2b0cdbcc892012262c83d3b79cc9f66080263397",
+        "parent": "708a93b848ef8f383044d873a6923fa3cf7d33b7",
+        "date": "2026-12-02T11:25:01Z",
+        "msg": "chore(repo): resolve critical cross-spawn and websocket-driver advisories (#38129)",
+        "bot": false
+      },
+      {
+        "sha": "fb797e659cb22eb62e3580950ebad8ff0d6ffae4",
+        "parent": "b10f762115d5427ddf4cb22f1610c060bd8aac0a",
+        "date": "2026-12-01T20:23:21Z",
+        "msg": "chore(repo): record e2e test terminal output (#38074)",
+        "bot": false
+      },
+      {
+        "sha": "e8c319ebeab96d1ab80894e554df8c0c6fc21b2f",
+        "parent": "5c951bb4ef26710dd918e485bd0682444db016bb",
+        "date": "2026-12-01T19:31:34Z",
+        "msg": "feat(angular): support angular v22.3 (#37972)",
+        "bot": false
+      },
+      {
+        "sha": "c73852f1642e8c9ad0f172f6f65cc9d5a6192a50",
+        "parent": "3c44b77ffd834af73468781ad27e5cd27da6467b",
+        "date": "2026-11-30T18:23:56Z",
+        "msg": "fix(angular): support Cypress component testing on Angular 22.2 (#38084)",
+        "bot": false
+      },
+      {
+        "sha": "4fce0f535933794933ba04b7231d823606c3c3db",
+        "parent": "b4f9711d97385862fa2446bd75898f1fa6721ecd",
+        "date": "2026-11-27T17:38:10Z",
+        "msg": "fix(webpack): bump fork-ts-checker-webpack-plugin to 9.2.0 (#38071)",
+        "bot": false
+      },
+      {
+        "sha": "c37241c5f68bda6c89d0198472742fbd2d37aa29",
+        "parent": "90447a32a88548555219dfe3de921df4a5ec75cf",
+        "date": "2026-11-26T22:32:32Z",
+        "msg": "chore(repo): migrate to nx 24.1.0-rc.0 (#38062)",
+        "bot": false
+      },
+      {
+        "sha": "12374aea596f19da3cce4a009ff43b0ec2b88e1a",
+        "parent": "990d34125bcd040b593528bc2bce0edc2a45102b",
+        "date": "2026-11-26T10:46:04Z",
+        "msg": "fix(linter): declare @eslint/js and typescript-eslint as optional peers of @nx/eslint-plugin (#38017)",
+        "bot": false
+      },
+      {
+        "sha": "2dd228abd5b5f07d1dc655c146a494ec6f885efe",
+        "parent": "a5eef129310825ebd4091a9711e3bdef495659b2",
+        "date": "2026-11-25T21:45:06Z",
+        "msg": "fix(linter): make sure @eslint/js is installed for @nx/eslint-plugin on ESLint v10 (#37947)",
+        "bot": false
+      },
+      {
+        "sha": "670d13812dcd9a71a630bda1d5f7d75ad9336b62",
+        "parent": "9326061db9e6dc170a2c932607e152cb481caa01",
+        "date": "2026-11-25T19:39:05Z",
+        "msg": "chore(repo): migrate to nx 24.1.0-beta.3 (#38037)",
+        "bot": false
+      },
+      {
+        "sha": "259d5f67d98c89a2edc4e56fbf3dab78500e4112",
+        "parent": "d2a8d870ce822368e748faf29b4d2c9085ccd73a",
+        "date": "2026-11-25T16:20:03Z",
+        "msg": "chore(repo): add issue and PR triage tooling, and a batch PR reviewer (#37082)",
+        "bot": false
+      },
+      {
+        "sha": "7df5cc48fab263cf386e82f2ed0d9a222d9ce9a6",
+        "parent": "b76402218513a1c13343ddc638f6a04b93284360",
+        "date": "2026-11-20T18:57:11Z",
+        "msg": "fix(misc): declare nx and typescript peers that packages require at runtime (#37411)",
+        "bot": false
+      },
+      {
+        "sha": "4bb5d3c3906674b694b1a3353162fcb67c973a75",
+        "parent": "ebbcc9984c010c150f50fbfb0265940b7e502129",
+        "date": "2026-11-18T19:58:14Z",
+        "msg": "chore(repo): migrate to nx 24.1.0-beta.2 (#37945)",
+        "bot": false
+      },
+      {
+        "sha": "fed61b91c2bf5e1a6d268cc8a92c34c7930a6aff",
+        "parent": "28b6837449d4b2897576f3077ecbf218ab338218",
+        "date": "2026-11-18T19:57:47Z",
+        "msg": "fix(angular-rspack): correct dev-server reloads and served SSR builds (#37897)",
+        "bot": false
+      },
+      {
+        "sha": "0f44fbf2061afc1fbd5f6d79c5785e960b08609b",
+        "parent": "ae6340e2ddf19602f24ec82aaf8ad69efcb0030d",
+        "date": "2026-11-17T18:16:50Z",
+        "msg": "fix(core): bump to minimatch 11 due to CVE on 10.2.x  #37730\u2060",
+        "bot": false
+      },
+      {
+        "sha": "e6ff5fbde5886f9dca32f5a5ab6e4025cbc3bcd4",
+        "parent": "8477e2ddf76c41917c5c9e72d671cd201a968f8c",
+        "date": "2026-11-17T17:28:35Z",
+        "msg": "docs(nx-cloud): embed interactive figures in CI docs (#37899)",
+        "bot": false
+      },
+      {
+        "sha": "5264cab2d824e59b04d89562159565eed485fa59",
+        "parent": "07a43d35d902a4ad615c0f77741d1a592a5aba6e",
+        "date": "2026-11-16T09:55:01Z",
+        "msg": "feat(linter): default to ESLint v10 and migrate existing workspaces (#37774)",
+        "bot": false
+      },
+      {
+        "sha": "c408ef136d4b94c1353ba55022418150ee4ec640",
+        "parent": "a4d0364655a07896aaeb7697caf1faa7c6d377ab",
+        "date": "2026-11-13T21:58:14Z",
+        "msg": "feat(core): move @nx/conformance and @nx/owners into the nx repo (#37636)",
+        "bot": false
+      },
+      {
+        "sha": "d75ecf2489f9406655261bfd5ba81c1b2154d154",
+        "parent": "98240ddef97f260f3da522d457d444e7d3bac6f0",
+        "date": "2026-11-12T08:19:40Z",
+        "msg": "fix(js): support Verdaccio 7 in the local registry tooling (#37824)",
+        "bot": false
+      },
+      {
+        "sha": "b68115cd05cd2b79c36b216f6c03dafb8266f1e0",
+        "parent": "1054487e0490096a920a6c62f4b3d568e5804c3d",
+        "date": "2026-11-06T21:40:17Z",
+        "msg": "chore(repo): migrate to nx 24.0.5 (#37788)",
+        "bot": false
+      },
+      {
+        "sha": "995f5ba0f9fd59ca6c08fcfa9fbb9b2f9fbda935",
+        "parent": "226fa3e5c510bc7399151f83aad9eea835ca57e2",
+        "date": "2026-11-04T21:39:10Z",
+        "msg": "chore(repo): free more disk on linux e2e runners (#37744)",
+        "bot": false
+      },
+      {
+        "sha": "f06da5f3766d6280e9662709794ee9f897160835",
+        "parent": "5400fd2ab555fa93cc354a91cc4df7f9d88ef83e",
+        "date": "2026-11-04T17:40:16Z",
+        "msg": "feat(node): support NestJS 12 (#36937)",
+        "bot": false
+      },
+      {
+        "sha": "0a213ee31693bae6c48475ed84480911ba38ecb0",
+        "parent": "f780e6f1981dace82d834fd55351265725cb299e",
+        "date": "2026-11-02T21:01:56Z",
+        "msg": "fix(misc): widen picomatch dependency from 4.0.4 to ^4.0.7 (#37698)",
+        "bot": false
+      },
+      {
+        "sha": "5cc463eac19b7e3098ee7808914ca9e51b72379f",
+        "parent": "67acfdc5aa4fc37a2ee5c94db1b8a31ce9675be6",
+        "date": "2026-11-02T16:44:19Z",
+        "msg": "fix(misc): patch HTTP, XML and archive dependencies (#37693)",
+        "bot": false
+      }
+    ]
+  },
+  {
+    "repo": "storybookjs/storybook",
+    "branch": "next",
+    "lockfile": "yarn.lock",
+    "window_commits": 300,
+    "span_days": 2.45,
+    "lock_commits": 6,
+    "lock_churn_pct": 2.0,
+    "bot_lock_commits": 0,
+    "human_lock_commits": 6,
+    "bot_share_pct": 0.0,
+    "lock_commits_per_week": 17.11,
+    "median_commit_gap": 1,
+    "median_hour_gap": 0.0,
+    "eligible_merged_prs": 60,
+    "prs_straddling_lock_commit": 20,
+    "pr_straddle_pct": 33.3,
+    "median_pr_lifetime_hr": 20.6,
+    "open_prs_sampled": 100,
+    "open_prs_older_than_latest_lock": 89,
+    "open_prs_stale_pct": 89.0,
+    "lock_shas": [
+      {
+        "sha": "8d7ed4068f30440ccae6fa5ec9ab0a6db0ff6064",
+        "parent": "3c5ecf1f73b469e18db4649a8701e0f19fa32f5d",
+        "date": "2026-12-02T12:42:43Z",
+        "msg": "fix(core): bump oxc-parser to 0.159 so unread syntax trees are freed at parse time",
+        "bot": false
+      },
+      {
+        "sha": "bbb53c9922414e3b97724bfc3e44c0c3bfcddd67",
+        "parent": "6484d2e6a54d44ac1a25f3e5ba49b786b77b5fcd",
+        "date": "2026-12-01T21:37:58Z",
+        "msg": "build: install agent-eval, ecosystem-qa and scripts/eval on demand",
+        "bot": false
+      },
+      {
+        "sha": "6484d2e6a54d44ac1a25f3e5ba49b786b77b5fcd",
+        "parent": "1adb4e5a4e2dc449a504318b8aadbd1b1ae8c2d4",
+        "date": "2026-12-01T21:37:54Z",
+        "msg": "build: develop the Next.js packages against Next 16",
+        "bot": false
+      },
+      {
+        "sha": "1adb4e5a4e2dc449a504318b8aadbd1b1ae8c2d4",
+        "parent": "17eb355ff3ab5970d27499176954bec8cdd769e9",
+        "date": "2026-12-01T21:37:54Z",
+        "msg": "build: remove dependencies that their own package never references",
+        "bot": false
+      },
+      {
+        "sha": "17eb355ff3ab5970d27499176954bec8cdd769e9",
+        "parent": "8e2e681d8e54753e351ce108a396f88dfb0caba2",
+        "date": "2026-12-01T21:37:54Z",
+        "msg": "build: remove dependencies that nothing uses",
+        "bot": false
+      },
+      {
+        "sha": "8e2e681d8e54753e351ce108a396f88dfb0caba2",
+        "parent": "08efe513deaa661e23aecffdaeae89b962eb600c",
+        "date": "2026-12-01T21:37:54Z",
+        "msg": "build: shrink the monorepo install from 5.7 GB to 2.8 GB",
+        "bot": false
+      }
+    ]
+  },
+  {
+    "repo": "calcom/cal.com",
+    "branch": "main",
+    "lockfile": "yarn.lock",
+    "window_commits": 300,
+    "span_days": 269.49,
+    "lock_commits": 20,
+    "lock_churn_pct": 6.67,
+    "bot_lock_commits": 1,
+    "human_lock_commits": 19,
+    "bot_share_pct": 5.0,
+    "lock_commits_per_week": 0.52,
+    "median_commit_gap": 8,
+    "median_hour_gap": 122.0,
+    "eligible_merged_prs": 3,
+    "prs_straddling_lock_commit": 0,
+    "pr_straddle_pct": 0.0,
+    "median_pr_lifetime_hr": 185.4,
+    "open_prs_sampled": 100,
+    "open_prs_older_than_latest_lock": 12,
+    "open_prs_stale_pct": 12.0,
+    "lock_shas": [
+      {
+        "sha": "91eefbf9f460bac7d69327fea4d9560295390e0a",
+        "parent": "56da01b4b1664894b784aca636eccab0c56cc141",
+        "date": "2026-10-28T15:56:54Z",
+        "msg": "fix(ci): restore release parsing and resolve critical audit failures (#30198)",
+        "bot": false
+      },
+      {
+        "sha": "b97cd6203de8889fb275a4bf5fb034b5f221eaf2",
+        "parent": "62317bd4e1c80ca7c520cfd8485d93969d9725f9",
+        "date": "2026-06-26T20:31:09Z",
+        "msg": "fix: security audit (#29657)",
+        "bot": false
+      },
+      {
+        "sha": "743f988d30cde81b66a69e3ad46b78441b5f18b9",
+        "parent": "a216f6b7850e2a62181821aa9c87c5f35fd922e8",
+        "date": "2026-06-10T20:08:51Z",
+        "msg": "fix: shell-quote update to 1.8.4 (#29535)",
+        "bot": false
+      },
+      {
+        "sha": "717fed8f86fd454653f1756a21a9d48eb17915dc",
+        "parent": "180ede28f0bddf2738933a6e60a8e80f6116d7da",
+        "date": "2026-06-02T12:27:17Z",
+        "msg": "fix(vitest): update to patched version (#29496)",
+        "bot": false
+      },
+      {
+        "sha": "e64de009ec50b9fa2ff544ee2078c711e339aaed",
+        "parent": "d278d6c9bc535bf3f2c6ba0607654f78dd74d6ee",
+        "date": "2026-05-03T09:15:08Z",
+        "msg": "fix(docs): resolve documentation search in documentation header (#29245)",
+        "bot": false
+      },
+      {
+        "sha": "4313bd2dc5322b22ed222372bb0aa3e2a246d7a4",
+        "parent": "9efd0e652c0ec4a93e52d69d4628b61338b07846",
+        "date": "2026-04-20T16:22:52Z",
+        "msg": "fix(security): upgrade protobufjs to 7.5.5 to fix critical CVE (#28941)",
+        "bot": false
+      },
+      {
+        "sha": "363c9d63319be917f0e72697072cd26590d16c37",
+        "parent": "43ed117fe20fc55132a8b12b3ba71ddcbf8dcda9",
+        "date": "2026-04-15T14:24:06Z",
+        "msg": "chore: upgrade follow-redirects to 1.16.0 (#28894)",
+        "bot": false
+      },
+      {
+        "sha": "43ed117fe20fc55132a8b12b3ba71ddcbf8dcda9",
+        "parent": "ae0079d3e461c1166f1205997ecf0dfb980044e4",
+        "date": "2026-04-15T13:49:28Z",
+        "msg": "fix yarnlock (#28907)",
+        "bot": false
+      },
+      {
+        "sha": "a17f28e9ab44d34a24840cff70082470d775b9b1",
+        "parent": "fa77692886fb4a7afad6ab77e2f102d81337251a",
+        "date": "2026-04-14T21:12:16Z",
+        "msg": "chore: bump lodash and markdown-it, dedupe minimatch (#28893)",
+        "bot": false
+      },
+      {
+        "sha": "fa77692886fb4a7afad6ab77e2f102d81337251a",
+        "parent": "f4edb696c0329153cedcdb71521b89dbe97d80e3",
+        "date": "2026-04-14T19:43:37Z",
+        "msg": "chore: bump dependency resolutions (#28889)",
+        "bot": false
+      },
+      {
+        "sha": "c28d647a0db7351b2a170a00025fbd55a712c39e",
+        "parent": "c0d105e7b395f91745fb4301f6575e85dc1e7d52",
+        "date": "2026-04-14T16:18:24Z",
+        "msg": "docs: improve self-hosting contents (#28888)",
+        "bot": false
+      },
+      {
+        "sha": "2911168e4eae555517f28c58201c0e68dc95784f",
+        "parent": "d08f4a02156bcea308a97ea8ccde919f56340520",
+        "date": "2026-04-12T18:15:42Z",
+        "msg": "fix(security): upgrade axios to 1.15.0 to fix critical CVEs (#28850)",
+        "bot": false
+      },
+      {
+        "sha": "78ddc1b2ae97e6a90e4b27445c1f2d5eacf0ef9f",
+        "parent": "e38cbdad853ea6219753c96232804a04290b9089",
+        "date": "2026-03-31T09:54:09Z",
+        "msg": "feat: add Famulor app integration to app store (#25857)",
+        "bot": false
+      },
+      {
+        "sha": "0936fdafaf2aeb55edd4f5e8fd75297cc2bc4d59",
+        "parent": "2fc630ed926053d0c4b207e37d0cef55e5383e5f",
+        "date": "2026-03-28T08:01:18Z",
+        "msg": "fix: upgrade handlebars to 4.7.9 to resolve critical vulnerability (#28625)",
+        "bot": false
+      },
+      {
+        "sha": "7c8f17ccc720a6cb3dc9bb01ca1bdeabe91d6d9e",
+        "parent": "7ff2eaf293d3f1ba7b4cc64fdcd6c1f18652b9f4",
+        "date": "2026-03-12T07:10:22Z",
+        "msg": "feat: Lyra App (#27370)",
+        "bot": false
+      },
+      {
+        "sha": "1b21ead01158617e772ecf3d915b1a0f37f3ba42",
+        "parent": "5b88eefed453608617d65f4173c024cd41acd2e8",
+        "date": "2026-03-03T10:37:22Z",
+        "msg": "fix: admin wizard crash and prisma enum generator path resolution (#28244)",
+        "bot": false
+      },
+      {
+        "sha": "5b88eefed453608617d65f4173c024cd41acd2e8",
+        "parent": "b96559b4e8b3b7474af6939a9a35a529aac2fd75",
+        "date": "2026-03-03T10:01:26Z",
+        "msg": "fix: bump libphonenumber-js from 1.11.18 to 1.12.38 for updated phone metadata (#28204)",
+        "bot": true
+      },
+      {
+        "sha": "ec7f8dd58e4e6d076285bd74cca46ac56687667d",
+        "parent": "1c193cca8682b33b9866c792186033f7ef886682",
+        "date": "2026-03-02T09:56:59Z",
+        "msg": "fix: resolve fast-xml-parser security audit failure (#28227)",
+        "bot": false
+      },
+      {
+        "sha": "648ad72a54faeaab97983ea6d2ac39ebc55259fe",
+        "parent": "f00be08e8c67d3ed6c9420214e7ce1e9cd3f3755",
+        "date": "2026-02-23T13:30:12Z",
+        "msg": "refactor: extract dedicated @calcom/i18n package (#28141)",
+        "bot": false
+      },
+      {
+        "sha": "f1ae5f727ae87b52ba6196be6be692fd3f8372c4",
+        "parent": "7ee01c0487ba0b91524ecd4a43c6c252fe660d5f",
+        "date": "2026-02-21T12:22:57Z",
+        "msg": "fix: update fast-xml-parser and ignore audit 1113407 (#28117)",
+        "bot": false
+      }
+    ]
+  },
+  {
+    "repo": "npm/cli",
+    "branch": "latest",
+    "lockfile": "package-lock.json",
+    "window_commits": 300,
+    "span_days": 223.07,
+    "lock_commits": 117,
+    "lock_churn_pct": 39.0,
+    "bot_lock_commits": 12,
+    "human_lock_commits": 105,
+    "bot_share_pct": 10.3,
+    "lock_commits_per_week": 3.67,
+    "median_commit_gap": 1.0,
+    "median_hour_gap": 0.0,
+    "eligible_merged_prs": 56,
+    "prs_straddling_lock_commit": 34,
+    "pr_straddle_pct": 60.7,
+    "median_pr_lifetime_hr": 209.2,
+    "open_prs_sampled": 100,
+    "open_prs_older_than_latest_lock": 50,
+    "open_prs_stale_pct": 50.0,
+    "lock_shas": [
+      {
+        "sha": "cfd03796843cc9ae26c7034ab99bae6c002a4ba4",
+        "parent": "8f92e740ee1547568779284005454ce2f1a5e58b",
+        "date": "2026-11-18T00:36:34Z",
+        "msg": "chore: release 12.2.3",
+        "bot": true
+      },
+      {
+        "sha": "d5389363f3427edfacd9bb7b0eed621b0eb85d86",
+        "parent": "be1b7bc870d822437c5ae5a2b9b6356cf0ff069c",
+        "date": "2026-11-10T18:28:03Z",
+        "msg": "deps: read-cmd-shim@7.0.1 (#10254)",
+        "bot": false
+      },
+      {
+        "sha": "60e11343e61316d966c86805d803df5a0eb99230",
+        "parent": "10ffa9f35c707fbf91733a07683a7ea96c38e416",
+        "date": "2026-11-04T23:51:22Z",
+        "msg": "chore: release 12.2.2",
+        "bot": true
+      },
+      {
+        "sha": "89e955502dc57014fb4c3af635ffb69e35d00e71",
+        "parent": "66426136d8dff557a95c66a497f3af5516d7ce09",
+        "date": "2026-11-02T22:15:18Z",
+        "msg": "deps: semver@7.8.6",
+        "bot": false
+      },
+      {
+        "sha": "158315cd9d83768f2c7bd2e68281cc7dca2d7352",
+        "parent": "820b29722a3b548f8ee525944e2d37fdab735853",
+        "date": "2026-10-28T00:46:25Z",
+        "msg": "deps: pacote@22.0.1",
+        "bot": false
+      },
+      {
+        "sha": "820b29722a3b548f8ee525944e2d37fdab735853",
+        "parent": "9196a4c3397914668abf0bc5764597fb1001877d",
+        "date": "2026-10-28T00:46:25Z",
+        "msg": "deps: promise-spawn@10.0.1",
+        "bot": false
+      },
+      {
+        "sha": "9196a4c3397914668abf0bc5764597fb1001877d",
+        "parent": "b34bba52a4cf068ef695eef2d698e8e01b08b841",
+        "date": "2026-10-28T00:46:25Z",
+        "msg": "deps: bin-links@7.0.1",
+        "bot": false
+      },
+      {
+        "sha": "b34bba52a4cf068ef695eef2d698e8e01b08b841",
+        "parent": "9a7e3b6588fa6217e6dc7b4354e2e5be55be4fac",
+        "date": "2026-10-27T18:23:59Z",
+        "msg": "deps: ip-address@10.7.5",
+        "bot": false
+      },
+      {
+        "sha": "9a7e3b6588fa6217e6dc7b4354e2e5be55be4fac",
+        "parent": "311ff5effbb1f96181c89a1ce6ebfe0c369e1ec1",
+        "date": "2026-10-27T18:23:59Z",
+        "msg": "deps: undici@6.29.1",
+        "bot": false
+      },
+      {
+        "sha": "ae98c62586b6fea44114f72e249e246a2981de70",
+        "parent": "7b0c2e8f7fe6dd9f28237d8d50690eb8ebc33743",
+        "date": "2026-10-15T17:43:19Z",
+        "msg": "chore: release 12.2.1",
+        "bot": true
+      },
+      {
+        "sha": "7b0c2e8f7fe6dd9f28237d8d50690eb8ebc33743",
+        "parent": "e9e99b41b6bc73a0024a820640074a46887bf41a",
+        "date": "2026-10-14T19:02:32Z",
+        "msg": "deps: http-cache-semantics@4.3.0",
+        "bot": false
+      },
+      {
+        "sha": "e9e99b41b6bc73a0024a820640074a46887bf41a",
+        "parent": "857d7df459d668b6a85eda842457cde667097656",
+        "date": "2026-10-14T19:02:32Z",
+        "msg": "deps: undici@6.29.0",
+        "bot": false
+      },
+      {
+        "sha": "857d7df459d668b6a85eda842457cde667097656",
+        "parent": "bc7bb3aed84e381893f4e4c4d7e7ccb4f2d1b4d5",
+        "date": "2026-10-14T19:02:32Z",
+        "msg": "deps: postcss-selector-parser@7.1.6",
+        "bot": false
+      },
+      {
+        "sha": "bc7bb3aed84e381893f4e4c4d7e7ccb4f2d1b4d5",
+        "parent": "761436020d63ee47adeff1aa365a498e917b9ddc",
+        "date": "2026-10-14T19:02:32Z",
+        "msg": "deps: ip-address@10.7.2",
+        "bot": false
+      },
+      {
+        "sha": "761436020d63ee47adeff1aa365a498e917b9ddc",
+        "parent": "83ea1a1c19648a6b4f5e52a498d8a6aaaf60e52b",
+        "date": "2026-10-14T19:02:32Z",
+        "msg": "deps: brace-expansion@5.0.12",
+        "bot": false
+      },
+      {
+        "sha": "c276cadf785c1018d82dd287fe7742567055efb9",
+        "parent": "9741b645b011ae83c9dda66c9b0d5fe0dce9c766",
+        "date": "2026-09-30T16:43:46Z",
+        "msg": "chore: release 12.2.0",
+        "bot": true
+      },
+      {
+        "sha": "c039090578a5b21a1aa3aba9c96e199feaf1823a",
+        "parent": "7b508113d98bf9ae5ef2582b8418014dd8869ec1",
+        "date": "2026-09-22T20:17:32Z",
+        "msg": "chore: release 12.1.0",
+        "bot": true
+      },
+      {
+        "sha": "6e40f7399cebd4f699ce5988c10b935f08f747ff",
+        "parent": "05bd2a49fc89ca5a4dcf8c15e69ebfbdffd32dd9",
+        "date": "2026-08-25T20:23:58Z",
+        "msg": "deps: undici@6.28.0",
+        "bot": false
+      },
+      {
+        "sha": "05bd2a49fc89ca5a4dcf8c15e69ebfbdffd32dd9",
+        "parent": "b7c490d19299f15101f41a86667bd34b14717eb0",
+        "date": "2026-08-25T20:23:58Z",
+        "msg": "deps: ip-address@10.5.0",
+        "bot": false
+      },
+      {
+        "sha": "b7c490d19299f15101f41a86667bd34b14717eb0",
+        "parent": "75a943ded97e8d00a484d3d64cadc9aa013bd268",
+        "date": "2026-08-25T20:23:58Z",
+        "msg": "deps: brace-expansion@5.0.9",
+        "bot": false
+      },
+      {
+        "sha": "75a943ded97e8d00a484d3d64cadc9aa013bd268",
+        "parent": "a8c9b2fe25342967be48eba3f792218c6becca8a",
+        "date": "2026-08-25T20:22:49Z",
+        "msg": "deps: tar@7.5.22 (#9843)",
+        "bot": false
+      },
+      {
+        "sha": "b888cc9a9ff34a8b023ff47b784692396635397b",
+        "parent": "834408e8f0f2295d02205d8ff5d011c859835225",
+        "date": "2026-07-29T21:08:55Z",
+        "msg": "chore: release 12.0.2",
+        "bot": true
+      },
+      {
+        "sha": "72a6088fcdd8099d5f07bf7e06f54a24a835fc5f",
+        "parent": "ecb02a88a7ca0940d25957d941dc7c66736af4f7",
+        "date": "2026-07-10T17:15:04Z",
+        "msg": "chore: release 12.0.1",
+        "bot": true
+      },
+      {
+        "sha": "47fc8b191a841ec177f2d7d486dde1b66dc0045c",
+        "parent": "4403f0593bf0555dc4ef6ce51068c9dc460e5420",
+        "date": "2026-07-10T14:58:00Z",
+        "msg": "fix: correct bundled sigstore from dev dependency conflict (#9740)",
+        "bot": false
+      },
+      {
+        "sha": "4403f0593bf0555dc4ef6ce51068c9dc460e5420",
+        "parent": "5b83698a4f76e3f2962b9954dddb180fa85d4c77",
+        "date": "2026-07-08T21:17:38Z",
+        "msg": "chore: release 12.0.0",
+        "bot": true
+      },
+      {
+        "sha": "230e2214d15453909c607523c32e35271a615498",
+        "parent": "6fefd0e119c7c2b533019b2428d868d738a6b461",
+        "date": "2026-07-08T19:26:45Z",
+        "msg": "chore: release 12.0.0-pre.3",
+        "bot": true
+      },
+      {
+        "sha": "fb304e7a522bb45af682ef9eed7b21c29435b827",
+        "parent": "bbd640d9ce13c1a8f845eca48ec7a710f46a5740",
+        "date": "2026-06-29T16:38:53Z",
+        "msg": "chore: release 12.0.0-pre.2",
+        "bot": true
+      },
+      {
+        "sha": "bbd640d9ce13c1a8f845eca48ec7a710f46a5740",
+        "parent": "f055ce6879c4650d47d38e0b25ee50be8d4f90ca",
+        "date": "2026-06-29T15:59:07Z",
+        "msg": "chore: dev dependency updates",
+        "bot": false
+      },
+      {
+        "sha": "f055ce6879c4650d47d38e0b25ee50be8d4f90ca",
+        "parent": "2d74bfb7ce9ff9a4db75e325e4102d2595567517",
+        "date": "2026-06-29T15:59:07Z",
+        "msg": "deps: undici@6.27.0",
+        "bot": false
+      },
+      {
+        "sha": "2d74bfb7ce9ff9a4db75e325e4102d2595567517",
+        "parent": "c1edadd85e707889b4b6b76dc3a850b1cc702e06",
+        "date": "2026-06-29T15:59:07Z",
+        "msg": "deps: tinyglobby@0.2.17",
+        "bot": false
+      },
+      {
+        "sha": "c1edadd85e707889b4b6b76dc3a850b1cc702e06",
+        "parent": "2b7c6a42d6ce45f68e592bcea349b118085f5f40",
+        "date": "2026-06-29T15:59:07Z",
+        "msg": "deps: postcss-selector-parser@7.1.4",
+        "bot": false
+      },
+      {
+        "sha": "2b7c6a42d6ce45f68e592bcea349b118085f5f40",
+        "parent": "c1d0a1047bbd5808bda73c7a32ce6b07c6a0ce61",
+        "date": "2026-06-29T15:59:07Z",
+        "msg": "deps: cmd-shim@9.0.2",
+        "bot": false
+      },
+      {
+        "sha": "c1d0a1047bbd5808bda73c7a32ce6b07c6a0ce61",
+        "parent": "8e6ba7a4c045755388bd20a5e54f088c449dca8b",
+        "date": "2026-06-29T15:59:07Z",
+        "msg": "deps: brace-expansion@5.0.7",
+        "bot": false
+      },
+      {
+        "sha": "8e6ba7a4c045755388bd20a5e54f088c449dca8b",
+        "parent": "09ce72fa64bdc4764f33a8da0f2643470952ef71",
+        "date": "2026-06-29T15:59:07Z",
+        "msg": "deps: @sigstore/verify@4.1.0",
+        "bot": false
+      },
+      {
+        "sha": "09ce72fa64bdc4764f33a8da0f2643470952ef71",
+        "parent": "a18679a59ce98b27368d0b0f0a0425bd2dcccda8",
+        "date": "2026-06-29T15:59:07Z",
+        "msg": "deps: @sigstore/core@4.0.1",
+        "bot": false
+      },
+      {
+        "sha": "a18679a59ce98b27368d0b0f0a0425bd2dcccda8",
+        "parent": "52349de3a6a9d79bc7cb852973830f7c4cc6ca9f",
+        "date": "2026-06-29T15:59:07Z",
+        "msg": "deps: @npmcli/agent@5.0.2",
+        "bot": false
+      },
+      {
+        "sha": "52349de3a6a9d79bc7cb852973830f7c4cc6ca9f",
+        "parent": "0f77bb17e34417771cc65809fe84241ab80a5094",
+        "date": "2026-06-29T15:59:07Z",
+        "msg": "deps: tar@7.5.19",
+        "bot": false
+      },
+      {
+        "sha": "0f77bb17e34417771cc65809fe84241ab80a5094",
+        "parent": "b51d156fd9858f418775df9c70859377eba1fa0c",
+        "date": "2026-06-29T15:59:07Z",
+        "msg": "deps: semver@7.8.5",
+        "bot": false
+      },
+      {
+        "sha": "ce11dcf775f6bc3ad42bf3f3f6b9e0ff7cc3e695",
+        "parent": "1a9ce8e3f56ec26dd283b8957119f721d8d3fe5f",
+        "date": "2026-06-22T16:43:35Z",
+        "msg": "deps: npm-packlist@11.3.0",
+        "bot": false
+      },
+      {
+        "sha": "ed729620b1297f44ccf2517fd19fbaffdc225ed9",
+        "parent": "059c06e52f00e2d9cd2fa28baf6a6acd5be3b297",
+        "date": "2026-06-19T15:22:15Z",
+        "msg": "chore: release 12.0.0-pre.1",
+        "bot": true
+      },
+      {
+        "sha": "9cbba7258a41dd141eca070edcf661afc8ca159d",
+        "parent": "afce42408b4643d01ce0c9303effe8f94cc02d64",
+        "date": "2026-06-19T13:58:52Z",
+        "msg": "deps: npm-profile@13.0.1",
+        "bot": false
+      },
+      {
+        "sha": "ce7681fe7dbcc20abb5f1379558e14ddd069654f",
+        "parent": "5ddf6ccce5255d35da217d3e7342dde2bcb478d1",
+        "date": "2026-06-18T17:54:56Z",
+        "msg": "feat: packageExtensions for root-owned dependency manifest repairs (#9496)",
+        "bot": false
+      },
+      {
+        "sha": "1db885c84b2dfc5126ab663abb12262b533922c1",
+        "parent": "fc80bb359502699bb0a055157e01eaedd5bd73c8",
+        "date": "2026-06-18T16:19:00Z",
+        "msg": "feat: native dependency patching (npm patch add/commit/update/ls/rm) (#9439)",
+        "bot": false
+      },
+      {
+        "sha": "1453954f9328a6b2480c183f9d1903ac93764915",
+        "parent": "d4e0a70f3231992f73ea4a80b60c81c103f421cb",
+        "date": "2026-06-18T14:04:08Z",
+        "msg": "chore: nock@14.0.0",
+        "bot": false
+      },
+      {
+        "sha": "d4e0a70f3231992f73ea4a80b60c81c103f421cb",
+        "parent": "3ef66bb796f5029da2fdfc2a5dcf33585d67381f",
+        "date": "2026-06-18T14:04:08Z",
+        "msg": "deps: @tufjs/repo-mock@5.0.0",
+        "bot": false
+      },
+      {
+        "sha": "3ef66bb796f5029da2fdfc2a5dcf33585d67381f",
+        "parent": "0323f2d74bf2e747957c74992d9431e3fca35f85",
+        "date": "2026-06-18T14:04:08Z",
+        "msg": "deps: bundle arborist runtime deps for bootstrap",
+        "bot": false
+      },
+      {
+        "sha": "5dce6fb61493bf72a895f4b670cb8dec660b35db",
+        "parent": "ad055282671363fd72d3729fb2de020fbb319293",
+        "date": "2026-06-18T14:04:08Z",
+        "msg": "deps: npm-packlist@11.2.0",
+        "bot": false
+      },
+      {
+        "sha": "ad055282671363fd72d3729fb2de020fbb319293",
+        "parent": "cc450554861ec9f6ec8f1c4494fa9144379eb741",
+        "date": "2026-06-18T14:04:08Z",
+        "msg": "deps: @npmcli/git@8.0.0",
+        "bot": false
+      },
+      {
+        "sha": "cc450554861ec9f6ec8f1c4494fa9144379eb741",
+        "parent": "a12e2c8f40e0d551e79f12df25e1f1d93ac90ac5",
+        "date": "2026-06-18T14:04:08Z",
+        "msg": "deps: @npmcli/node-gyp@6.0.0",
+        "bot": false
+      },
+      {
+        "sha": "a12e2c8f40e0d551e79f12df25e1f1d93ac90ac5",
+        "parent": "cc96d57246df7cbcaedca6c2540d4e45190d9bb8",
+        "date": "2026-06-18T14:04:08Z",
+        "msg": "deps: @npmcli/name-from-folder@5.0.0",
+        "bot": false
+      },
+      {
+        "sha": "cc96d57246df7cbcaedca6c2540d4e45190d9bb8",
+        "parent": "3dc18e561b3304778f38f9e7637ab5e0b696797e",
+        "date": "2026-06-18T14:04:08Z",
+        "msg": "deps: @npmcli/installed-package-contents@5.0.0",
+        "bot": false
+      },
+      {
+        "sha": "3dc18e561b3304778f38f9e7637ab5e0b696797e",
+        "parent": "428afa666b96b54a69ae72b25ab6fa48d3d19e61",
+        "date": "2026-06-18T14:04:08Z",
+        "msg": "deps: @npmcli/git@8.0.0",
+        "bot": false
+      },
+      {
+        "sha": "428afa666b96b54a69ae72b25ab6fa48d3d19e61",
+        "parent": "95ed19cd940f6cfef17279be2399f400694fbb00",
+        "date": "2026-06-18T14:04:08Z",
+        "msg": "deps: sigstore@5.0.0",
+        "bot": false
+      },
+      {
+        "sha": "95ed19cd940f6cfef17279be2399f400694fbb00",
+        "parent": "b62db95b7768049f58a0aca0d7266cba6ed17757",
+        "date": "2026-06-18T14:04:08Z",
+        "msg": "deps: regenerate bundled dependencies",
+        "bot": false
+      },
+      {
+        "sha": "b62db95b7768049f58a0aca0d7266cba6ed17757",
+        "parent": "2f5da83be1e90f00542f0445f06b142084f1ec5a",
+        "date": "2026-06-18T14:04:08Z",
+        "msg": "deps: bin-links@7.0.0",
+        "bot": false
+      },
+      {
+        "sha": "2f5da83be1e90f00542f0445f06b142084f1ec5a",
+        "parent": "370f9c6f069094fcb8b668fe7c9241106eef1bde",
+        "date": "2026-06-18T14:04:08Z",
+        "msg": "deps: @npmcli/fs@6.0.0",
+        "bot": false
+      },
+      {
+        "sha": "370f9c6f069094fcb8b668fe7c9241106eef1bde",
+        "parent": "e459d7af61a5f3611a8faadd21d99e9440552368",
+        "date": "2026-06-18T14:04:08Z",
+        "msg": "deps: node-gyp@13.0.0",
+        "bot": false
+      },
+      {
+        "sha": "e459d7af61a5f3611a8faadd21d99e9440552368",
+        "parent": "5032af36d7d1832f4ecb850f51d9b2b10d281336",
+        "date": "2026-06-18T14:04:08Z",
+        "msg": "deps: which@7.0.0",
+        "bot": false
+      },
+      {
+        "sha": "5032af36d7d1832f4ecb850f51d9b2b10d281336",
+        "parent": "13d97acea43ccab49eb7efeec8eda54a50f80c8c",
+        "date": "2026-06-18T14:04:08Z",
+        "msg": "deps: validate-npm-package-name@8.0.0",
+        "bot": false
+      },
+      {
+        "sha": "13d97acea43ccab49eb7efeec8eda54a50f80c8c",
+        "parent": "15022869509f110510fa8336144500108cdc6677",
+        "date": "2026-06-18T14:04:08Z",
+        "msg": "deps: tar@7.5.16",
+        "bot": false
+      },
+      {
+        "sha": "15022869509f110510fa8336144500108cdc6677",
+        "parent": "68eb39caa238479aa476beb71a9ec2ee2ea054d3",
+        "date": "2026-06-18T14:04:08Z",
+        "msg": "deps: ssri@14.0.0",
+        "bot": false
+      },
+      {
+        "sha": "68eb39caa238479aa476beb71a9ec2ee2ea054d3",
+        "parent": "3484d7f1cdb7595353562129e6ab6ef83204f227",
+        "date": "2026-06-18T14:04:08Z",
+        "msg": "deps: semver@7.8.4",
+        "bot": false
+      },
+      {
+        "sha": "3484d7f1cdb7595353562129e6ab6ef83204f227",
+        "parent": "21df0ab3c629496511a3c481ee721b0e62c16e92",
+        "date": "2026-06-18T14:04:08Z",
+        "msg": "deps: read@6.0.0",
+        "bot": false
+      },
+      {
+        "sha": "21df0ab3c629496511a3c481ee721b0e62c16e92",
+        "parent": "8f856463d0e85f7083312b3825d0b72304f369e7",
+        "date": "2026-06-18T14:04:08Z",
+        "msg": "deps: proc-log@7.0.0",
+        "bot": false
+      },
+      {
+        "sha": "8f856463d0e85f7083312b3825d0b72304f369e7",
+        "parent": "a44c1cf1635de5ecda02ed80af70f5d7360111b6",
+        "date": "2026-06-18T14:04:08Z",
+        "msg": "deps: parse-conflict-json@6.0.0",
+        "bot": false
+      },
+      {
+        "sha": "a44c1cf1635de5ecda02ed80af70f5d7360111b6",
+        "parent": "171bba3011b45f6629b03f7ff3c59b71d09ab1fa",
+        "date": "2026-06-18T14:04:08Z",
+        "msg": "deps: pacote@22.0.0",
+        "bot": false
+      },
+      {
+        "sha": "171bba3011b45f6629b03f7ff3c59b71d09ab1fa",
+        "parent": "1f9c56792493f80fb3b3d61710086ed748312f2a",
+        "date": "2026-06-18T14:04:08Z",
+        "msg": "deps: npm-user-validate@5.0.0",
+        "bot": false
+      },
+      {
+        "sha": "1f9c56792493f80fb3b3d61710086ed748312f2a",
+        "parent": "1fd247a79a814292db35d01d723c1fd05713707e",
+        "date": "2026-06-18T14:04:08Z",
+        "msg": "deps: npm-registry-fetch@20.0.1",
+        "bot": false
+      },
+      {
+        "sha": "1fd247a79a814292db35d01d723c1fd05713707e",
+        "parent": "998ff1d50816061706c88c56664d131fcfe83f31",
+        "date": "2026-06-18T14:04:08Z",
+        "msg": "deps: npm-profile@13.0.0",
+        "bot": false
+      },
+      {
+        "sha": "998ff1d50816061706c88c56664d131fcfe83f31",
+        "parent": "d80859a2dd97376e4ea621812b3bc7de6a218d21",
+        "date": "2026-06-18T14:04:08Z",
+        "msg": "deps: npm-pick-manifest@12.0.0",
+        "bot": false
+      },
+      {
+        "sha": "d80859a2dd97376e4ea621812b3bc7de6a218d21",
+        "parent": "5e1d513b9c5e8eef7e318125bd2c34276ffe3858",
+        "date": "2026-06-18T14:04:08Z",
+        "msg": "deps: npm-package-arg@14.0.0",
+        "bot": false
+      },
+      {
+        "sha": "5e1d513b9c5e8eef7e318125bd2c34276ffe3858",
+        "parent": "faf97e5fadd5ae42ac3c92513df2c08654e9566b",
+        "date": "2026-06-18T14:04:08Z",
+        "msg": "deps: npm-install-checks@9.0.0",
+        "bot": false
+      },
+      {
+        "sha": "faf97e5fadd5ae42ac3c92513df2c08654e9566b",
+        "parent": "471309f580efdf7f8055020ac0a08610f692a4f4",
+        "date": "2026-06-18T14:04:08Z",
+        "msg": "deps: npm-audit-report@8.0.0",
+        "bot": false
+      },
+      {
+        "sha": "471309f580efdf7f8055020ac0a08610f692a4f4",
+        "parent": "40395b85e98596751a8b0a136c7687438339776f",
+        "date": "2026-06-18T14:04:08Z",
+        "msg": "deps: nopt@10.0.1",
+        "bot": false
+      },
+      {
+        "sha": "40395b85e98596751a8b0a136c7687438339776f",
+        "parent": "30e89d922c0ee790524151a98049aad47de70773",
+        "date": "2026-06-18T14:04:08Z",
+        "msg": "deps: make-fetch-happen@16.0.1",
+        "bot": false
+      },
+      {
+        "sha": "30e89d922c0ee790524151a98049aad47de70773",
+        "parent": "d44db96fbc7b26fa6c53ed73eb8e1a267070a06c",
+        "date": "2026-06-18T14:04:08Z",
+        "msg": "deps: json-parse-even-better-errors@6.0.0",
+        "bot": false
+      },
+      {
+        "sha": "d44db96fbc7b26fa6c53ed73eb8e1a267070a06c",
+        "parent": "350fb188e9789ac7bb701fc9533ff9e271f87ee7",
+        "date": "2026-06-18T14:04:08Z",
+        "msg": "deps: is-cidr@7.0.0",
+        "bot": false
+      },
+      {
+        "sha": "350fb188e9789ac7bb701fc9533ff9e271f87ee7",
+        "parent": "406820a15bc2c19543c7457a4331ea40ae8d0cf6",
+        "date": "2026-06-18T14:04:08Z",
+        "msg": "deps: init-package-json@9.0.0",
+        "bot": false
+      },
+      {
+        "sha": "406820a15bc2c19543c7457a4331ea40ae8d0cf6",
+        "parent": "d867351cf9d3b75956b555659040c56334f8f4c1",
+        "date": "2026-06-18T14:04:08Z",
+        "msg": "deps: ini@7.0.0",
+        "bot": false
+      },
+      {
+        "sha": "d867351cf9d3b75956b555659040c56334f8f4c1",
+        "parent": "66d46bc23909f06433237985452c0102181e8fc9",
+        "date": "2026-06-18T14:04:08Z",
+        "msg": "deps: hosted-git-info@10.1.1",
+        "bot": false
+      },
+      {
+        "sha": "66d46bc23909f06433237985452c0102181e8fc9",
+        "parent": "0d15aecf3dbc918d599c2588b23f0c53e3637c95",
+        "date": "2026-06-18T14:04:08Z",
+        "msg": "deps: cacache@21.0.1",
+        "bot": false
+      },
+      {
+        "sha": "0d15aecf3dbc918d599c2588b23f0c53e3637c95",
+        "parent": "9bbdefbfd54e59c8494d1467c89a3aee5f225423",
+        "date": "2026-06-18T14:04:08Z",
+        "msg": "deps: abbrev@5.0.0",
+        "bot": false
+      },
+      {
+        "sha": "9bbdefbfd54e59c8494d1467c89a3aee5f225423",
+        "parent": "9d13ebfc2adca5543e4797632039adaa7a318985",
+        "date": "2026-06-18T14:04:08Z",
+        "msg": "deps: @sigstore/tuf@5.0.0",
+        "bot": false
+      },
+      {
+        "sha": "9d13ebfc2adca5543e4797632039adaa7a318985",
+        "parent": "27c4dcc7e4aa3521563c1af80617e7697d88cd16",
+        "date": "2026-06-18T14:04:08Z",
+        "msg": "deps: @npmcli/run-script@11.0.0",
+        "bot": false
+      },
+      {
+        "sha": "27c4dcc7e4aa3521563c1af80617e7697d88cd16",
+        "parent": "f0eaef370ab7ff0be1cfd833a6986f8ef0378a4c",
+        "date": "2026-06-18T14:04:08Z",
+        "msg": "deps: @npmcli/redact@5.0.0",
+        "bot": false
+      },
+      {
+        "sha": "f0eaef370ab7ff0be1cfd833a6986f8ef0378a4c",
+        "parent": "0be6ae21c79eb3986a76d5d769d5dd5ef00283c2",
+        "date": "2026-06-18T14:04:08Z",
+        "msg": "deps: @npmcli/promise-spawn@10.0.0",
+        "bot": false
+      },
+      {
+        "sha": "0be6ae21c79eb3986a76d5d769d5dd5ef00283c2",
+        "parent": "f86a0198bec5a70153bbb29d276fddb30c682792",
+        "date": "2026-06-18T14:04:08Z",
+        "msg": "deps: @npmcli/package-json@8.0.0",
+        "bot": false
+      },
+      {
+        "sha": "f86a0198bec5a70153bbb29d276fddb30c682792",
+        "parent": "4d234b22e59416f6307eb75bef52ac9b43ee6628",
+        "date": "2026-06-18T14:04:08Z",
+        "msg": "deps: @npmcli/metavuln-calculator@10.0.0",
+        "bot": false
+      },
+      {
+        "sha": "4d234b22e59416f6307eb75bef52ac9b43ee6628",
+        "parent": "d25a1798f3ba8ff80437f491afc17e98ef07c77f",
+        "date": "2026-06-18T14:04:08Z",
+        "msg": "deps: @npmcli/map-workspaces@6.0.0",
+        "bot": false
+      },
+      {
+        "sha": "c5292fa8a09a56b25394d393faf21e47ffb096c0",
+        "parent": "da63c79be758fd9d3faa9f5edf962219c805c579",
+        "date": "2026-05-27T21:41:40Z",
+        "msg": "fix: use prerelease strategy without a bug",
+        "bot": false
+      },
+      {
+        "sha": "da63c79be758fd9d3faa9f5edf962219c805c579",
+        "parent": "d28783e3f00feecf4ca76b497e80ffd281af1655",
+        "date": "2026-05-27T19:40:28Z",
+        "msg": "chore: dev dependency updates",
+        "bot": false
+      },
+      {
+        "sha": "d28783e3f00feecf4ca76b497e80ffd281af1655",
+        "parent": "7f6c6ef49023286bed47a334cc2bd0064cb8ec05",
+        "date": "2026-05-27T19:40:28Z",
+        "msg": "deps: undici@6.26.0",
+        "bot": false
+      },
+      {
+        "sha": "7f6c6ef49023286bed47a334cc2bd0064cb8ec05",
+        "parent": "ee61b6e8279b1d26d28a47613d66a9deb5c06529",
+        "date": "2026-05-27T19:40:28Z",
+        "msg": "deps: sigstore@4.1.1",
+        "bot": false
+      },
+      {
+        "sha": "ee61b6e8279b1d26d28a47613d66a9deb5c06529",
+        "parent": "d5ddef2571b5b26dfade31eb040dbd4a096aeed8",
+        "date": "2026-05-27T19:40:28Z",
+        "msg": "deps: lru-cache@11.5.1",
+        "bot": false
+      },
+      {
+        "sha": "d5ddef2571b5b26dfade31eb040dbd4a096aeed8",
+        "parent": "11e7ac72c3ea0490f8d5edfb4bd5a60729d25b66",
+        "date": "2026-05-27T19:40:28Z",
+        "msg": "deps: @sigstore/verify@3.1.1",
+        "bot": false
+      },
+      {
+        "sha": "11e7ac72c3ea0490f8d5edfb4bd5a60729d25b66",
+        "parent": "11cd66e10490af0ef46ceeb5e8764a855580a2de",
+        "date": "2026-05-27T19:40:28Z",
+        "msg": "deps: @sigstore/core@3.2.1",
+        "bot": false
+      },
+      {
+        "sha": "11cd66e10490af0ef46ceeb5e8764a855580a2de",
+        "parent": "8be4c046fbbbb8ede02a288b727fcbf7470956fb",
+        "date": "2026-05-27T19:40:28Z",
+        "msg": "deps: @npmcli/agent@4.0.2",
+        "bot": false
+      },
+      {
+        "sha": "8be4c046fbbbb8ede02a288b727fcbf7470956fb",
+        "parent": "577d61da646833994ecfda8b2f1dc993ec9b58d1",
+        "date": "2026-05-27T19:40:28Z",
+        "msg": "deps: semver@7.8.1",
+        "bot": false
+      },
+      {
+        "sha": "577d61da646833994ecfda8b2f1dc993ec9b58d1",
+        "parent": "f2e4a285ec5ed43055462a47db6d330758a16e64",
+        "date": "2026-05-27T19:40:28Z",
+        "msg": "deps: make-fetch-happen@15.0.6",
+        "bot": false
+      },
+      {
+        "sha": "4296f64beaa514581952a17ab82b6f1bcc0761e1",
+        "parent": "f502c4f07fb14eef041f4dfb04ad5d9f287c6ba4",
+        "date": "2026-05-20T20:47:33Z",
+        "msg": "chore: release 12.0.0-pre.0.0",
+        "bot": true
+      },
+      {
+        "sha": "f502c4f07fb14eef041f4dfb04ad5d9f287c6ba4",
+        "parent": "d1515210085586c147a6653cdc6ae25f672d45db",
+        "date": "2026-05-20T20:08:29Z",
+        "msg": "chore: dev dependency updates",
+        "bot": false
+      },
+      {
+        "sha": "d1515210085586c147a6653cdc6ae25f672d45db",
+        "parent": "a77416ee08e8884f35b1a2390ee98f6b570b3a0d",
+        "date": "2026-05-20T20:08:29Z",
+        "msg": "deps: socks@2.8.9",
+        "bot": false
+      },
+      {
+        "sha": "a77416ee08e8884f35b1a2390ee98f6b570b3a0d",
+        "parent": "b2717e46e4ea6c70b137f68b37440ef7f016bc66",
+        "date": "2026-05-20T20:08:29Z",
+        "msg": "deps: lru-cache@11.5.0",
+        "bot": false
+      },
+      {
+        "sha": "b2717e46e4ea6c70b137f68b37440ef7f016bc66",
+        "parent": "1c4a79667af9703ede9683c2cc0f33b05983b724",
+        "date": "2026-05-20T20:08:29Z",
+        "msg": "deps: ip-address@10.2.0",
+        "bot": false
+      },
+      {
+        "sha": "1c4a79667af9703ede9683c2cc0f33b05983b724",
+        "parent": "e36a4e3f237d0e60d7b85490da8ff8e3663fdea9",
+        "date": "2026-05-20T20:08:29Z",
+        "msg": "deps: brace-expansion@5.0.6",
+        "bot": false
+      },
+      {
+        "sha": "e36a4e3f237d0e60d7b85490da8ff8e3663fdea9",
+        "parent": "91bd674ff822adc0f84bb79069e8b21d640bb40e",
+        "date": "2026-05-20T20:08:29Z",
+        "msg": "deps: bin-links@6.0.2",
+        "bot": false
+      },
+      {
+        "sha": "91bd674ff822adc0f84bb79069e8b21d640bb40e",
+        "parent": "66c7ff1e66e3d0bf5b9ed5cae172ac6a7501ce4c",
+        "date": "2026-05-20T20:08:29Z",
+        "msg": "deps: tar@7.5.15",
+        "bot": false
+      },
+      {
+        "sha": "66c7ff1e66e3d0bf5b9ed5cae172ac6a7501ce4c",
+        "parent": "514c71b253f7e91afc3aa17a28aa6cb6f7d01b30",
+        "date": "2026-05-20T20:08:29Z",
+        "msg": "deps: semver@7.8.0",
+        "bot": false
+      },
+      {
+        "sha": "514c71b253f7e91afc3aa17a28aa6cb6f7d01b30",
+        "parent": "2a1355011540a06eac841c04136f07cdf086fd75",
+        "date": "2026-05-20T20:08:29Z",
+        "msg": "deps: hosted-git-info@9.0.3",
+        "bot": false
+      },
+      {
+        "sha": "4259e57f26640a137b38cb7e0b1eda04e6c42026",
+        "parent": "fbe1dd03a9a4b0690725df8ca40e96c49a0319ac",
+        "date": "2026-05-06T18:40:11Z",
+        "msg": "chore: dev dependency updates",
+        "bot": false
+      },
+      {
+        "sha": "fbe1dd03a9a4b0690725df8ca40e96c49a0319ac",
+        "parent": "af65766bd2d18923e5d24cc86f6a0e502450db33",
+        "date": "2026-05-06T18:40:11Z",
+        "msg": "deps: socks@10.1.1",
+        "bot": false
+      },
+      {
+        "sha": "af65766bd2d18923e5d24cc86f6a0e502450db33",
+        "parent": "37bd0c63a176ca8fe7012c08b8acbebff2e65865",
+        "date": "2026-05-06T18:40:11Z",
+        "msg": "deps: ip-address@10.1.1",
+        "bot": false
+      },
+      {
+        "sha": "37bd0c63a176ca8fe7012c08b8acbebff2e65865",
+        "parent": "d68bd365960da9933b215c87b3335b0b8d9b2bda",
+        "date": "2026-05-06T18:40:11Z",
+        "msg": "deps: cidr-regex@5.0.5",
+        "bot": false
+      },
+      {
+        "sha": "b9332e6370cb4c3ee32c7b87cfab5847f4657acc",
+        "parent": "5af02ecf3e3ed27e62b57ceaf59a293f42d3e309",
+        "date": "2026-04-22T20:05:27Z",
+        "msg": "chore: dev dependency updates",
+        "bot": false
+      },
+      {
+        "sha": "5af02ecf3e3ed27e62b57ceaf59a293f42d3e309",
+        "parent": "799866f4d877241cdd30501229901a0ba355adbb",
+        "date": "2026-04-22T20:05:27Z",
+        "msg": "deps: lru-cache@11.3.5",
+        "bot": false
+      },
+      {
+        "sha": "799866f4d877241cdd30501229901a0ba355adbb",
+        "parent": "79d394e9f5e74b6fba3adb09e4bfd6e7b63e9839",
+        "date": "2026-04-22T20:05:27Z",
+        "msg": "deps: node-gyp@12.3.0",
+        "bot": false
+      },
+      {
+        "sha": "79d394e9f5e74b6fba3adb09e4bfd6e7b63e9839",
+        "parent": "01d9acd41c357f6b607d026bf5bc1cc44ad92db6",
+        "date": "2026-04-22T20:05:27Z",
+        "msg": "deps: is-cidr@6.0.4",
+        "bot": false
+      }
+    ]
+  },
+  {
+    "repo": "anomalyco/opencode",
+    "branch": "dev",
+    "lockfile": "bun.lock",
+    "window_commits": 300,
+    "span_days": 4.97,
+    "lock_commits": 19,
+    "lock_churn_pct": 6.33,
+    "bot_lock_commits": 2,
+    "human_lock_commits": 17,
+    "bot_share_pct": 10.5,
+    "lock_commits_per_week": 26.77,
+    "median_commit_gap": 13.5,
+    "median_hour_gap": 4.7,
+    "eligible_merged_prs": 50,
+    "prs_straddling_lock_commit": 20,
+    "pr_straddle_pct": 40.0,
+    "median_pr_lifetime_hr": 1.5,
+    "open_prs_sampled": 100,
+    "open_prs_older_than_latest_lock": 93,
+    "open_prs_stale_pct": 93.0,
+    "lock_shas": [
+      {
+        "sha": "1855aa2465be117e0669aaa6e0dd9f3936c1a997",
+        "parent": "e094ba1af7876b6ff8b7f558fd92dadd561de882",
+        "date": "2026-12-03T01:04:01Z",
+        "msg": "chore(release): v2.4.4 (#67894)",
+        "bot": true
+      },
+      {
+        "sha": "da44e744108d8f9b4aa69cd3cb8abc48e18c2d7b",
+        "parent": "0af090a73ddcaaf682801108270d0784e0c2360a",
+        "date": "2026-12-02T21:57:57Z",
+        "msg": "refactor(codemode): observe extension calls with psychoscript Host.observe (#67855)",
+        "bot": false
+      },
+      {
+        "sha": "6eae2e79b3a773903a7f199d678a3c0849defe54",
+        "parent": "f9c961dfd27a45e845cde14dd5f55cb1b9bb79a7",
+        "date": "2026-12-02T13:43:54Z",
+        "msg": "chore(ci): rename the Lab workspace package (#66876)",
+        "bot": false
+      },
+      {
+        "sha": "43925d89a374d78ec43b695d84bd2e69b4cfdad4",
+        "parent": "7f316925b37fc7ba249509c229d5a4daba1feb58",
+        "date": "2026-12-02T04:36:49Z",
+        "msg": "refactor(codemode): bump psychoscript to 0.7.0 and parse automations once (#67659)",
+        "bot": false
+      },
+      {
+        "sha": "157294f9d76875e5365be578c8767f2b1b029b7d",
+        "parent": "da4ff1ec39332d35396230414b51bd3cd68f5d6f",
+        "date": "2026-12-02T01:53:18Z",
+        "msg": "fix(util): switch tracing to Effect OtlpTracer (#67625)",
+        "bot": false
+      },
+      {
+        "sha": "a389dc2635c324d79a757ce8dbbe6134b4aa051c",
+        "parent": "10ab00aeb9e7861f7afdfff0115633fffa26acca",
+        "date": "2026-12-02T01:44:08Z",
+        "msg": "fix(plugin): align AI SDK provider dependency (#67623)",
+        "bot": false
+      },
+      {
+        "sha": "10ab00aeb9e7861f7afdfff0115633fffa26acca",
+        "parent": "2884e9a2b177a5350e79eee055666844844d99a7",
+        "date": "2026-12-02T01:12:59Z",
+        "msg": "chore: add @anomaly/tear@0.1.0 devDependency (#67633)",
+        "bot": false
+      },
+      {
+        "sha": "ae5cdf10fdaef94859250bd4c21d635e9cac931c",
+        "parent": "31aa826f541eb124c22488b7d3673666e3df476a",
+        "date": "2026-12-01T23:55:08Z",
+        "msg": "fix(codemode): bump psychoscript to 0.6.0 for Node-style error stacks (#67615)",
+        "bot": false
+      },
+      {
+        "sha": "31aa826f541eb124c22488b7d3673666e3df476a",
+        "parent": "40ce89c032d204f6dd5e0f0c59e4d4ade59aff2b",
+        "date": "2026-12-01T23:09:33Z",
+        "msg": "chore(codemode): bump psychoscript to 0.5.0 (#67613)",
+        "bot": false
+      },
+      {
+        "sha": "4893de4daf877d084b1ae42092f0e1ccd881ec97",
+        "parent": "dd6800dfd565ca371bdf5e206cedc868a462da66",
+        "date": "2026-12-01T14:20:15Z",
+        "msg": "refactor(app): rename the Lab test harness and fixtures (#66619)",
+        "bot": false
+      },
+      {
+        "sha": "c0f4b80323f7a146c893fa8a969bb14bce9929e3",
+        "parent": "5225062b7cfc52db7aea0c5bb48a225ebf41316b",
+        "date": "2026-12-01T08:56:46Z",
+        "msg": "chore: upgrade opentui v0.9.12 (#67408)",
+        "bot": false
+      },
+      {
+        "sha": "0edead793ce21867354fe50385dd4f853beddb3e",
+        "parent": "edc7fad96b83c9a7ec1c0f44fee10b0dafea2602",
+        "date": "2026-12-01T02:05:45Z",
+        "msg": "feat(ai): accept Standard Schema for tool input and output (#67426)",
+        "bot": false
+      },
+      {
+        "sha": "194a2a5684a4b9d341aa827b8ffad29cd3d4960d",
+        "parent": "8e9826e837d498e49b725e7c35b9eefd201f1d7f",
+        "date": "2026-11-30T12:26:04Z",
+        "msg": "chore: upgrade opentui v0.9.10 (#67318)",
+        "bot": false
+      },
+      {
+        "sha": "8a949732e7e97f97e276b1961e9c7c9e91c1946b",
+        "parent": "7badd5f1ff817201dc1f46e6fe59b90d72dea32b",
+        "date": "2026-11-30T04:55:40Z",
+        "msg": "fix(core): pin @effect/platform-node-shared so the SDK installs one Effect (#67251)",
+        "bot": false
+      },
+      {
+        "sha": "b1f1804ac9f3f149b6419f37c49d4a68c9a9be66",
+        "parent": "8aade56771b88fe63a82cbce7f5a0dc652ac3009",
+        "date": "2026-11-30T01:05:07Z",
+        "msg": "fix(ai): bump google-auth-library to 10.9.1 (#67224)",
+        "bot": false
+      },
+      {
+        "sha": "9da4c2f3e29822a523f436599c502678bdf2c121",
+        "parent": "a6f39f9acca38292525ea32bf308592f1a16fe72",
+        "date": "2026-11-30T00:52:20Z",
+        "msg": "chore(core): remove unused internal methods and dead ambient types (#67203)",
+        "bot": false
+      },
+      {
+        "sha": "cf3ad942c0026e0125a6f112d0f429a720a0d12b",
+        "parent": "1dc0e28f4439da4101ef4fadb96c3d404d3ed459",
+        "date": "2026-11-29T20:56:02Z",
+        "msg": "chore(release): v2.4.3 (#67186)",
+        "bot": true
+      },
+      {
+        "sha": "ff756e0316d93cf734e3f5edff67c5e97335fbe6",
+        "parent": "b14fd5221f2259f84f1343d745664109d10ecd64",
+        "date": "2026-11-28T18:54:17Z",
+        "msg": "fix(core): make Noise XX work in workerd, log Link defects, and map shell start failure to 503 (#66950)",
+        "bot": false
+      },
+      {
+        "sha": "970213080c584711de640ff4ef1ebb7a80837168",
+        "parent": "136583cb1189c6ee6dff2fdf445ee31c2fd79b06",
+        "date": "2026-11-28T04:14:01Z",
+        "msg": "refactor(site): share locale helpers between site and data (#66772)",
+        "bot": false
+      }
+    ]
+  }
+]

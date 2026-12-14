@@ -1,0 +1,13 @@
+{
+  "name": "@adv/app",
+  "version": "1.0.0",
+  "type": "module",
+  "dependencies": {
+    "is-odd": "catalog:",
+    "debug": "4.3.7",
+    "postcss": "8.4.49",
+    "postcss-nested": "7.0.2",
+    "local-file-pkg": "file:../../local-file-pkg",
+    "local-link-pkg": "link:../../local-link-pkg"
+  }
+}

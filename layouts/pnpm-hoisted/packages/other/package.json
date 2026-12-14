@@ -1,0 +1,10 @@
+{
+  "name": "@exp/other",
+  "version": "1.0.0",
+  "type": "module",
+  "dependencies": {
+    "postcss": "8.5.1",
+    "postcss-nested": "7.0.2",
+    "picocolors": "1.0.0"
+  }
+}

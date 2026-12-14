@@ -1,0 +1,10 @@
+{
+  "name": "tsc-root",
+  "private": true,
+  "packageManager": "pnpm@11.24.0",
+  "devDependencies": {
+    "typescript": "5.8.2",
+    "@types/node": "22.13.10",
+    "@types/debug": "4.1.12"
+  }
+}

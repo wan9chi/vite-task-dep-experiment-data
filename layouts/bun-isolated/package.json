@@ -1,0 +1,11 @@
+{
+  "name": "bun-isolated-root",
+  "private": true,
+  "devDependencies": {
+    "esbuild": "0.25.0",
+    "picocolors": "1.1.1"
+  },
+  "workspaces": [
+    "packages/*"
+  ]
+}

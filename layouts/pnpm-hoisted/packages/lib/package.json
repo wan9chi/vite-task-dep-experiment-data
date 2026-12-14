@@ -1,0 +1,11 @@
+{
+  "name": "@exp/lib",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "./index.mjs",
+  "dependencies": {
+    "debug": "4.3.7",
+    "is-odd": "3.0.1",
+    "picocolors": "1.1.1"
+  }
+}

@@ -1,0 +1,167 @@
+[
+  {
+    "repo": "npm/cli",
+    "sha": "cfd0379684",
+    "msg": "chore: release 12.2.3",
+    "nonroot_importers": 16,
+    "changed_nonroot_count": 0,
+    "workspace_pkg_closures_changed_pct": 0.0,
+    "root_deps_changed": 0,
+    "root_deps_total": 89,
+    "direct_dep_entries_changed_pct": 0.0
+  },
+  {
+    "repo": "npm/cli",
+    "sha": "d5389363f3",
+    "msg": "deps: read-cmd-shim@7.0.1 (#10254)",
+    "nonroot_importers": 16,
+    "changed_nonroot_count": 16,
+    "workspace_pkg_closures_changed_pct": 100.0,
+    "root_deps_changed": 7,
+    "root_deps_total": 89,
+    "direct_dep_entries_changed_pct": 11.11
+  },
+  {
+    "repo": "npm/cli",
+    "sha": "60e11343e6",
+    "msg": "chore: release 12.2.2",
+    "nonroot_importers": 16,
+    "changed_nonroot_count": 0,
+    "workspace_pkg_closures_changed_pct": 0.0,
+    "root_deps_changed": 0,
+    "root_deps_total": 89,
+    "direct_dep_entries_changed_pct": 0.0
+  },
+  {
+    "repo": "npm/cli",
+    "sha": "89e955502d",
+    "msg": "deps: semver@7.8.6",
+    "nonroot_importers": 16,
+    "changed_nonroot_count": 16,
+    "workspace_pkg_closures_changed_pct": 100.0,
+    "root_deps_changed": 31,
+    "root_deps_total": 89,
+    "direct_dep_entries_changed_pct": 40.37
+  },
+  {
+    "repo": "npm/cli",
+    "sha": "158315cd9d",
+    "msg": "deps: pacote@22.0.1",
+    "nonroot_importers": 16,
+    "changed_nonroot_count": 16,
+    "workspace_pkg_closures_changed_pct": 100.0,
+    "root_deps_changed": 8,
+    "root_deps_total": 89,
+    "direct_dep_entries_changed_pct": 12.96
+  },
+  {
+    "repo": "npm/cli",
+    "sha": "820b29722a",
+    "msg": "deps: promise-spawn@10.0.1",
+    "nonroot_importers": 16,
+    "changed_nonroot_count": 16,
+    "workspace_pkg_closures_changed_pct": 100.0,
+    "root_deps_changed": 17,
+    "root_deps_total": 89,
+    "direct_dep_entries_changed_pct": 20.74
+  },
+  {
+    "repo": "npm/cli",
+    "sha": "9196a4c339",
+    "msg": "deps: bin-links@7.0.1",
+    "nonroot_importers": 16,
+    "changed_nonroot_count": 16,
+    "workspace_pkg_closures_changed_pct": 100.0,
+    "root_deps_changed": 7,
+    "root_deps_total": 89,
+    "direct_dep_entries_changed_pct": 11.11
+  },
+  {
+    "repo": "npm/cli",
+    "sha": "b34bba52a4",
+    "msg": "deps: ip-address@10.7.5",
+    "nonroot_importers": 16,
+    "changed_nonroot_count": 16,
+    "workspace_pkg_closures_changed_pct": 100.0,
+    "root_deps_changed": 16,
+    "root_deps_total": 89,
+    "direct_dep_entries_changed_pct": 18.52
+  },
+  {
+    "repo": "npm/cli",
+    "sha": "9a7e3b6588",
+    "msg": "deps: undici@6.29.1",
+    "nonroot_importers": 16,
+    "changed_nonroot_count": 16,
+    "workspace_pkg_closures_changed_pct": 100.0,
+    "root_deps_changed": 11,
+    "root_deps_total": 89,
+    "direct_dep_entries_changed_pct": 15.56
+  },
+  {
+    "repo": "npm/cli",
+    "sha": "ae98c62586",
+    "msg": "chore: release 12.2.1",
+    "nonroot_importers": 16,
+    "changed_nonroot_count": 0,
+    "workspace_pkg_closures_changed_pct": 0.0,
+    "root_deps_changed": 0,
+    "root_deps_total": 89,
+    "direct_dep_entries_changed_pct": 0.0
+  },
+  {
+    "repo": "npm/cli",
+    "sha": "7b0c2e8f7f",
+    "msg": "deps: http-cache-semantics@4.3.0",
+    "nonroot_importers": 16,
+    "changed_nonroot_count": 16,
+    "workspace_pkg_closures_changed_pct": 100.0,
+    "root_deps_changed": 16,
+    "root_deps_total": 89,
+    "direct_dep_entries_changed_pct": 18.52
+  },
+  {
+    "repo": "npm/cli",
+    "sha": "e9e99b41b6",
+    "msg": "deps: undici@6.29.0",
+    "nonroot_importers": 16,
+    "changed_nonroot_count": 16,
+    "workspace_pkg_closures_changed_pct": 100.0,
+    "root_deps_changed": 11,
+    "root_deps_total": 89,
+    "direct_dep_entries_changed_pct": 15.56
+  },
+  {
+    "repo": "npm/cli",
+    "sha": "857d7df459",
+    "msg": "deps: postcss-selector-parser@7.1.6",
+    "nonroot_importers": 16,
+    "changed_nonroot_count": 16,
+    "workspace_pkg_closures_changed_pct": 100.0,
+    "root_deps_changed": 6,
+    "root_deps_total": 89,
+    "direct_dep_entries_changed_pct": 10.37
+  },
+  {
+    "repo": "npm/cli",
+    "sha": "bc7bb3aed8",
+    "msg": "deps: ip-address@10.7.2",
+    "nonroot_importers": 16,
+    "changed_nonroot_count": 16,
+    "workspace_pkg_closures_changed_pct": 100.0,
+    "root_deps_changed": 16,
+    "root_deps_total": 89,
+    "direct_dep_entries_changed_pct": 18.52
+  },
+  {
+    "repo": "npm/cli",
+    "sha": "761436020d",
+    "msg": "deps: brace-expansion@5.0.12",
+    "nonroot_importers": 16,
+    "changed_nonroot_count": 16,
+    "workspace_pkg_closures_changed_pct": 100.0,
+    "root_deps_changed": 30,
+    "root_deps_total": 89,
+    "direct_dep_entries_changed_pct": 35.19
+  }
+]

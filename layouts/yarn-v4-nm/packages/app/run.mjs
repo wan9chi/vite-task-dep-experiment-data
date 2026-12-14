@@ -1,0 +1,1 @@
+import { compute } from '@exp/lib'; import ms from 'my-ms'; import postcss from 'postcss'; import nested from 'postcss-nested'; console.log(JSON.stringify({ odd: compute(3), ms: ms('1s'), css: postcss([nested()]).process('.a { .b { color: red; } }', { from: undefined }).css }));

@@ -1,0 +1,11 @@
+{
+  "name": "yarn-v4-nm-root",
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ],
+  "devDependencies": {
+    "esbuild": "0.25.0",
+    "picocolors": "1.1.1"
+  }
+}
