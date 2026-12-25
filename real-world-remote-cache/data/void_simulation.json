@@ -1,0 +1,4415 @@
+{
+  "repo": "void",
+  "since": "2026-09-14T00:00:00Z",
+  "commits_simulated": 2466,
+  "lockfile_commits_seen": 144,
+  "tasks_total": 100,
+  "tasks_monorepo": 100,
+  "tasks_server_files": 0,
+  "summaries": {
+    "all_tasks": {
+      "total_execs": 246600,
+      "strategies": {
+        "whole_root_lockfile": {
+          "hits": 119276,
+          "hit_rate_pct": 48.3682,
+          "fm_vs_rfc": 4700,
+          "fm_vs_rfc_pct_all": 1.9059,
+          "fm_vs_rfc_pct_hits_lost": 3.7911,
+          "fm_vs_oracle": 5497,
+          "fm_vs_oracle_pct_all": 2.2291,
+          "fm_vs_oracle_pct_hits_lost": 4.4056
+        },
+        "whole_installed_lockfile": {
+          "hits": 119345,
+          "hit_rate_pct": 48.3962,
+          "fm_vs_rfc": 4631,
+          "fm_vs_rfc_pct_all": 1.8779,
+          "fm_vs_rfc_pct_hits_lost": 3.7354,
+          "fm_vs_oracle": 5428,
+          "fm_vs_oracle_pct_all": 2.2011,
+          "fm_vs_oracle_pct_hits_lost": 4.3503
+        },
+        "per_pkg_all_root": {
+          "hits": 123628,
+          "hit_rate_pct": 50.133,
+          "fm_vs_rfc": 348,
+          "fm_vs_rfc_pct_all": 0.1411,
+          "fm_vs_rfc_pct_hits_lost": 0.2807,
+          "fm_vs_oracle": 1145,
+          "fm_vs_oracle_pct_all": 0.4643,
+          "fm_vs_oracle_pct_hits_lost": 0.9177
+        },
+        "per_pkg_task_root": {
+          "hits": 123847,
+          "hit_rate_pct": 50.2218,
+          "fm_vs_rfc": 163,
+          "fm_vs_rfc_pct_all": 0.0661,
+          "fm_vs_rfc_pct_hits_lost": 0.1315,
+          "fm_vs_oracle": 960,
+          "fm_vs_oracle_pct_all": 0.3893,
+          "fm_vs_oracle_pct_hits_lost": 0.7694
+        },
+        "per_task_rfc": {
+          "hits": 123976,
+          "hit_rate_pct": 50.2741,
+          "fm_vs_rfc": 0,
+          "fm_vs_rfc_pct_all": 0.0,
+          "fm_vs_rfc_pct_hits_lost": 0.0,
+          "fm_vs_oracle": 797,
+          "fm_vs_oracle_pct_all": 0.3232,
+          "fm_vs_oracle_pct_hits_lost": 0.6388
+        },
+        "ideal_per_file": {
+          "hits": 124773,
+          "hit_rate_pct": 50.5973,
+          "fm_vs_rfc": 0,
+          "fm_vs_rfc_pct_all": 0.0,
+          "fm_vs_rfc_pct_hits_lost": 0.0,
+          "fm_vs_oracle": 0,
+          "fm_vs_oracle_pct_all": 0.0,
+          "fm_vs_oracle_pct_hits_lost": 0.0
+        }
+      },
+      "by_type": {
+        "build": {
+          "runs": 110970,
+          "whole_hits": 52564,
+          "rfc_hits": 54469,
+          "oracle_hits": 54818,
+          "whole_fm_vs_rfc": 1905,
+          "whole_fm_vs_oracle": 2254,
+          "per_pkg_task_root_hits": 54430,
+          "per_pkg_task_root_fm_vs_rfc": 47
+        },
+        "lint": {
+          "runs": 2466,
+          "whole_hits": 256,
+          "rfc_hits": 269,
+          "oracle_hits": 273,
+          "whole_fm_vs_rfc": 13,
+          "whole_fm_vs_oracle": 17,
+          "per_pkg_task_root_hits": 257,
+          "per_pkg_task_root_fm_vs_rfc": 12
+        },
+        "test": {
+          "runs": 49320,
+          "whole_hits": 24090,
+          "rfc_hits": 25133,
+          "oracle_hits": 25320,
+          "whole_fm_vs_rfc": 1043,
+          "whole_fm_vs_oracle": 1230,
+          "per_pkg_task_root_hits": 25103,
+          "per_pkg_task_root_fm_vs_rfc": 30
+        },
+        "typecheck": {
+          "runs": 83844,
+          "whole_hits": 42366,
+          "rfc_hits": 44105,
+          "oracle_hits": 44362,
+          "whole_fm_vs_rfc": 1739,
+          "whole_fm_vs_oracle": 1996,
+          "per_pkg_task_root_hits": 44057,
+          "per_pkg_task_root_fm_vs_rfc": 74
+        }
+      },
+      "by_pkg": {
+        "platform/packages/security-scanner": {
+          "runs": 7398,
+          "whole_hits": 6687,
+          "rfc_hits": 7028,
+          "whole_fm_vs_rfc": 341,
+          "pct_all": 4.6094,
+          "pct_hits_lost": 4.852
+        },
+        "packages/deploy-core": {
+          "runs": 7398,
+          "whole_hits": 6448,
+          "rfc_hits": 6766,
+          "whole_fm_vs_rfc": 318,
+          "pct_all": 4.2985,
+          "pct_hits_lost": 4.7
+        },
+        "packages/create-void": {
+          "runs": 7398,
+          "whole_hits": 6491,
+          "rfc_hits": 6794,
+          "whole_fm_vs_rfc": 303,
+          "pct_all": 4.0957,
+          "pct_hits_lost": 4.4598
+        },
+        "packages/deploy-cloudflare": {
+          "runs": 7398,
+          "whole_hits": 6225,
+          "rfc_hits": 6511,
+          "whole_fm_vs_rfc": 286,
+          "pct_all": 3.8659,
+          "pct_hits_lost": 4.3926
+        },
+        "packages/edge": {
+          "runs": 7398,
+          "whole_hits": 6410,
+          "rfc_hits": 6694,
+          "whole_fm_vs_rfc": 284,
+          "pct_all": 3.8389,
+          "pct_hits_lost": 4.2426
+        },
+        "packages/isr": {
+          "runs": 7398,
+          "whole_hits": 6376,
+          "rfc_hits": 6654,
+          "whole_fm_vs_rfc": 278,
+          "pct_all": 3.7578,
+          "pct_hits_lost": 4.1779
+        },
+        "packages/platform": {
+          "runs": 7398,
+          "whole_hits": 6029,
+          "rfc_hits": 6279,
+          "whole_fm_vs_rfc": 250,
+          "pct_all": 3.3793,
+          "pct_hits_lost": 3.9815
+        },
+        "platform/packages/tail": {
+          "runs": 4932,
+          "whole_hits": 4367,
+          "rfc_hits": 4586,
+          "whole_fm_vs_rfc": 219,
+          "pct_all": 4.4404,
+          "pct_hits_lost": 4.7754
+        },
+        "packages/react": {
+          "runs": 7398,
+          "whole_hits": 2833,
+          "rfc_hits": 2938,
+          "whole_fm_vs_rfc": 105,
+          "pct_all": 1.4193,
+          "pct_hits_lost": 3.5739
+        },
+        "packages/solid": {
+          "runs": 7398,
+          "whole_hits": 2851,
+          "rfc_hits": 2956,
+          "whole_fm_vs_rfc": 105,
+          "pct_all": 1.4193,
+          "pct_hits_lost": 3.5521
+        },
+        "packages/vue": {
+          "runs": 7398,
+          "whole_hits": 2862,
+          "rfc_hits": 2967,
+          "whole_fm_vs_rfc": 105,
+          "pct_all": 1.4193,
+          "pct_hits_lost": 3.5389
+        },
+        "packages/svelte": {
+          "runs": 7398,
+          "whole_hits": 2867,
+          "rfc_hits": 2969,
+          "whole_fm_vs_rfc": 102,
+          "pct_all": 1.3788,
+          "pct_hits_lost": 3.4355
+        },
+        "packages/void": {
+          "runs": 7398,
+          "whole_hits": 2508,
+          "rfc_hits": 2606,
+          "whole_fm_vs_rfc": 98,
+          "pct_all": 1.3247,
+          "pct_hits_lost": 3.7606
+        },
+        "packages/md": {
+          "runs": 7398,
+          "whole_hits": 2880,
+          "rfc_hits": 2977,
+          "whole_fm_vs_rfc": 97,
+          "pct_all": 1.3112,
+          "pct_hits_lost": 3.2583
+        },
+        "playground/http-errors": {
+          "runs": 4932,
+          "whole_hits": 1983,
+          "rfc_hits": 2051,
+          "whole_fm_vs_rfc": 68,
+          "pct_all": 1.3788,
+          "pct_hits_lost": 3.3155
+        },
+        "playground/image-gen": {
+          "runs": 4932,
+          "whole_hits": 1981,
+          "rfc_hits": 2049,
+          "whole_fm_vs_rfc": 68,
+          "pct_all": 1.3788,
+          "pct_hits_lost": 3.3187
+        },
+        "playground/kitchen-sink": {
+          "runs": 4932,
+          "whole_hits": 1999,
+          "rfc_hits": 2067,
+          "whole_fm_vs_rfc": 68,
+          "pct_all": 1.3788,
+          "pct_hits_lost": 3.2898
+        },
+        "playground/mysql-test": {
+          "runs": 4932,
+          "whole_hits": 2024,
+          "rfc_hits": 2092,
+          "whole_fm_vs_rfc": 68,
+          "pct_all": 1.3788,
+          "pct_hits_lost": 3.2505
+        },
+        "playground/pg-api-test": {
+          "runs": 4932,
+          "whole_hits": 2024,
+          "rfc_hits": 2092,
+          "whole_fm_vs_rfc": 68,
+          "pct_all": 1.3788,
+          "pct_hits_lost": 3.2505
+        },
+        "playground/pg-test": {
+          "runs": 4932,
+          "whole_hits": 1977,
+          "rfc_hits": 2045,
+          "whole_fm_vs_rfc": 68,
+          "pct_all": 1.3788,
+          "pct_hits_lost": 3.3252
+        },
+        "playground/react-pages": {
+          "runs": 4932,
+          "whole_hits": 1977,
+          "rfc_hits": 2045,
+          "whole_fm_vs_rfc": 68,
+          "pct_all": 1.3788,
+          "pct_hits_lost": 3.3252
+        },
+        "playground/server-auth-errors": {
+          "runs": 4932,
+          "whole_hits": 1981,
+          "rfc_hits": 2049,
+          "whole_fm_vs_rfc": 68,
+          "pct_all": 1.3788,
+          "pct_hits_lost": 3.3187
+        },
+        "playground/solid-pages": {
+          "runs": 4932,
+          "whole_hits": 1987,
+          "rfc_hits": 2055,
+          "whole_fm_vs_rfc": 68,
+          "pct_all": 1.3788,
+          "pct_hits_lost": 3.309
+        },
+        "playground/spa": {
+          "runs": 4932,
+          "whole_hits": 2020,
+          "rfc_hits": 2088,
+          "whole_fm_vs_rfc": 68,
+          "pct_all": 1.3788,
+          "pct_hits_lost": 3.2567
+        },
+        "playground/vue-pages": {
+          "runs": 4932,
+          "whole_hits": 1997,
+          "rfc_hits": 2065,
+          "whole_fm_vs_rfc": 68,
+          "pct_all": 1.3788,
+          "pct_hits_lost": 3.293
+        },
+        "playground/websockets": {
+          "runs": 4932,
+          "whole_hits": 1979,
+          "rfc_hits": 2047,
+          "whole_fm_vs_rfc": 68,
+          "pct_all": 1.3788,
+          "pct_hits_lost": 3.3219
+        },
+        "playground/svelte-pages": {
+          "runs": 4932,
+          "whole_hits": 1999,
+          "rfc_hits": 2065,
+          "whole_fm_vs_rfc": 66,
+          "pct_all": 1.3382,
+          "pct_hits_lost": 3.1961
+        },
+        "playground/sveltekit": {
+          "runs": 4932,
+          "whole_hits": 2020,
+          "rfc_hits": 2085,
+          "whole_fm_vs_rfc": 65,
+          "pct_all": 1.3179,
+          "pct_hits_lost": 3.1175
+        },
+        "platform/packages/dashboard": {
+          "runs": 7398,
+          "whole_hits": 1951,
+          "rfc_hits": 2014,
+          "whole_fm_vs_rfc": 63,
+          "pct_all": 0.8516,
+          "pct_hits_lost": 3.1281
+        },
+        "playground/markdown-blog": {
+          "runs": 4932,
+          "whole_hits": 1987,
+          "rfc_hits": 2049,
+          "whole_fm_vs_rfc": 62,
+          "pct_all": 1.2571,
+          "pct_hits_lost": 3.0259
+        },
+        "docs": {
+          "runs": 4932,
+          "whole_hits": 1389,
+          "rfc_hits": 1445,
+          "whole_fm_vs_rfc": 56,
+          "pct_all": 1.1354,
+          "pct_hits_lost": 3.8754
+        },
+        "platform/packages/api": {
+          "runs": 4932,
+          "whole_hits": 1229,
+          "rfc_hits": 1282,
+          "whole_fm_vs_rfc": 53,
+          "pct_all": 1.0746,
+          "pct_hits_lost": 4.1342
+        },
+        "platform/packages/dispatch": {
+          "runs": 4932,
+          "whole_hits": 1232,
+          "rfc_hits": 1281,
+          "whole_fm_vs_rfc": 49,
+          "pct_all": 0.9935,
+          "pct_hits_lost": 3.8251
+        },
+        "platform/packages/email-gateway": {
+          "runs": 4932,
+          "whole_hits": 1250,
+          "rfc_hits": 1299,
+          "whole_fm_vs_rfc": 49,
+          "pct_all": 0.9935,
+          "pct_hits_lost": 3.7721
+        },
+        "platform/packages/proxy": {
+          "runs": 4932,
+          "whole_hits": 1251,
+          "rfc_hits": 1300,
+          "whole_fm_vs_rfc": 49,
+          "pct_all": 0.9935,
+          "pct_hits_lost": 3.7692
+        },
+        "playground/astro": {
+          "runs": 2466,
+          "whole_hits": 1004,
+          "rfc_hits": 1036,
+          "whole_fm_vs_rfc": 32,
+          "pct_all": 1.2976,
+          "pct_hits_lost": 3.0888
+        },
+        "playground/node-app": {
+          "runs": 2466,
+          "whole_hits": 985,
+          "rfc_hits": 1017,
+          "whole_fm_vs_rfc": 32,
+          "pct_all": 1.2976,
+          "pct_hits_lost": 3.1465
+        },
+        "playground/node-static": {
+          "runs": 2466,
+          "whole_hits": 984,
+          "rfc_hits": 1016,
+          "whole_fm_vs_rfc": 32,
+          "pct_all": 1.2976,
+          "pct_hits_lost": 3.1496
+        },
+        "playground/nuxt": {
+          "runs": 2466,
+          "whole_hits": 1002,
+          "rfc_hits": 1034,
+          "whole_fm_vs_rfc": 32,
+          "pct_all": 1.2976,
+          "pct_hits_lost": 3.0948
+        },
+        "playground/react-router": {
+          "runs": 2466,
+          "whole_hits": 1002,
+          "rfc_hits": 1034,
+          "whole_fm_vs_rfc": 32,
+          "pct_all": 1.2976,
+          "pct_hits_lost": 3.0948
+        },
+        "playground/ssr": {
+          "runs": 2466,
+          "whole_hits": 1005,
+          "rfc_hits": 1037,
+          "whole_fm_vs_rfc": 32,
+          "pct_all": 1.2976,
+          "pct_hits_lost": 3.0858
+        },
+        "playground/static-pages": {
+          "runs": 2466,
+          "whole_hits": 994,
+          "rfc_hits": 1026,
+          "whole_fm_vs_rfc": 32,
+          "pct_all": 1.2976,
+          "pct_hits_lost": 3.1189
+        },
+        "playground/tanstack-solid-start": {
+          "runs": 2466,
+          "whole_hits": 1006,
+          "rfc_hits": 1038,
+          "whole_fm_vs_rfc": 32,
+          "pct_all": 1.2976,
+          "pct_hits_lost": 3.0829
+        },
+        "playground/vinext-app": {
+          "runs": 2466,
+          "whole_hits": 1004,
+          "rfc_hits": 1036,
+          "whole_fm_vs_rfc": 32,
+          "pct_all": 1.2976,
+          "pct_hits_lost": 3.0888
+        },
+        "playground/vinext-pages": {
+          "runs": 2466,
+          "whole_hits": 1005,
+          "rfc_hits": 1037,
+          "whole_fm_vs_rfc": 32,
+          "pct_all": 1.2976,
+          "pct_hits_lost": 3.0858
+        },
+        "playground/analog": {
+          "runs": 2466,
+          "whole_hits": 1005,
+          "rfc_hits": 1036,
+          "whole_fm_vs_rfc": 31,
+          "pct_all": 1.2571,
+          "pct_hits_lost": 2.9923
+        },
+        "playground/tanstack-start": {
+          "runs": 2466,
+          "whole_hits": 1004,
+          "rfc_hits": 1035,
+          "whole_fm_vs_rfc": 31,
+          "pct_all": 1.2571,
+          "pct_hits_lost": 2.9952
+        },
+        "playground/named-layouts": {
+          "runs": 2466,
+          "whole_hits": 980,
+          "rfc_hits": 1009,
+          "whole_fm_vs_rfc": 29,
+          "pct_all": 1.176,
+          "pct_hits_lost": 2.8741
+        },
+        "playground/zero-js": {
+          "runs": 2466,
+          "whole_hits": 988,
+          "rfc_hits": 1017,
+          "whole_fm_vs_rfc": 29,
+          "pct_all": 1.176,
+          "pct_hits_lost": 2.8515
+        },
+        "playground/node-static-md": {
+          "runs": 2466,
+          "whole_hits": 981,
+          "rfc_hits": 1009,
+          "whole_fm_vs_rfc": 28,
+          "pct_all": 1.1354,
+          "pct_hits_lost": 2.775
+        },
+        ".": {
+          "runs": 2466,
+          "whole_hits": 256,
+          "rfc_hits": 269,
+          "whole_fm_vs_rfc": 13,
+          "pct_all": 0.5272,
+          "pct_hits_lost": 4.8327
+        }
+      }
+    },
+    "ci_today": {
+      "total_execs": 194814,
+      "strategies": {
+        "whole_root_lockfile": {
+          "hits": 94930,
+          "hit_rate_pct": 48.7285,
+          "fm_vs_rfc": 3644,
+          "fm_vs_rfc_pct_all": 1.8705,
+          "fm_vs_rfc_pct_hits_lost": 3.6967,
+          "fm_vs_oracle": 4250,
+          "fm_vs_oracle_pct_all": 2.1816,
+          "fm_vs_oracle_pct_hits_lost": 4.2851
+        },
+        "whole_installed_lockfile": {
+          "hits": 94979,
+          "hit_rate_pct": 48.7537,
+          "fm_vs_rfc": 3595,
+          "fm_vs_rfc_pct_all": 1.8453,
+          "fm_vs_rfc_pct_hits_lost": 3.647,
+          "fm_vs_oracle": 4201,
+          "fm_vs_oracle_pct_all": 2.1564,
+          "fm_vs_oracle_pct_hits_lost": 4.2357
+        },
+        "per_pkg_all_root": {
+          "hits": 98299,
+          "hit_rate_pct": 50.4579,
+          "fm_vs_rfc": 275,
+          "fm_vs_rfc_pct_all": 0.1412,
+          "fm_vs_rfc_pct_hits_lost": 0.279,
+          "fm_vs_oracle": 881,
+          "fm_vs_oracle_pct_all": 0.4522,
+          "fm_vs_oracle_pct_hits_lost": 0.8883
+        },
+        "per_pkg_task_root": {
+          "hits": 98487,
+          "hit_rate_pct": 50.5544,
+          "fm_vs_rfc": 121,
+          "fm_vs_rfc_pct_all": 0.0621,
+          "fm_vs_rfc_pct_hits_lost": 0.1228,
+          "fm_vs_oracle": 727,
+          "fm_vs_oracle_pct_all": 0.3732,
+          "fm_vs_oracle_pct_hits_lost": 0.733
+        },
+        "per_task_rfc": {
+          "hits": 98574,
+          "hit_rate_pct": 50.599,
+          "fm_vs_rfc": 0,
+          "fm_vs_rfc_pct_all": 0.0,
+          "fm_vs_rfc_pct_hits_lost": 0.0,
+          "fm_vs_oracle": 606,
+          "fm_vs_oracle_pct_all": 0.3111,
+          "fm_vs_oracle_pct_hits_lost": 0.611
+        },
+        "ideal_per_file": {
+          "hits": 99180,
+          "hit_rate_pct": 50.9101,
+          "fm_vs_rfc": 0,
+          "fm_vs_rfc_pct_all": 0.0,
+          "fm_vs_rfc_pct_hits_lost": 0.0,
+          "fm_vs_oracle": 0,
+          "fm_vs_oracle_pct_all": 0.0,
+          "fm_vs_oracle_pct_hits_lost": 0.0
+        }
+      },
+      "by_type": {
+        "build": {
+          "runs": 110970,
+          "whole_hits": 52564,
+          "rfc_hits": 54469,
+          "oracle_hits": 54818,
+          "whole_fm_vs_rfc": 1905,
+          "whole_fm_vs_oracle": 2254,
+          "per_pkg_task_root_hits": 54430,
+          "per_pkg_task_root_fm_vs_rfc": 47
+        },
+        "typecheck": {
+          "runs": 83844,
+          "whole_hits": 42366,
+          "rfc_hits": 44105,
+          "oracle_hits": 44362,
+          "whole_fm_vs_rfc": 1739,
+          "whole_fm_vs_oracle": 1996,
+          "per_pkg_task_root_hits": 44057,
+          "per_pkg_task_root_fm_vs_rfc": 74
+        }
+      },
+      "by_pkg": {
+        "platform/packages/security-scanner": {
+          "runs": 4932,
+          "whole_hits": 4636,
+          "rfc_hits": 4881,
+          "whole_fm_vs_rfc": 245,
+          "pct_all": 4.9676,
+          "pct_hits_lost": 5.0195
+        },
+        "packages/deploy-core": {
+          "runs": 4932,
+          "whole_hits": 4468,
+          "rfc_hits": 4696,
+          "whole_fm_vs_rfc": 228,
+          "pct_all": 4.6229,
+          "pct_hits_lost": 4.8552
+        },
+        "packages/create-void": {
+          "runs": 4932,
+          "whole_hits": 4502,
+          "rfc_hits": 4713,
+          "whole_fm_vs_rfc": 211,
+          "pct_all": 4.2782,
+          "pct_hits_lost": 4.477
+        },
+        "packages/deploy-cloudflare": {
+          "runs": 4932,
+          "whole_hits": 4316,
+          "rfc_hits": 4514,
+          "whole_fm_vs_rfc": 198,
+          "pct_all": 4.0146,
+          "pct_hits_lost": 4.3864
+        },
+        "packages/edge": {
+          "runs": 4932,
+          "whole_hits": 4436,
+          "rfc_hits": 4633,
+          "whole_fm_vs_rfc": 197,
+          "pct_all": 3.9943,
+          "pct_hits_lost": 4.2521
+        },
+        "packages/isr": {
+          "runs": 4932,
+          "whole_hits": 4412,
+          "rfc_hits": 4606,
+          "whole_fm_vs_rfc": 194,
+          "pct_all": 3.9335,
+          "pct_hits_lost": 4.2119
+        },
+        "packages/platform": {
+          "runs": 4932,
+          "whole_hits": 4176,
+          "rfc_hits": 4350,
+          "whole_fm_vs_rfc": 174,
+          "pct_all": 3.528,
+          "pct_hits_lost": 4.0
+        },
+        "platform/packages/tail": {
+          "runs": 2466,
+          "whole_hits": 2317,
+          "rfc_hits": 2441,
+          "whole_fm_vs_rfc": 124,
+          "pct_all": 5.0284,
+          "pct_hits_lost": 5.0799
+        },
+        "packages/react": {
+          "runs": 4932,
+          "whole_hits": 1994,
+          "rfc_hits": 2066,
+          "whole_fm_vs_rfc": 72,
+          "pct_all": 1.4599,
+          "pct_hits_lost": 3.485
+        },
+        "packages/solid": {
+          "runs": 4932,
+          "whole_hits": 2004,
+          "rfc_hits": 2076,
+          "whole_fm_vs_rfc": 72,
+          "pct_all": 1.4599,
+          "pct_hits_lost": 3.4682
+        },
+        "packages/vue": {
+          "runs": 4932,
+          "whole_hits": 2012,
+          "rfc_hits": 2084,
+          "whole_fm_vs_rfc": 72,
+          "pct_all": 1.4599,
+          "pct_hits_lost": 3.4549
+        },
+        "packages/svelte": {
+          "runs": 4932,
+          "whole_hits": 2014,
+          "rfc_hits": 2084,
+          "whole_fm_vs_rfc": 70,
+          "pct_all": 1.4193,
+          "pct_hits_lost": 3.3589
+        },
+        "playground/http-errors": {
+          "runs": 4932,
+          "whole_hits": 1983,
+          "rfc_hits": 2051,
+          "whole_fm_vs_rfc": 68,
+          "pct_all": 1.3788,
+          "pct_hits_lost": 3.3155
+        },
+        "playground/image-gen": {
+          "runs": 4932,
+          "whole_hits": 1981,
+          "rfc_hits": 2049,
+          "whole_fm_vs_rfc": 68,
+          "pct_all": 1.3788,
+          "pct_hits_lost": 3.3187
+        },
+        "playground/kitchen-sink": {
+          "runs": 4932,
+          "whole_hits": 1999,
+          "rfc_hits": 2067,
+          "whole_fm_vs_rfc": 68,
+          "pct_all": 1.3788,
+          "pct_hits_lost": 3.2898
+        },
+        "playground/mysql-test": {
+          "runs": 4932,
+          "whole_hits": 2024,
+          "rfc_hits": 2092,
+          "whole_fm_vs_rfc": 68,
+          "pct_all": 1.3788,
+          "pct_hits_lost": 3.2505
+        },
+        "playground/pg-api-test": {
+          "runs": 4932,
+          "whole_hits": 2024,
+          "rfc_hits": 2092,
+          "whole_fm_vs_rfc": 68,
+          "pct_all": 1.3788,
+          "pct_hits_lost": 3.2505
+        },
+        "playground/pg-test": {
+          "runs": 4932,
+          "whole_hits": 1977,
+          "rfc_hits": 2045,
+          "whole_fm_vs_rfc": 68,
+          "pct_all": 1.3788,
+          "pct_hits_lost": 3.3252
+        },
+        "playground/react-pages": {
+          "runs": 4932,
+          "whole_hits": 1977,
+          "rfc_hits": 2045,
+          "whole_fm_vs_rfc": 68,
+          "pct_all": 1.3788,
+          "pct_hits_lost": 3.3252
+        },
+        "playground/server-auth-errors": {
+          "runs": 4932,
+          "whole_hits": 1981,
+          "rfc_hits": 2049,
+          "whole_fm_vs_rfc": 68,
+          "pct_all": 1.3788,
+          "pct_hits_lost": 3.3187
+        },
+        "playground/solid-pages": {
+          "runs": 4932,
+          "whole_hits": 1987,
+          "rfc_hits": 2055,
+          "whole_fm_vs_rfc": 68,
+          "pct_all": 1.3788,
+          "pct_hits_lost": 3.309
+        },
+        "playground/spa": {
+          "runs": 4932,
+          "whole_hits": 2020,
+          "rfc_hits": 2088,
+          "whole_fm_vs_rfc": 68,
+          "pct_all": 1.3788,
+          "pct_hits_lost": 3.2567
+        },
+        "playground/vue-pages": {
+          "runs": 4932,
+          "whole_hits": 1997,
+          "rfc_hits": 2065,
+          "whole_fm_vs_rfc": 68,
+          "pct_all": 1.3788,
+          "pct_hits_lost": 3.293
+        },
+        "playground/websockets": {
+          "runs": 4932,
+          "whole_hits": 1979,
+          "rfc_hits": 2047,
+          "whole_fm_vs_rfc": 68,
+          "pct_all": 1.3788,
+          "pct_hits_lost": 3.3219
+        },
+        "packages/md": {
+          "runs": 4932,
+          "whole_hits": 2024,
+          "rfc_hits": 2090,
+          "whole_fm_vs_rfc": 66,
+          "pct_all": 1.3382,
+          "pct_hits_lost": 3.1579
+        },
+        "playground/svelte-pages": {
+          "runs": 4932,
+          "whole_hits": 1999,
+          "rfc_hits": 2065,
+          "whole_fm_vs_rfc": 66,
+          "pct_all": 1.3382,
+          "pct_hits_lost": 3.1961
+        },
+        "packages/void": {
+          "runs": 4932,
+          "whole_hits": 1787,
+          "rfc_hits": 1852,
+          "whole_fm_vs_rfc": 65,
+          "pct_all": 1.3179,
+          "pct_hits_lost": 3.5097
+        },
+        "playground/sveltekit": {
+          "runs": 4932,
+          "whole_hits": 2020,
+          "rfc_hits": 2085,
+          "whole_fm_vs_rfc": 65,
+          "pct_all": 1.3179,
+          "pct_hits_lost": 3.1175
+        },
+        "playground/markdown-blog": {
+          "runs": 4932,
+          "whole_hits": 1987,
+          "rfc_hits": 2049,
+          "whole_fm_vs_rfc": 62,
+          "pct_all": 1.2571,
+          "pct_hits_lost": 3.0259
+        },
+        "platform/packages/dashboard": {
+          "runs": 4932,
+          "whole_hits": 1394,
+          "rfc_hits": 1438,
+          "whole_fm_vs_rfc": 44,
+          "pct_all": 0.8921,
+          "pct_hits_lost": 3.0598
+        },
+        "playground/astro": {
+          "runs": 2466,
+          "whole_hits": 1004,
+          "rfc_hits": 1036,
+          "whole_fm_vs_rfc": 32,
+          "pct_all": 1.2976,
+          "pct_hits_lost": 3.0888
+        },
+        "playground/node-app": {
+          "runs": 2466,
+          "whole_hits": 985,
+          "rfc_hits": 1017,
+          "whole_fm_vs_rfc": 32,
+          "pct_all": 1.2976,
+          "pct_hits_lost": 3.1465
+        },
+        "playground/node-static": {
+          "runs": 2466,
+          "whole_hits": 984,
+          "rfc_hits": 1016,
+          "whole_fm_vs_rfc": 32,
+          "pct_all": 1.2976,
+          "pct_hits_lost": 3.1496
+        },
+        "playground/nuxt": {
+          "runs": 2466,
+          "whole_hits": 1002,
+          "rfc_hits": 1034,
+          "whole_fm_vs_rfc": 32,
+          "pct_all": 1.2976,
+          "pct_hits_lost": 3.0948
+        },
+        "playground/react-router": {
+          "runs": 2466,
+          "whole_hits": 1002,
+          "rfc_hits": 1034,
+          "whole_fm_vs_rfc": 32,
+          "pct_all": 1.2976,
+          "pct_hits_lost": 3.0948
+        },
+        "playground/ssr": {
+          "runs": 2466,
+          "whole_hits": 1005,
+          "rfc_hits": 1037,
+          "whole_fm_vs_rfc": 32,
+          "pct_all": 1.2976,
+          "pct_hits_lost": 3.0858
+        },
+        "playground/static-pages": {
+          "runs": 2466,
+          "whole_hits": 994,
+          "rfc_hits": 1026,
+          "whole_fm_vs_rfc": 32,
+          "pct_all": 1.2976,
+          "pct_hits_lost": 3.1189
+        },
+        "playground/tanstack-solid-start": {
+          "runs": 2466,
+          "whole_hits": 1006,
+          "rfc_hits": 1038,
+          "whole_fm_vs_rfc": 32,
+          "pct_all": 1.2976,
+          "pct_hits_lost": 3.0829
+        },
+        "playground/vinext-app": {
+          "runs": 2466,
+          "whole_hits": 1004,
+          "rfc_hits": 1036,
+          "whole_fm_vs_rfc": 32,
+          "pct_all": 1.2976,
+          "pct_hits_lost": 3.0888
+        },
+        "playground/vinext-pages": {
+          "runs": 2466,
+          "whole_hits": 1005,
+          "rfc_hits": 1037,
+          "whole_fm_vs_rfc": 32,
+          "pct_all": 1.2976,
+          "pct_hits_lost": 3.0858
+        },
+        "playground/analog": {
+          "runs": 2466,
+          "whole_hits": 1005,
+          "rfc_hits": 1036,
+          "whole_fm_vs_rfc": 31,
+          "pct_all": 1.2571,
+          "pct_hits_lost": 2.9923
+        },
+        "playground/tanstack-start": {
+          "runs": 2466,
+          "whole_hits": 1004,
+          "rfc_hits": 1035,
+          "whole_fm_vs_rfc": 31,
+          "pct_all": 1.2571,
+          "pct_hits_lost": 2.9952
+        },
+        "docs": {
+          "runs": 2466,
+          "whole_hits": 769,
+          "rfc_hits": 798,
+          "whole_fm_vs_rfc": 29,
+          "pct_all": 1.176,
+          "pct_hits_lost": 3.6341
+        },
+        "playground/named-layouts": {
+          "runs": 2466,
+          "whole_hits": 980,
+          "rfc_hits": 1009,
+          "whole_fm_vs_rfc": 29,
+          "pct_all": 1.176,
+          "pct_hits_lost": 2.8741
+        },
+        "playground/zero-js": {
+          "runs": 2466,
+          "whole_hits": 988,
+          "rfc_hits": 1017,
+          "whole_fm_vs_rfc": 29,
+          "pct_all": 1.176,
+          "pct_hits_lost": 2.8515
+        },
+        "playground/node-static-md": {
+          "runs": 2466,
+          "whole_hits": 981,
+          "rfc_hits": 1009,
+          "whole_fm_vs_rfc": 28,
+          "pct_all": 1.1354,
+          "pct_hits_lost": 2.775
+        },
+        "platform/packages/api": {
+          "runs": 2466,
+          "whole_hits": 704,
+          "rfc_hits": 732,
+          "whole_fm_vs_rfc": 28,
+          "pct_all": 1.1354,
+          "pct_hits_lost": 3.8251
+        },
+        "platform/packages/dispatch": {
+          "runs": 2466,
+          "whole_hits": 692,
+          "rfc_hits": 718,
+          "whole_fm_vs_rfc": 26,
+          "pct_all": 1.0543,
+          "pct_hits_lost": 3.6212
+        },
+        "platform/packages/email-gateway": {
+          "runs": 2466,
+          "whole_hits": 694,
+          "rfc_hits": 720,
+          "whole_fm_vs_rfc": 26,
+          "pct_all": 1.0543,
+          "pct_hits_lost": 3.6111
+        },
+        "platform/packages/proxy": {
+          "runs": 2466,
+          "whole_hits": 695,
+          "rfc_hits": 721,
+          "whole_fm_vs_rfc": 26,
+          "pct_all": 1.0543,
+          "pct_hits_lost": 3.6061
+        }
+      }
+    },
+    "monorepo_pkg_level": {
+      "total_execs": 246600,
+      "strategies": {
+        "whole_root_lockfile": {
+          "hits": 119276,
+          "hit_rate_pct": 48.3682,
+          "fm_vs_rfc": 4700,
+          "fm_vs_rfc_pct_all": 1.9059,
+          "fm_vs_rfc_pct_hits_lost": 3.7911,
+          "fm_vs_oracle": 5497,
+          "fm_vs_oracle_pct_all": 2.2291,
+          "fm_vs_oracle_pct_hits_lost": 4.4056
+        },
+        "whole_installed_lockfile": {
+          "hits": 119345,
+          "hit_rate_pct": 48.3962,
+          "fm_vs_rfc": 4631,
+          "fm_vs_rfc_pct_all": 1.8779,
+          "fm_vs_rfc_pct_hits_lost": 3.7354,
+          "fm_vs_oracle": 5428,
+          "fm_vs_oracle_pct_all": 2.2011,
+          "fm_vs_oracle_pct_hits_lost": 4.3503
+        },
+        "per_pkg_all_root": {
+          "hits": 123628,
+          "hit_rate_pct": 50.133,
+          "fm_vs_rfc": 348,
+          "fm_vs_rfc_pct_all": 0.1411,
+          "fm_vs_rfc_pct_hits_lost": 0.2807,
+          "fm_vs_oracle": 1145,
+          "fm_vs_oracle_pct_all": 0.4643,
+          "fm_vs_oracle_pct_hits_lost": 0.9177
+        },
+        "per_pkg_task_root": {
+          "hits": 123847,
+          "hit_rate_pct": 50.2218,
+          "fm_vs_rfc": 163,
+          "fm_vs_rfc_pct_all": 0.0661,
+          "fm_vs_rfc_pct_hits_lost": 0.1315,
+          "fm_vs_oracle": 960,
+          "fm_vs_oracle_pct_all": 0.3893,
+          "fm_vs_oracle_pct_hits_lost": 0.7694
+        },
+        "per_task_rfc": {
+          "hits": 123976,
+          "hit_rate_pct": 50.2741,
+          "fm_vs_rfc": 0,
+          "fm_vs_rfc_pct_all": 0.0,
+          "fm_vs_rfc_pct_hits_lost": 0.0,
+          "fm_vs_oracle": 797,
+          "fm_vs_oracle_pct_all": 0.3232,
+          "fm_vs_oracle_pct_hits_lost": 0.6388
+        },
+        "ideal_per_file": {
+          "hits": 124773,
+          "hit_rate_pct": 50.5973,
+          "fm_vs_rfc": 0,
+          "fm_vs_rfc_pct_all": 0.0,
+          "fm_vs_rfc_pct_hits_lost": 0.0,
+          "fm_vs_oracle": 0,
+          "fm_vs_oracle_pct_all": 0.0,
+          "fm_vs_oracle_pct_hits_lost": 0.0
+        }
+      },
+      "by_type": {
+        "build": {
+          "runs": 110970,
+          "whole_hits": 52564,
+          "rfc_hits": 54469,
+          "oracle_hits": 54818,
+          "whole_fm_vs_rfc": 1905,
+          "whole_fm_vs_oracle": 2254,
+          "per_pkg_task_root_hits": 54430,
+          "per_pkg_task_root_fm_vs_rfc": 47
+        },
+        "lint": {
+          "runs": 2466,
+          "whole_hits": 256,
+          "rfc_hits": 269,
+          "oracle_hits": 273,
+          "whole_fm_vs_rfc": 13,
+          "whole_fm_vs_oracle": 17,
+          "per_pkg_task_root_hits": 257,
+          "per_pkg_task_root_fm_vs_rfc": 12
+        },
+        "test": {
+          "runs": 49320,
+          "whole_hits": 24090,
+          "rfc_hits": 25133,
+          "oracle_hits": 25320,
+          "whole_fm_vs_rfc": 1043,
+          "whole_fm_vs_oracle": 1230,
+          "per_pkg_task_root_hits": 25103,
+          "per_pkg_task_root_fm_vs_rfc": 30
+        },
+        "typecheck": {
+          "runs": 83844,
+          "whole_hits": 42366,
+          "rfc_hits": 44105,
+          "oracle_hits": 44362,
+          "whole_fm_vs_rfc": 1739,
+          "whole_fm_vs_oracle": 1996,
+          "per_pkg_task_root_hits": 44057,
+          "per_pkg_task_root_fm_vs_rfc": 74
+        }
+      },
+      "by_pkg": {
+        "platform/packages/security-scanner": {
+          "runs": 7398,
+          "whole_hits": 6687,
+          "rfc_hits": 7028,
+          "whole_fm_vs_rfc": 341,
+          "pct_all": 4.6094,
+          "pct_hits_lost": 4.852
+        },
+        "packages/deploy-core": {
+          "runs": 7398,
+          "whole_hits": 6448,
+          "rfc_hits": 6766,
+          "whole_fm_vs_rfc": 318,
+          "pct_all": 4.2985,
+          "pct_hits_lost": 4.7
+        },
+        "packages/create-void": {
+          "runs": 7398,
+          "whole_hits": 6491,
+          "rfc_hits": 6794,
+          "whole_fm_vs_rfc": 303,
+          "pct_all": 4.0957,
+          "pct_hits_lost": 4.4598
+        },
+        "packages/deploy-cloudflare": {
+          "runs": 7398,
+          "whole_hits": 6225,
+          "rfc_hits": 6511,
+          "whole_fm_vs_rfc": 286,
+          "pct_all": 3.8659,
+          "pct_hits_lost": 4.3926
+        },
+        "packages/edge": {
+          "runs": 7398,
+          "whole_hits": 6410,
+          "rfc_hits": 6694,
+          "whole_fm_vs_rfc": 284,
+          "pct_all": 3.8389,
+          "pct_hits_lost": 4.2426
+        },
+        "packages/isr": {
+          "runs": 7398,
+          "whole_hits": 6376,
+          "rfc_hits": 6654,
+          "whole_fm_vs_rfc": 278,
+          "pct_all": 3.7578,
+          "pct_hits_lost": 4.1779
+        },
+        "packages/platform": {
+          "runs": 7398,
+          "whole_hits": 6029,
+          "rfc_hits": 6279,
+          "whole_fm_vs_rfc": 250,
+          "pct_all": 3.3793,
+          "pct_hits_lost": 3.9815
+        },
+        "platform/packages/tail": {
+          "runs": 4932,
+          "whole_hits": 4367,
+          "rfc_hits": 4586,
+          "whole_fm_vs_rfc": 219,
+          "pct_all": 4.4404,
+          "pct_hits_lost": 4.7754
+        },
+        "packages/react": {
+          "runs": 7398,
+          "whole_hits": 2833,
+          "rfc_hits": 2938,
+          "whole_fm_vs_rfc": 105,
+          "pct_all": 1.4193,
+          "pct_hits_lost": 3.5739
+        },
+        "packages/solid": {
+          "runs": 7398,
+          "whole_hits": 2851,
+          "rfc_hits": 2956,
+          "whole_fm_vs_rfc": 105,
+          "pct_all": 1.4193,
+          "pct_hits_lost": 3.5521
+        },
+        "packages/vue": {
+          "runs": 7398,
+          "whole_hits": 2862,
+          "rfc_hits": 2967,
+          "whole_fm_vs_rfc": 105,
+          "pct_all": 1.4193,
+          "pct_hits_lost": 3.5389
+        },
+        "packages/svelte": {
+          "runs": 7398,
+          "whole_hits": 2867,
+          "rfc_hits": 2969,
+          "whole_fm_vs_rfc": 102,
+          "pct_all": 1.3788,
+          "pct_hits_lost": 3.4355
+        },
+        "packages/void": {
+          "runs": 7398,
+          "whole_hits": 2508,
+          "rfc_hits": 2606,
+          "whole_fm_vs_rfc": 98,
+          "pct_all": 1.3247,
+          "pct_hits_lost": 3.7606
+        },
+        "packages/md": {
+          "runs": 7398,
+          "whole_hits": 2880,
+          "rfc_hits": 2977,
+          "whole_fm_vs_rfc": 97,
+          "pct_all": 1.3112,
+          "pct_hits_lost": 3.2583
+        },
+        "playground/http-errors": {
+          "runs": 4932,
+          "whole_hits": 1983,
+          "rfc_hits": 2051,
+          "whole_fm_vs_rfc": 68,
+          "pct_all": 1.3788,
+          "pct_hits_lost": 3.3155
+        },
+        "playground/image-gen": {
+          "runs": 4932,
+          "whole_hits": 1981,
+          "rfc_hits": 2049,
+          "whole_fm_vs_rfc": 68,
+          "pct_all": 1.3788,
+          "pct_hits_lost": 3.3187
+        },
+        "playground/kitchen-sink": {
+          "runs": 4932,
+          "whole_hits": 1999,
+          "rfc_hits": 2067,
+          "whole_fm_vs_rfc": 68,
+          "pct_all": 1.3788,
+          "pct_hits_lost": 3.2898
+        },
+        "playground/mysql-test": {
+          "runs": 4932,
+          "whole_hits": 2024,
+          "rfc_hits": 2092,
+          "whole_fm_vs_rfc": 68,
+          "pct_all": 1.3788,
+          "pct_hits_lost": 3.2505
+        },
+        "playground/pg-api-test": {
+          "runs": 4932,
+          "whole_hits": 2024,
+          "rfc_hits": 2092,
+          "whole_fm_vs_rfc": 68,
+          "pct_all": 1.3788,
+          "pct_hits_lost": 3.2505
+        },
+        "playground/pg-test": {
+          "runs": 4932,
+          "whole_hits": 1977,
+          "rfc_hits": 2045,
+          "whole_fm_vs_rfc": 68,
+          "pct_all": 1.3788,
+          "pct_hits_lost": 3.3252
+        },
+        "playground/react-pages": {
+          "runs": 4932,
+          "whole_hits": 1977,
+          "rfc_hits": 2045,
+          "whole_fm_vs_rfc": 68,
+          "pct_all": 1.3788,
+          "pct_hits_lost": 3.3252
+        },
+        "playground/server-auth-errors": {
+          "runs": 4932,
+          "whole_hits": 1981,
+          "rfc_hits": 2049,
+          "whole_fm_vs_rfc": 68,
+          "pct_all": 1.3788,
+          "pct_hits_lost": 3.3187
+        },
+        "playground/solid-pages": {
+          "runs": 4932,
+          "whole_hits": 1987,
+          "rfc_hits": 2055,
+          "whole_fm_vs_rfc": 68,
+          "pct_all": 1.3788,
+          "pct_hits_lost": 3.309
+        },
+        "playground/spa": {
+          "runs": 4932,
+          "whole_hits": 2020,
+          "rfc_hits": 2088,
+          "whole_fm_vs_rfc": 68,
+          "pct_all": 1.3788,
+          "pct_hits_lost": 3.2567
+        },
+        "playground/vue-pages": {
+          "runs": 4932,
+          "whole_hits": 1997,
+          "rfc_hits": 2065,
+          "whole_fm_vs_rfc": 68,
+          "pct_all": 1.3788,
+          "pct_hits_lost": 3.293
+        },
+        "playground/websockets": {
+          "runs": 4932,
+          "whole_hits": 1979,
+          "rfc_hits": 2047,
+          "whole_fm_vs_rfc": 68,
+          "pct_all": 1.3788,
+          "pct_hits_lost": 3.3219
+        },
+        "playground/svelte-pages": {
+          "runs": 4932,
+          "whole_hits": 1999,
+          "rfc_hits": 2065,
+          "whole_fm_vs_rfc": 66,
+          "pct_all": 1.3382,
+          "pct_hits_lost": 3.1961
+        },
+        "playground/sveltekit": {
+          "runs": 4932,
+          "whole_hits": 2020,
+          "rfc_hits": 2085,
+          "whole_fm_vs_rfc": 65,
+          "pct_all": 1.3179,
+          "pct_hits_lost": 3.1175
+        },
+        "platform/packages/dashboard": {
+          "runs": 7398,
+          "whole_hits": 1951,
+          "rfc_hits": 2014,
+          "whole_fm_vs_rfc": 63,
+          "pct_all": 0.8516,
+          "pct_hits_lost": 3.1281
+        },
+        "playground/markdown-blog": {
+          "runs": 4932,
+          "whole_hits": 1987,
+          "rfc_hits": 2049,
+          "whole_fm_vs_rfc": 62,
+          "pct_all": 1.2571,
+          "pct_hits_lost": 3.0259
+        },
+        "docs": {
+          "runs": 4932,
+          "whole_hits": 1389,
+          "rfc_hits": 1445,
+          "whole_fm_vs_rfc": 56,
+          "pct_all": 1.1354,
+          "pct_hits_lost": 3.8754
+        },
+        "platform/packages/api": {
+          "runs": 4932,
+          "whole_hits": 1229,
+          "rfc_hits": 1282,
+          "whole_fm_vs_rfc": 53,
+          "pct_all": 1.0746,
+          "pct_hits_lost": 4.1342
+        },
+        "platform/packages/dispatch": {
+          "runs": 4932,
+          "whole_hits": 1232,
+          "rfc_hits": 1281,
+          "whole_fm_vs_rfc": 49,
+          "pct_all": 0.9935,
+          "pct_hits_lost": 3.8251
+        },
+        "platform/packages/email-gateway": {
+          "runs": 4932,
+          "whole_hits": 1250,
+          "rfc_hits": 1299,
+          "whole_fm_vs_rfc": 49,
+          "pct_all": 0.9935,
+          "pct_hits_lost": 3.7721
+        },
+        "platform/packages/proxy": {
+          "runs": 4932,
+          "whole_hits": 1251,
+          "rfc_hits": 1300,
+          "whole_fm_vs_rfc": 49,
+          "pct_all": 0.9935,
+          "pct_hits_lost": 3.7692
+        },
+        "playground/astro": {
+          "runs": 2466,
+          "whole_hits": 1004,
+          "rfc_hits": 1036,
+          "whole_fm_vs_rfc": 32,
+          "pct_all": 1.2976,
+          "pct_hits_lost": 3.0888
+        },
+        "playground/node-app": {
+          "runs": 2466,
+          "whole_hits": 985,
+          "rfc_hits": 1017,
+          "whole_fm_vs_rfc": 32,
+          "pct_all": 1.2976,
+          "pct_hits_lost": 3.1465
+        },
+        "playground/node-static": {
+          "runs": 2466,
+          "whole_hits": 984,
+          "rfc_hits": 1016,
+          "whole_fm_vs_rfc": 32,
+          "pct_all": 1.2976,
+          "pct_hits_lost": 3.1496
+        },
+        "playground/nuxt": {
+          "runs": 2466,
+          "whole_hits": 1002,
+          "rfc_hits": 1034,
+          "whole_fm_vs_rfc": 32,
+          "pct_all": 1.2976,
+          "pct_hits_lost": 3.0948
+        },
+        "playground/react-router": {
+          "runs": 2466,
+          "whole_hits": 1002,
+          "rfc_hits": 1034,
+          "whole_fm_vs_rfc": 32,
+          "pct_all": 1.2976,
+          "pct_hits_lost": 3.0948
+        },
+        "playground/ssr": {
+          "runs": 2466,
+          "whole_hits": 1005,
+          "rfc_hits": 1037,
+          "whole_fm_vs_rfc": 32,
+          "pct_all": 1.2976,
+          "pct_hits_lost": 3.0858
+        },
+        "playground/static-pages": {
+          "runs": 2466,
+          "whole_hits": 994,
+          "rfc_hits": 1026,
+          "whole_fm_vs_rfc": 32,
+          "pct_all": 1.2976,
+          "pct_hits_lost": 3.1189
+        },
+        "playground/tanstack-solid-start": {
+          "runs": 2466,
+          "whole_hits": 1006,
+          "rfc_hits": 1038,
+          "whole_fm_vs_rfc": 32,
+          "pct_all": 1.2976,
+          "pct_hits_lost": 3.0829
+        },
+        "playground/vinext-app": {
+          "runs": 2466,
+          "whole_hits": 1004,
+          "rfc_hits": 1036,
+          "whole_fm_vs_rfc": 32,
+          "pct_all": 1.2976,
+          "pct_hits_lost": 3.0888
+        },
+        "playground/vinext-pages": {
+          "runs": 2466,
+          "whole_hits": 1005,
+          "rfc_hits": 1037,
+          "whole_fm_vs_rfc": 32,
+          "pct_all": 1.2976,
+          "pct_hits_lost": 3.0858
+        },
+        "playground/analog": {
+          "runs": 2466,
+          "whole_hits": 1005,
+          "rfc_hits": 1036,
+          "whole_fm_vs_rfc": 31,
+          "pct_all": 1.2571,
+          "pct_hits_lost": 2.9923
+        },
+        "playground/tanstack-start": {
+          "runs": 2466,
+          "whole_hits": 1004,
+          "rfc_hits": 1035,
+          "whole_fm_vs_rfc": 31,
+          "pct_all": 1.2571,
+          "pct_hits_lost": 2.9952
+        },
+        "playground/named-layouts": {
+          "runs": 2466,
+          "whole_hits": 980,
+          "rfc_hits": 1009,
+          "whole_fm_vs_rfc": 29,
+          "pct_all": 1.176,
+          "pct_hits_lost": 2.8741
+        },
+        "playground/zero-js": {
+          "runs": 2466,
+          "whole_hits": 988,
+          "rfc_hits": 1017,
+          "whole_fm_vs_rfc": 29,
+          "pct_all": 1.176,
+          "pct_hits_lost": 2.8515
+        },
+        "playground/node-static-md": {
+          "runs": 2466,
+          "whole_hits": 981,
+          "rfc_hits": 1009,
+          "whole_fm_vs_rfc": 28,
+          "pct_all": 1.1354,
+          "pct_hits_lost": 2.775
+        },
+        ".": {
+          "runs": 2466,
+          "whole_hits": 256,
+          "rfc_hits": 269,
+          "whole_fm_vs_rfc": 13,
+          "pct_all": 0.5272,
+          "pct_hits_lost": 4.8327
+        }
+      }
+    },
+    "server_file_tasks": {},
+    "lockfile_commits_only": {
+      "total_execs": 14400,
+      "strategies": {
+        "whole_root_lockfile": {
+          "hits": 0,
+          "hit_rate_pct": 0.0,
+          "fm_vs_rfc": 4690,
+          "fm_vs_rfc_pct_all": 32.5694,
+          "fm_vs_rfc_pct_hits_lost": 100.0,
+          "fm_vs_oracle": 5487,
+          "fm_vs_oracle_pct_all": 38.1042,
+          "fm_vs_oracle_pct_hits_lost": 100.0
+        },
+        "whole_installed_lockfile": {
+          "hits": 69,
+          "hit_rate_pct": 0.4792,
+          "fm_vs_rfc": 4621,
+          "fm_vs_rfc_pct_all": 32.0903,
+          "fm_vs_rfc_pct_hits_lost": 98.5288,
+          "fm_vs_oracle": 5418,
+          "fm_vs_oracle_pct_all": 37.625,
+          "fm_vs_oracle_pct_hits_lost": 98.7425
+        },
+        "per_pkg_all_root": {
+          "hits": 4342,
+          "hit_rate_pct": 30.1528,
+          "fm_vs_rfc": 348,
+          "fm_vs_rfc_pct_all": 2.4167,
+          "fm_vs_rfc_pct_hits_lost": 7.42,
+          "fm_vs_oracle": 1145,
+          "fm_vs_oracle_pct_all": 7.9514,
+          "fm_vs_oracle_pct_hits_lost": 20.8675
+        },
+        "per_pkg_task_root": {
+          "hits": 4561,
+          "hit_rate_pct": 31.6736,
+          "fm_vs_rfc": 163,
+          "fm_vs_rfc_pct_all": 1.1319,
+          "fm_vs_rfc_pct_hits_lost": 3.4755,
+          "fm_vs_oracle": 960,
+          "fm_vs_oracle_pct_all": 6.6667,
+          "fm_vs_oracle_pct_hits_lost": 17.4959
+        },
+        "per_task_rfc": {
+          "hits": 4690,
+          "hit_rate_pct": 32.5694,
+          "fm_vs_rfc": 0,
+          "fm_vs_rfc_pct_all": 0.0,
+          "fm_vs_rfc_pct_hits_lost": 0.0,
+          "fm_vs_oracle": 797,
+          "fm_vs_oracle_pct_all": 5.5347,
+          "fm_vs_oracle_pct_hits_lost": 14.5252
+        },
+        "ideal_per_file": {
+          "hits": 5487,
+          "hit_rate_pct": 38.1042,
+          "fm_vs_rfc": 0,
+          "fm_vs_rfc_pct_all": 0.0,
+          "fm_vs_rfc_pct_hits_lost": 0.0,
+          "fm_vs_oracle": 0,
+          "fm_vs_oracle_pct_all": 0.0,
+          "fm_vs_oracle_pct_hits_lost": 0.0
+        }
+      },
+      "by_type": {
+        "build": {
+          "runs": 6480,
+          "whole_hits": 0,
+          "rfc_hits": 1904,
+          "oracle_hits": 2253,
+          "whole_fm_vs_rfc": 1904,
+          "whole_fm_vs_oracle": 2253,
+          "per_pkg_task_root_hits": 1865,
+          "per_pkg_task_root_fm_vs_rfc": 47
+        },
+        "lint": {
+          "runs": 144,
+          "whole_hits": 0,
+          "rfc_hits": 13,
+          "oracle_hits": 17,
+          "whole_fm_vs_rfc": 13,
+          "whole_fm_vs_oracle": 17,
+          "per_pkg_task_root_hits": 1,
+          "per_pkg_task_root_fm_vs_rfc": 12
+        },
+        "test": {
+          "runs": 2880,
+          "whole_hits": 0,
+          "rfc_hits": 1035,
+          "oracle_hits": 1222,
+          "whole_fm_vs_rfc": 1035,
+          "whole_fm_vs_oracle": 1222,
+          "per_pkg_task_root_hits": 1005,
+          "per_pkg_task_root_fm_vs_rfc": 30
+        },
+        "typecheck": {
+          "runs": 4896,
+          "whole_hits": 0,
+          "rfc_hits": 1738,
+          "oracle_hits": 1995,
+          "whole_fm_vs_rfc": 1738,
+          "whole_fm_vs_oracle": 1995,
+          "per_pkg_task_root_hits": 1690,
+          "per_pkg_task_root_fm_vs_rfc": 74
+        }
+      },
+      "by_pkg": {
+        "platform/packages/security-scanner": {
+          "runs": 432,
+          "whole_hits": 0,
+          "rfc_hits": 340,
+          "whole_fm_vs_rfc": 340,
+          "pct_all": 78.7037,
+          "pct_hits_lost": 100.0
+        },
+        "packages/deploy-core": {
+          "runs": 432,
+          "whole_hits": 0,
+          "rfc_hits": 317,
+          "whole_fm_vs_rfc": 317,
+          "pct_all": 73.3796,
+          "pct_hits_lost": 100.0
+        },
+        "packages/create-void": {
+          "runs": 432,
+          "whole_hits": 0,
+          "rfc_hits": 302,
+          "whole_fm_vs_rfc": 302,
+          "pct_all": 69.9074,
+          "pct_hits_lost": 100.0
+        },
+        "packages/edge": {
+          "runs": 432,
+          "whole_hits": 0,
+          "rfc_hits": 283,
+          "whole_fm_vs_rfc": 283,
+          "pct_all": 65.5093,
+          "pct_hits_lost": 100.0
+        },
+        "packages/deploy-cloudflare": {
+          "runs": 432,
+          "whole_hits": 0,
+          "rfc_hits": 282,
+          "whole_fm_vs_rfc": 282,
+          "pct_all": 65.2778,
+          "pct_hits_lost": 100.0
+        },
+        "packages/isr": {
+          "runs": 432,
+          "whole_hits": 0,
+          "rfc_hits": 277,
+          "whole_fm_vs_rfc": 277,
+          "pct_all": 64.1204,
+          "pct_hits_lost": 100.0
+        },
+        "packages/platform": {
+          "runs": 432,
+          "whole_hits": 0,
+          "rfc_hits": 250,
+          "whole_fm_vs_rfc": 250,
+          "pct_all": 57.8704,
+          "pct_hits_lost": 100.0
+        },
+        "platform/packages/tail": {
+          "runs": 288,
+          "whole_hits": 0,
+          "rfc_hits": 218,
+          "whole_fm_vs_rfc": 218,
+          "pct_all": 75.6944,
+          "pct_hits_lost": 100.0
+        },
+        "packages/react": {
+          "runs": 432,
+          "whole_hits": 0,
+          "rfc_hits": 105,
+          "whole_fm_vs_rfc": 105,
+          "pct_all": 24.3056,
+          "pct_hits_lost": 100.0
+        },
+        "packages/solid": {
+          "runs": 432,
+          "whole_hits": 0,
+          "rfc_hits": 105,
+          "whole_fm_vs_rfc": 105,
+          "pct_all": 24.3056,
+          "pct_hits_lost": 100.0
+        },
+        "packages/vue": {
+          "runs": 432,
+          "whole_hits": 0,
+          "rfc_hits": 105,
+          "whole_fm_vs_rfc": 105,
+          "pct_all": 24.3056,
+          "pct_hits_lost": 100.0
+        },
+        "packages/svelte": {
+          "runs": 432,
+          "whole_hits": 0,
+          "rfc_hits": 102,
+          "whole_fm_vs_rfc": 102,
+          "pct_all": 23.6111,
+          "pct_hits_lost": 100.0
+        },
+        "packages/void": {
+          "runs": 432,
+          "whole_hits": 0,
+          "rfc_hits": 98,
+          "whole_fm_vs_rfc": 98,
+          "pct_all": 22.6852,
+          "pct_hits_lost": 100.0
+        },
+        "packages/md": {
+          "runs": 432,
+          "whole_hits": 0,
+          "rfc_hits": 97,
+          "whole_fm_vs_rfc": 97,
+          "pct_all": 22.4537,
+          "pct_hits_lost": 100.0
+        },
+        "playground/http-errors": {
+          "runs": 288,
+          "whole_hits": 0,
+          "rfc_hits": 68,
+          "whole_fm_vs_rfc": 68,
+          "pct_all": 23.6111,
+          "pct_hits_lost": 100.0
+        },
+        "playground/image-gen": {
+          "runs": 288,
+          "whole_hits": 0,
+          "rfc_hits": 68,
+          "whole_fm_vs_rfc": 68,
+          "pct_all": 23.6111,
+          "pct_hits_lost": 100.0
+        },
+        "playground/kitchen-sink": {
+          "runs": 288,
+          "whole_hits": 0,
+          "rfc_hits": 68,
+          "whole_fm_vs_rfc": 68,
+          "pct_all": 23.6111,
+          "pct_hits_lost": 100.0
+        },
+        "playground/mysql-test": {
+          "runs": 288,
+          "whole_hits": 0,
+          "rfc_hits": 68,
+          "whole_fm_vs_rfc": 68,
+          "pct_all": 23.6111,
+          "pct_hits_lost": 100.0
+        },
+        "playground/pg-api-test": {
+          "runs": 288,
+          "whole_hits": 0,
+          "rfc_hits": 68,
+          "whole_fm_vs_rfc": 68,
+          "pct_all": 23.6111,
+          "pct_hits_lost": 100.0
+        },
+        "playground/pg-test": {
+          "runs": 288,
+          "whole_hits": 0,
+          "rfc_hits": 68,
+          "whole_fm_vs_rfc": 68,
+          "pct_all": 23.6111,
+          "pct_hits_lost": 100.0
+        },
+        "playground/react-pages": {
+          "runs": 288,
+          "whole_hits": 0,
+          "rfc_hits": 68,
+          "whole_fm_vs_rfc": 68,
+          "pct_all": 23.6111,
+          "pct_hits_lost": 100.0
+        },
+        "playground/server-auth-errors": {
+          "runs": 288,
+          "whole_hits": 0,
+          "rfc_hits": 68,
+          "whole_fm_vs_rfc": 68,
+          "pct_all": 23.6111,
+          "pct_hits_lost": 100.0
+        },
+        "playground/solid-pages": {
+          "runs": 288,
+          "whole_hits": 0,
+          "rfc_hits": 68,
+          "whole_fm_vs_rfc": 68,
+          "pct_all": 23.6111,
+          "pct_hits_lost": 100.0
+        },
+        "playground/spa": {
+          "runs": 288,
+          "whole_hits": 0,
+          "rfc_hits": 68,
+          "whole_fm_vs_rfc": 68,
+          "pct_all": 23.6111,
+          "pct_hits_lost": 100.0
+        },
+        "playground/vue-pages": {
+          "runs": 288,
+          "whole_hits": 0,
+          "rfc_hits": 68,
+          "whole_fm_vs_rfc": 68,
+          "pct_all": 23.6111,
+          "pct_hits_lost": 100.0
+        },
+        "playground/websockets": {
+          "runs": 288,
+          "whole_hits": 0,
+          "rfc_hits": 68,
+          "whole_fm_vs_rfc": 68,
+          "pct_all": 23.6111,
+          "pct_hits_lost": 100.0
+        },
+        "playground/svelte-pages": {
+          "runs": 288,
+          "whole_hits": 0,
+          "rfc_hits": 66,
+          "whole_fm_vs_rfc": 66,
+          "pct_all": 22.9167,
+          "pct_hits_lost": 100.0
+        },
+        "playground/sveltekit": {
+          "runs": 288,
+          "whole_hits": 0,
+          "rfc_hits": 65,
+          "whole_fm_vs_rfc": 65,
+          "pct_all": 22.5694,
+          "pct_hits_lost": 100.0
+        },
+        "platform/packages/dashboard": {
+          "runs": 432,
+          "whole_hits": 0,
+          "rfc_hits": 63,
+          "whole_fm_vs_rfc": 63,
+          "pct_all": 14.5833,
+          "pct_hits_lost": 100.0
+        },
+        "playground/markdown-blog": {
+          "runs": 288,
+          "whole_hits": 0,
+          "rfc_hits": 62,
+          "whole_fm_vs_rfc": 62,
+          "pct_all": 21.5278,
+          "pct_hits_lost": 100.0
+        },
+        "docs": {
+          "runs": 288,
+          "whole_hits": 0,
+          "rfc_hits": 56,
+          "whole_fm_vs_rfc": 56,
+          "pct_all": 19.4444,
+          "pct_hits_lost": 100.0
+        },
+        "platform/packages/api": {
+          "runs": 288,
+          "whole_hits": 0,
+          "rfc_hits": 53,
+          "whole_fm_vs_rfc": 53,
+          "pct_all": 18.4028,
+          "pct_hits_lost": 100.0
+        },
+        "platform/packages/dispatch": {
+          "runs": 288,
+          "whole_hits": 0,
+          "rfc_hits": 49,
+          "whole_fm_vs_rfc": 49,
+          "pct_all": 17.0139,
+          "pct_hits_lost": 100.0
+        },
+        "platform/packages/email-gateway": {
+          "runs": 288,
+          "whole_hits": 0,
+          "rfc_hits": 49,
+          "whole_fm_vs_rfc": 49,
+          "pct_all": 17.0139,
+          "pct_hits_lost": 100.0
+        },
+        "platform/packages/proxy": {
+          "runs": 288,
+          "whole_hits": 0,
+          "rfc_hits": 49,
+          "whole_fm_vs_rfc": 49,
+          "pct_all": 17.0139,
+          "pct_hits_lost": 100.0
+        },
+        "playground/astro": {
+          "runs": 144,
+          "whole_hits": 0,
+          "rfc_hits": 32,
+          "whole_fm_vs_rfc": 32,
+          "pct_all": 22.2222,
+          "pct_hits_lost": 100.0
+        },
+        "playground/node-app": {
+          "runs": 144,
+          "whole_hits": 0,
+          "rfc_hits": 32,
+          "whole_fm_vs_rfc": 32,
+          "pct_all": 22.2222,
+          "pct_hits_lost": 100.0
+        },
+        "playground/node-static": {
+          "runs": 144,
+          "whole_hits": 0,
+          "rfc_hits": 32,
+          "whole_fm_vs_rfc": 32,
+          "pct_all": 22.2222,
+          "pct_hits_lost": 100.0
+        },
+        "playground/nuxt": {
+          "runs": 144,
+          "whole_hits": 0,
+          "rfc_hits": 32,
+          "whole_fm_vs_rfc": 32,
+          "pct_all": 22.2222,
+          "pct_hits_lost": 100.0
+        },
+        "playground/react-router": {
+          "runs": 144,
+          "whole_hits": 0,
+          "rfc_hits": 32,
+          "whole_fm_vs_rfc": 32,
+          "pct_all": 22.2222,
+          "pct_hits_lost": 100.0
+        },
+        "playground/ssr": {
+          "runs": 144,
+          "whole_hits": 0,
+          "rfc_hits": 32,
+          "whole_fm_vs_rfc": 32,
+          "pct_all": 22.2222,
+          "pct_hits_lost": 100.0
+        },
+        "playground/static-pages": {
+          "runs": 144,
+          "whole_hits": 0,
+          "rfc_hits": 32,
+          "whole_fm_vs_rfc": 32,
+          "pct_all": 22.2222,
+          "pct_hits_lost": 100.0
+        },
+        "playground/tanstack-solid-start": {
+          "runs": 144,
+          "whole_hits": 0,
+          "rfc_hits": 32,
+          "whole_fm_vs_rfc": 32,
+          "pct_all": 22.2222,
+          "pct_hits_lost": 100.0
+        },
+        "playground/vinext-app": {
+          "runs": 144,
+          "whole_hits": 0,
+          "rfc_hits": 32,
+          "whole_fm_vs_rfc": 32,
+          "pct_all": 22.2222,
+          "pct_hits_lost": 100.0
+        },
+        "playground/vinext-pages": {
+          "runs": 144,
+          "whole_hits": 0,
+          "rfc_hits": 32,
+          "whole_fm_vs_rfc": 32,
+          "pct_all": 22.2222,
+          "pct_hits_lost": 100.0
+        },
+        "playground/analog": {
+          "runs": 144,
+          "whole_hits": 0,
+          "rfc_hits": 31,
+          "whole_fm_vs_rfc": 31,
+          "pct_all": 21.5278,
+          "pct_hits_lost": 100.0
+        },
+        "playground/tanstack-start": {
+          "runs": 144,
+          "whole_hits": 0,
+          "rfc_hits": 31,
+          "whole_fm_vs_rfc": 31,
+          "pct_all": 21.5278,
+          "pct_hits_lost": 100.0
+        },
+        "playground/named-layouts": {
+          "runs": 144,
+          "whole_hits": 0,
+          "rfc_hits": 29,
+          "whole_fm_vs_rfc": 29,
+          "pct_all": 20.1389,
+          "pct_hits_lost": 100.0
+        },
+        "playground/zero-js": {
+          "runs": 144,
+          "whole_hits": 0,
+          "rfc_hits": 29,
+          "whole_fm_vs_rfc": 29,
+          "pct_all": 20.1389,
+          "pct_hits_lost": 100.0
+        },
+        "playground/node-static-md": {
+          "runs": 144,
+          "whole_hits": 0,
+          "rfc_hits": 28,
+          "whole_fm_vs_rfc": 28,
+          "pct_all": 19.4444,
+          "pct_hits_lost": 100.0
+        },
+        ".": {
+          "runs": 144,
+          "whole_hits": 0,
+          "rfc_hits": 13,
+          "whole_fm_vs_rfc": 13,
+          "pct_all": 9.0278,
+          "pct_hits_lost": 100.0
+        }
+      }
+    },
+    "recent_30d": {
+      "total_execs": 71200,
+      "strategies": {
+        "whole_root_lockfile": {
+          "hits": 32729,
+          "hit_rate_pct": 45.9677,
+          "fm_vs_rfc": 1269,
+          "fm_vs_rfc_pct_all": 1.7823,
+          "fm_vs_rfc_pct_hits_lost": 3.7326,
+          "fm_vs_oracle": 1702,
+          "fm_vs_oracle_pct_all": 2.3904,
+          "fm_vs_oracle_pct_hits_lost": 4.9432
+        },
+        "whole_installed_lockfile": {
+          "hits": 32798,
+          "hit_rate_pct": 46.0646,
+          "fm_vs_rfc": 1200,
+          "fm_vs_rfc_pct_all": 1.6854,
+          "fm_vs_rfc_pct_hits_lost": 3.5296,
+          "fm_vs_oracle": 1633,
+          "fm_vs_oracle_pct_all": 2.2935,
+          "fm_vs_oracle_pct_hits_lost": 4.7428
+        },
+        "per_pkg_all_root": {
+          "hits": 33883,
+          "hit_rate_pct": 47.5885,
+          "fm_vs_rfc": 115,
+          "fm_vs_rfc_pct_all": 0.1615,
+          "fm_vs_rfc_pct_hits_lost": 0.3383,
+          "fm_vs_oracle": 548,
+          "fm_vs_oracle_pct_all": 0.7697,
+          "fm_vs_oracle_pct_hits_lost": 1.5916
+        },
+        "per_pkg_task_root": {
+          "hits": 33998,
+          "hit_rate_pct": 47.75,
+          "fm_vs_rfc": 34,
+          "fm_vs_rfc_pct_all": 0.0478,
+          "fm_vs_rfc_pct_hits_lost": 0.1,
+          "fm_vs_oracle": 467,
+          "fm_vs_oracle_pct_all": 0.6559,
+          "fm_vs_oracle_pct_hits_lost": 1.3563
+        },
+        "per_task_rfc": {
+          "hits": 33998,
+          "hit_rate_pct": 47.75,
+          "fm_vs_rfc": 0,
+          "fm_vs_rfc_pct_all": 0.0,
+          "fm_vs_rfc_pct_hits_lost": 0.0,
+          "fm_vs_oracle": 433,
+          "fm_vs_oracle_pct_all": 0.6081,
+          "fm_vs_oracle_pct_hits_lost": 1.2576
+        },
+        "ideal_per_file": {
+          "hits": 34431,
+          "hit_rate_pct": 48.3581,
+          "fm_vs_rfc": 0,
+          "fm_vs_rfc_pct_all": 0.0,
+          "fm_vs_rfc_pct_hits_lost": 0.0,
+          "fm_vs_oracle": 0,
+          "fm_vs_oracle_pct_all": 0.0,
+          "fm_vs_oracle_pct_hits_lost": 0.0
+        }
+      },
+      "by_type": {
+        "build": {
+          "runs": 32040,
+          "whole_hits": 15131,
+          "rfc_hits": 15629,
+          "oracle_hits": 15824,
+          "whole_fm_vs_rfc": 498,
+          "whole_fm_vs_oracle": 693,
+          "per_pkg_task_root_hits": 15634,
+          "per_pkg_task_root_fm_vs_rfc": 3
+        },
+        "lint": {
+          "runs": 712,
+          "whole_hits": 76,
+          "rfc_hits": 83,
+          "oracle_hits": 86,
+          "whole_fm_vs_rfc": 7,
+          "whole_fm_vs_oracle": 10,
+          "per_pkg_task_root_hits": 77,
+          "per_pkg_task_root_fm_vs_rfc": 6
+        },
+        "test": {
+          "runs": 14240,
+          "whole_hits": 5389,
+          "rfc_hits": 5661,
+          "oracle_hits": 5761,
+          "whole_fm_vs_rfc": 272,
+          "whole_fm_vs_oracle": 372,
+          "per_pkg_task_root_hits": 5655,
+          "per_pkg_task_root_fm_vs_rfc": 6
+        },
+        "typecheck": {
+          "runs": 24208,
+          "whole_hits": 12133,
+          "rfc_hits": 12625,
+          "oracle_hits": 12760,
+          "whole_fm_vs_rfc": 492,
+          "whole_fm_vs_oracle": 627,
+          "per_pkg_task_root_hits": 12632,
+          "per_pkg_task_root_fm_vs_rfc": 19
+        }
+      },
+      "by_pkg": {
+        "platform/packages/security-scanner": {
+          "runs": 2136,
+          "whole_hits": 1787,
+          "rfc_hits": 1882,
+          "whole_fm_vs_rfc": 95,
+          "pct_all": 4.4476,
+          "pct_hits_lost": 5.0478
+        },
+        "packages/deploy-core": {
+          "runs": 2136,
+          "whole_hits": 1706,
+          "rfc_hits": 1793,
+          "whole_fm_vs_rfc": 87,
+          "pct_all": 4.073,
+          "pct_hits_lost": 4.8522
+        },
+        "packages/create-void": {
+          "runs": 2136,
+          "whole_hits": 1746,
+          "rfc_hits": 1832,
+          "whole_fm_vs_rfc": 86,
+          "pct_all": 4.0262,
+          "pct_hits_lost": 4.6943
+        },
+        "packages/deploy-cloudflare": {
+          "runs": 2136,
+          "whole_hits": 1659,
+          "rfc_hits": 1737,
+          "whole_fm_vs_rfc": 78,
+          "pct_all": 3.6517,
+          "pct_hits_lost": 4.4905
+        },
+        "packages/edge": {
+          "runs": 2136,
+          "whole_hits": 1678,
+          "rfc_hits": 1753,
+          "whole_fm_vs_rfc": 75,
+          "pct_all": 3.5112,
+          "pct_hits_lost": 4.2784
+        },
+        "packages/isr": {
+          "runs": 2136,
+          "whole_hits": 1668,
+          "rfc_hits": 1741,
+          "whole_fm_vs_rfc": 73,
+          "pct_all": 3.4176,
+          "pct_hits_lost": 4.193
+        },
+        "packages/platform": {
+          "runs": 2136,
+          "whole_hits": 1617,
+          "rfc_hits": 1688,
+          "whole_fm_vs_rfc": 71,
+          "pct_all": 3.324,
+          "pct_hits_lost": 4.2062
+        },
+        "platform/packages/tail": {
+          "runs": 1424,
+          "whole_hits": 1134,
+          "rfc_hits": 1198,
+          "whole_fm_vs_rfc": 64,
+          "pct_all": 4.4944,
+          "pct_hits_lost": 5.3422
+        },
+        "packages/react": {
+          "runs": 2136,
+          "whole_hits": 765,
+          "rfc_hits": 793,
+          "whole_fm_vs_rfc": 28,
+          "pct_all": 1.3109,
+          "pct_hits_lost": 3.5309
+        },
+        "packages/solid": {
+          "runs": 2136,
+          "whole_hits": 766,
+          "rfc_hits": 794,
+          "whole_fm_vs_rfc": 28,
+          "pct_all": 1.3109,
+          "pct_hits_lost": 3.5264
+        },
+        "packages/vue": {
+          "runs": 2136,
+          "whole_hits": 762,
+          "rfc_hits": 790,
+          "whole_fm_vs_rfc": 28,
+          "pct_all": 1.3109,
+          "pct_hits_lost": 3.5443
+        },
+        "packages/svelte": {
+          "runs": 2136,
+          "whole_hits": 767,
+          "rfc_hits": 792,
+          "whole_fm_vs_rfc": 25,
+          "pct_all": 1.1704,
+          "pct_hits_lost": 3.1566
+        },
+        "packages/void": {
+          "runs": 2136,
+          "whole_hits": 699,
+          "rfc_hits": 724,
+          "whole_fm_vs_rfc": 25,
+          "pct_all": 1.1704,
+          "pct_hits_lost": 3.453
+        },
+        "platform/packages/dashboard": {
+          "runs": 2136,
+          "whole_hits": 528,
+          "rfc_hits": 553,
+          "whole_fm_vs_rfc": 25,
+          "pct_all": 1.1704,
+          "pct_hits_lost": 4.5208
+        },
+        "packages/md": {
+          "runs": 2136,
+          "whole_hits": 770,
+          "rfc_hits": 793,
+          "whole_fm_vs_rfc": 23,
+          "pct_all": 1.0768,
+          "pct_hits_lost": 2.9004
+        },
+        "playground/http-errors": {
+          "runs": 1424,
+          "whole_hits": 577,
+          "rfc_hits": 595,
+          "whole_fm_vs_rfc": 18,
+          "pct_all": 1.264,
+          "pct_hits_lost": 3.0252
+        },
+        "playground/image-gen": {
+          "runs": 1424,
+          "whole_hits": 575,
+          "rfc_hits": 593,
+          "whole_fm_vs_rfc": 18,
+          "pct_all": 1.264,
+          "pct_hits_lost": 3.0354
+        },
+        "playground/kitchen-sink": {
+          "runs": 1424,
+          "whole_hits": 575,
+          "rfc_hits": 593,
+          "whole_fm_vs_rfc": 18,
+          "pct_all": 1.264,
+          "pct_hits_lost": 3.0354
+        },
+        "playground/mysql-test": {
+          "runs": 1424,
+          "whole_hits": 581,
+          "rfc_hits": 599,
+          "whole_fm_vs_rfc": 18,
+          "pct_all": 1.264,
+          "pct_hits_lost": 3.005
+        },
+        "playground/pg-api-test": {
+          "runs": 1424,
+          "whole_hits": 581,
+          "rfc_hits": 599,
+          "whole_fm_vs_rfc": 18,
+          "pct_all": 1.264,
+          "pct_hits_lost": 3.005
+        },
+        "playground/pg-test": {
+          "runs": 1424,
+          "whole_hits": 573,
+          "rfc_hits": 591,
+          "whole_fm_vs_rfc": 18,
+          "pct_all": 1.264,
+          "pct_hits_lost": 3.0457
+        },
+        "playground/react-pages": {
+          "runs": 1424,
+          "whole_hits": 573,
+          "rfc_hits": 591,
+          "whole_fm_vs_rfc": 18,
+          "pct_all": 1.264,
+          "pct_hits_lost": 3.0457
+        },
+        "playground/server-auth-errors": {
+          "runs": 1424,
+          "whole_hits": 575,
+          "rfc_hits": 593,
+          "whole_fm_vs_rfc": 18,
+          "pct_all": 1.264,
+          "pct_hits_lost": 3.0354
+        },
+        "playground/solid-pages": {
+          "runs": 1424,
+          "whole_hits": 573,
+          "rfc_hits": 591,
+          "whole_fm_vs_rfc": 18,
+          "pct_all": 1.264,
+          "pct_hits_lost": 3.0457
+        },
+        "playground/spa": {
+          "runs": 1424,
+          "whole_hits": 579,
+          "rfc_hits": 597,
+          "whole_fm_vs_rfc": 18,
+          "pct_all": 1.264,
+          "pct_hits_lost": 3.0151
+        },
+        "playground/sveltekit": {
+          "runs": 1424,
+          "whole_hits": 581,
+          "rfc_hits": 599,
+          "whole_fm_vs_rfc": 18,
+          "pct_all": 1.264,
+          "pct_hits_lost": 3.005
+        },
+        "playground/vue-pages": {
+          "runs": 1424,
+          "whole_hits": 573,
+          "rfc_hits": 591,
+          "whole_fm_vs_rfc": 18,
+          "pct_all": 1.264,
+          "pct_hits_lost": 3.0457
+        },
+        "playground/websockets": {
+          "runs": 1424,
+          "whole_hits": 575,
+          "rfc_hits": 593,
+          "whole_fm_vs_rfc": 18,
+          "pct_all": 1.264,
+          "pct_hits_lost": 3.0354
+        },
+        "playground/svelte-pages": {
+          "runs": 1424,
+          "whole_hits": 575,
+          "rfc_hits": 591,
+          "whole_fm_vs_rfc": 16,
+          "pct_all": 1.1236,
+          "pct_hits_lost": 2.7073
+        },
+        "platform/packages/api": {
+          "runs": 1424,
+          "whole_hits": 310,
+          "rfc_hits": 326,
+          "whole_fm_vs_rfc": 16,
+          "pct_all": 1.1236,
+          "pct_hits_lost": 4.908
+        },
+        "platform/packages/dispatch": {
+          "runs": 1424,
+          "whole_hits": 308,
+          "rfc_hits": 324,
+          "whole_fm_vs_rfc": 16,
+          "pct_all": 1.1236,
+          "pct_hits_lost": 4.9383
+        },
+        "playground/markdown-blog": {
+          "runs": 1424,
+          "whole_hits": 573,
+          "rfc_hits": 587,
+          "whole_fm_vs_rfc": 14,
+          "pct_all": 0.9831,
+          "pct_hits_lost": 2.385
+        },
+        "platform/packages/email-gateway": {
+          "runs": 1424,
+          "whole_hits": 315,
+          "rfc_hits": 329,
+          "whole_fm_vs_rfc": 14,
+          "pct_all": 0.9831,
+          "pct_hits_lost": 4.2553
+        },
+        "platform/packages/proxy": {
+          "runs": 1424,
+          "whole_hits": 315,
+          "rfc_hits": 329,
+          "whole_fm_vs_rfc": 14,
+          "pct_all": 0.9831,
+          "pct_hits_lost": 4.2553
+        },
+        "docs": {
+          "runs": 1424,
+          "whole_hits": 401,
+          "rfc_hits": 414,
+          "whole_fm_vs_rfc": 13,
+          "pct_all": 0.9129,
+          "pct_hits_lost": 3.1401
+        },
+        "playground/analog": {
+          "runs": 712,
+          "whole_hits": 289,
+          "rfc_hits": 297,
+          "whole_fm_vs_rfc": 8,
+          "pct_all": 1.1236,
+          "pct_hits_lost": 2.6936
+        },
+        "playground/astro": {
+          "runs": 712,
+          "whole_hits": 289,
+          "rfc_hits": 297,
+          "whole_fm_vs_rfc": 8,
+          "pct_all": 1.1236,
+          "pct_hits_lost": 2.6936
+        },
+        "playground/node-app": {
+          "runs": 712,
+          "whole_hits": 287,
+          "rfc_hits": 295,
+          "whole_fm_vs_rfc": 8,
+          "pct_all": 1.1236,
+          "pct_hits_lost": 2.7119
+        },
+        "playground/node-static": {
+          "runs": 712,
+          "whole_hits": 286,
+          "rfc_hits": 294,
+          "whole_fm_vs_rfc": 8,
+          "pct_all": 1.1236,
+          "pct_hits_lost": 2.7211
+        },
+        "playground/nuxt": {
+          "runs": 712,
+          "whole_hits": 289,
+          "rfc_hits": 297,
+          "whole_fm_vs_rfc": 8,
+          "pct_all": 1.1236,
+          "pct_hits_lost": 2.6936
+        },
+        "playground/react-router": {
+          "runs": 712,
+          "whole_hits": 286,
+          "rfc_hits": 294,
+          "whole_fm_vs_rfc": 8,
+          "pct_all": 1.1236,
+          "pct_hits_lost": 2.7211
+        },
+        "playground/ssr": {
+          "runs": 712,
+          "whole_hits": 289,
+          "rfc_hits": 297,
+          "whole_fm_vs_rfc": 8,
+          "pct_all": 1.1236,
+          "pct_hits_lost": 2.6936
+        },
+        "playground/static-pages": {
+          "runs": 712,
+          "whole_hits": 286,
+          "rfc_hits": 294,
+          "whole_fm_vs_rfc": 8,
+          "pct_all": 1.1236,
+          "pct_hits_lost": 2.7211
+        },
+        "playground/tanstack-solid-start": {
+          "runs": 712,
+          "whole_hits": 289,
+          "rfc_hits": 297,
+          "whole_fm_vs_rfc": 8,
+          "pct_all": 1.1236,
+          "pct_hits_lost": 2.6936
+        },
+        "playground/tanstack-start": {
+          "runs": 712,
+          "whole_hits": 288,
+          "rfc_hits": 296,
+          "whole_fm_vs_rfc": 8,
+          "pct_all": 1.1236,
+          "pct_hits_lost": 2.7027
+        },
+        "playground/vinext-app": {
+          "runs": 712,
+          "whole_hits": 289,
+          "rfc_hits": 297,
+          "whole_fm_vs_rfc": 8,
+          "pct_all": 1.1236,
+          "pct_hits_lost": 2.6936
+        },
+        "playground/vinext-pages": {
+          "runs": 712,
+          "whole_hits": 289,
+          "rfc_hits": 297,
+          "whole_fm_vs_rfc": 8,
+          "pct_all": 1.1236,
+          "pct_hits_lost": 2.6936
+        },
+        ".": {
+          "runs": 712,
+          "whole_hits": 76,
+          "rfc_hits": 83,
+          "whole_fm_vs_rfc": 7,
+          "pct_all": 0.9831,
+          "pct_hits_lost": 8.4337
+        },
+        "playground/named-layouts": {
+          "runs": 712,
+          "whole_hits": 286,
+          "rfc_hits": 292,
+          "whole_fm_vs_rfc": 6,
+          "pct_all": 0.8427,
+          "pct_hits_lost": 2.0548
+        },
+        "playground/node-static-md": {
+          "runs": 712,
+          "whole_hits": 286,
+          "rfc_hits": 292,
+          "whole_fm_vs_rfc": 6,
+          "pct_all": 0.8427,
+          "pct_hits_lost": 2.0548
+        },
+        "playground/zero-js": {
+          "runs": 712,
+          "whole_hits": 285,
+          "rfc_hits": 291,
+          "whole_fm_vs_rfc": 6,
+          "pct_all": 0.8427,
+          "pct_hits_lost": 2.0619
+        }
+      }
+    }
+  },
+  "top_spikes": [
+    {
+      "sha": "4cb60ce36d",
+      "date": "2026-11-17",
+      "subject": "Keep Cloudflare builds on compatible Vite plugin betas (#854)",
+      "total_tasks": 100,
+      "rfc_hits": 100,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 100,
+      "false_misses_ci_today": 79
+    },
+    {
+      "sha": "fdd8fd7c08",
+      "date": "2026-10-19",
+      "subject": "Fix Analog TypeScript peer resolution.",
+      "total_tasks": 100,
+      "rfc_hits": 99,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 99,
+      "false_misses_ci_today": 78
+    },
+    {
+      "sha": "a98850d1b7",
+      "date": "2026-10-02",
+      "subject": "Remove the unused Rsbuild playground dependency.",
+      "total_tasks": 100,
+      "rfc_hits": 98,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 98,
+      "false_misses_ci_today": 78
+    },
+    {
+      "sha": "4c5ebb586a",
+      "date": "2026-10-10",
+      "subject": "Dedupe workers-types.",
+      "total_tasks": 100,
+      "rfc_hits": 98,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 98,
+      "false_misses_ci_today": 77
+    },
+    {
+      "sha": "a6f497c7f5",
+      "date": "2026-09-22",
+      "subject": "fix(platform): preserve immutable cached asset responses (#334)",
+      "total_tasks": 100,
+      "rfc_hits": 97,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 97,
+      "false_misses_ci_today": 78
+    },
+    {
+      "sha": "bad563dfde",
+      "date": "2026-10-02",
+      "subject": "Remove the unused deploy-core dependency from platform dispatch",
+      "total_tasks": 100,
+      "rfc_hits": 97,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 97,
+      "false_misses_ci_today": 78
+    },
+    {
+      "sha": "60f9b88270",
+      "date": "2026-11-26",
+      "subject": "Repair the Vite+ lockfile.",
+      "total_tasks": 100,
+      "rfc_hits": 97,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 97,
+      "false_misses_ci_today": 77
+    },
+    {
+      "sha": "0d034dcd02",
+      "date": "2026-09-17",
+      "subject": "chore: Remove unused platform theme components and assets.",
+      "total_tasks": 100,
+      "rfc_hits": 96,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 96,
+      "false_misses_ci_today": 77
+    },
+    {
+      "sha": "b03115048e",
+      "date": "2026-09-17",
+      "subject": "refactor: Move dashboard UI into its consuming package.",
+      "total_tasks": 100,
+      "rfc_hits": 96,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 96,
+      "false_misses_ci_today": 77
+    },
+    {
+      "sha": "5041d782c3",
+      "date": "2026-10-02",
+      "subject": "Remove the unused docs minifier dependency.",
+      "total_tasks": 100,
+      "rfc_hits": 96,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 96,
+      "false_misses_ci_today": 77
+    },
+    {
+      "sha": "1bf20be0bb",
+      "date": "2026-10-12",
+      "subject": "Remove Tailwind from the dashboard frontend.",
+      "total_tasks": 100,
+      "rfc_hits": 96,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 96,
+      "false_misses_ci_today": 77
+    },
+    {
+      "sha": "ca45c0c7b8",
+      "date": "2026-10-12",
+      "subject": "Replace Base UI with Astryx in the dashboard.",
+      "total_tasks": 100,
+      "rfc_hits": 96,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 96,
+      "false_misses_ci_today": 77
+    },
+    {
+      "sha": "7e11a93e4a",
+      "date": "2026-10-12",
+      "subject": "Use Astryx buttons and stacks in the dashboard.",
+      "total_tasks": 100,
+      "rfc_hits": 96,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 96,
+      "false_misses_ci_today": 77
+    },
+    {
+      "sha": "045a1bee90",
+      "date": "2026-10-12",
+      "subject": "Bundle dashboard icons locally.",
+      "total_tasks": 100,
+      "rfc_hits": 96,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 96,
+      "false_misses_ci_today": 77
+    },
+    {
+      "sha": "23ddc6e353",
+      "date": "2026-10-14",
+      "subject": "Fix docs Vue dependency and verify the docs build in CI",
+      "total_tasks": 100,
+      "rfc_hits": 96,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 96,
+      "false_misses_ci_today": 77
+    },
+    {
+      "sha": "e3de3913c5",
+      "date": "2026-11-10",
+      "subject": "docs: generate an llms.txt index for the docs site (#770)",
+      "total_tasks": 100,
+      "rfc_hits": 96,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 96,
+      "false_misses_ci_today": 77
+    },
+    {
+      "sha": "b105af5beb",
+      "date": "2026-11-11",
+      "subject": " docs: update vitepress-plugin-group-icons to 1.8.2 and use the vp icon for Vite+ tabs (#786)",
+      "total_tasks": 100,
+      "rfc_hits": 96,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 96,
+      "false_misses_ci_today": 77
+    },
+    {
+      "sha": "2c986aa27e",
+      "date": "2026-12-02",
+      "subject": "Docs/theme 5.1.1 void variant (#998)",
+      "total_tasks": 100,
+      "rfc_hits": 96,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 96,
+      "false_misses_ci_today": 77
+    },
+    {
+      "sha": "c31cdbbd66",
+      "date": "2026-11-13",
+      "subject": "Move inbound email routing into the gateway.",
+      "total_tasks": 100,
+      "rfc_hits": 95,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 95,
+      "false_misses_ci_today": 77
+    },
+    {
+      "sha": "f6911ca89a",
+      "date": "2026-11-30",
+      "subject": "fix(svelte): publish types for the root export (#973)",
+      "total_tasks": 100,
+      "rfc_hits": 94,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 94,
+      "false_misses_ci_today": 75
+    },
+    {
+      "sha": "1ffa73452d",
+      "date": "2026-12-04",
+      "subject": "Drop unused proxy and create-void dependencies.",
+      "total_tasks": 100,
+      "rfc_hits": 92,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 92,
+      "false_misses_ci_today": 75
+    },
+    {
+      "sha": "775d7b5552",
+      "date": "2026-09-18",
+      "subject": "fix(ci): Restore OIDC dependency resolution metadata.",
+      "total_tasks": 100,
+      "rfc_hits": 89,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 89,
+      "false_misses_ci_today": 73
+    },
+    {
+      "sha": "47d303c299",
+      "date": "2026-09-14",
+      "subject": "Read the health-check token from the keychain like the CLI does. (#322)",
+      "total_tasks": 100,
+      "rfc_hits": 88,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 88,
+      "false_misses_ci_today": 73
+    },
+    {
+      "sha": "1467989b30",
+      "date": "2026-09-18",
+      "subject": "Add a validated OIDC login adapter for platform providers.",
+      "total_tasks": 100,
+      "rfc_hits": 88,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 88,
+      "false_misses_ci_today": 73
+    },
+    {
+      "sha": "93e1c5aee1",
+      "date": "2026-09-28",
+      "subject": "Add admin sidebar icons and account menu",
+      "total_tasks": 100,
+      "rfc_hits": 88,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 88,
+      "false_misses_ci_today": 73
+    }
+  ],
+  "zero_or_low_spikes": [
+    {
+      "sha": "d1c4010e34",
+      "date": "2026-11-25",
+      "subject": "Update Vite+ and pnpm.",
+      "total_tasks": 100,
+      "rfc_hits": 0,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 0,
+      "false_misses_ci_today": 0
+    },
+    {
+      "sha": "adcc22b3f7",
+      "date": "2026-12-01",
+      "subject": "Update deps.",
+      "total_tasks": 100,
+      "rfc_hits": 0,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 0,
+      "false_misses_ci_today": 0
+    },
+    {
+      "sha": "ce683b8f31",
+      "date": "2026-12-04",
+      "subject": "Update deps.",
+      "total_tasks": 100,
+      "rfc_hits": 0,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 0,
+      "false_misses_ci_today": 0
+    },
+    {
+      "sha": "0142fa035d",
+      "date": "2026-12-08",
+      "subject": "Update deps.",
+      "total_tasks": 100,
+      "rfc_hits": 0,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 0,
+      "false_misses_ci_today": 0
+    },
+    {
+      "sha": "cb8403c11b",
+      "date": "2026-12-10",
+      "subject": "feat(void): cache fingerprinted CSS, fonts, and other assets as immutable (#1106)",
+      "total_tasks": 100,
+      "rfc_hits": 0,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 0,
+      "false_misses_ci_today": 0
+    },
+    {
+      "sha": "b49678e57b",
+      "date": "2026-12-13",
+      "subject": "Update deps.",
+      "total_tasks": 100,
+      "rfc_hits": 0,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 0,
+      "false_misses_ci_today": 0
+    },
+    {
+      "sha": "7937843bbc",
+      "date": "2026-11-17",
+      "subject": "Enable workspace typechecking through vp check",
+      "total_tasks": 100,
+      "rfc_hits": 1,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 1,
+      "false_misses_ci_today": 1
+    },
+    {
+      "sha": "6675aa54b4",
+      "date": "2026-10-01",
+      "subject": "Update deps.",
+      "total_tasks": 100,
+      "rfc_hits": 2,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 2,
+      "false_misses_ci_today": 2
+    },
+    {
+      "sha": "ef380c0809",
+      "date": "2026-10-05",
+      "subject": "Update npm packages (#369)",
+      "total_tasks": 100,
+      "rfc_hits": 2,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 2,
+      "false_misses_ci_today": 2
+    },
+    {
+      "sha": "83ee0578af",
+      "date": "2026-10-14",
+      "subject": "Update deps.",
+      "total_tasks": 100,
+      "rfc_hits": 2,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 2,
+      "false_misses_ci_today": 2
+    },
+    {
+      "sha": "b6fd4c5ffa",
+      "date": "2026-10-19",
+      "subject": "Update deps.",
+      "total_tasks": 100,
+      "rfc_hits": 2,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 2,
+      "false_misses_ci_today": 2
+    },
+    {
+      "sha": "2821bf2fb4",
+      "date": "2026-11-09",
+      "subject": "Update deps.",
+      "total_tasks": 100,
+      "rfc_hits": 2,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 2,
+      "false_misses_ci_today": 2
+    },
+    {
+      "sha": "5716a3a06d",
+      "date": "2026-11-12",
+      "subject": "Update deps.",
+      "total_tasks": 100,
+      "rfc_hits": 2,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 2,
+      "false_misses_ci_today": 2
+    },
+    {
+      "sha": "50f2cc842d",
+      "date": "2026-11-17",
+      "subject": "Migrate to Cloudflare Build Output v1.",
+      "total_tasks": 100,
+      "rfc_hits": 2,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 2,
+      "false_misses_ci_today": 2
+    },
+    {
+      "sha": "915ee748e5",
+      "date": "2026-11-17",
+      "subject": "Update deps.",
+      "total_tasks": 100,
+      "rfc_hits": 2,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 2,
+      "false_misses_ci_today": 2
+    }
+  ],
+  "all_lockfile_commit_spikes": [
+    {
+      "sha": "47d303c299",
+      "date": "2026-09-14",
+      "subject": "Read the health-check token from the keychain like the CLI does. (#322)",
+      "total_tasks": 100,
+      "rfc_hits": 88,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 88,
+      "false_misses_ci_today": 73
+    },
+    {
+      "sha": "ccede21dc3",
+      "date": "2026-09-14",
+      "subject": "feat(platform): Define portable deployment manifests.",
+      "total_tasks": 100,
+      "rfc_hits": 20,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 20,
+      "false_misses_ci_today": 13
+    },
+    {
+      "sha": "66330f797b",
+      "date": "2026-09-14",
+      "subject": "feat(platform): Persist resumable local installation state.",
+      "total_tasks": 100,
+      "rfc_hits": 20,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 20,
+      "false_misses_ci_today": 13
+    },
+    {
+      "sha": "ad2305f389",
+      "date": "2026-09-14",
+      "subject": "feat(platform): Package deployable core platform workers.",
+      "total_tasks": 100,
+      "rfc_hits": 20,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 20,
+      "false_misses_ci_today": 13
+    },
+    {
+      "sha": "2bae6708e3",
+      "date": "2026-09-16",
+      "subject": "feat(email): void/email \u2014 outbound, inbound, platform proxy, and own-account setup (#316)",
+      "total_tasks": 100,
+      "rfc_hits": 13,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 13,
+      "false_misses_ci_today": 13
+    },
+    {
+      "sha": "12abaab3f2",
+      "date": "2026-09-16",
+      "subject": "Move usage enforcement into authenticated platform-owned accounting.",
+      "total_tasks": 100,
+      "rfc_hits": 20,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 20,
+      "false_misses_ci_today": 13
+    },
+    {
+      "sha": "46ed180d8e",
+      "date": "2026-09-17",
+      "subject": "fix(cli): Keep interactive menus within terminal bounds.",
+      "total_tasks": 100,
+      "rfc_hits": 23,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 23,
+      "false_misses_ci_today": 15
+    },
+    {
+      "sha": "0d034dcd02",
+      "date": "2026-09-17",
+      "subject": "chore: Remove unused platform theme components and assets.",
+      "total_tasks": 100,
+      "rfc_hits": 96,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 96,
+      "false_misses_ci_today": 77
+    },
+    {
+      "sha": "b03115048e",
+      "date": "2026-09-17",
+      "subject": "refactor: Move dashboard UI into its consuming package.",
+      "total_tasks": 100,
+      "rfc_hits": 96,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 96,
+      "false_misses_ci_today": 77
+    },
+    {
+      "sha": "10fb70bbe6",
+      "date": "2026-09-17",
+      "subject": "chore: Remove unused SDK and platform dependencies.",
+      "total_tasks": 100,
+      "rfc_hits": 23,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 23,
+      "false_misses_ci_today": 15
+    },
+    {
+      "sha": "d25386fbeb",
+      "date": "2026-09-17",
+      "subject": "feat(cli): Support placeholders in masked inputs.",
+      "total_tasks": 100,
+      "rfc_hits": 23,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 23,
+      "false_misses_ci_today": 15
+    },
+    {
+      "sha": "1467989b30",
+      "date": "2026-09-18",
+      "subject": "Add a validated OIDC login adapter for platform providers.",
+      "total_tasks": 100,
+      "rfc_hits": 88,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 88,
+      "false_misses_ci_today": 73
+    },
+    {
+      "sha": "775d7b5552",
+      "date": "2026-09-18",
+      "subject": "fix(ci): Restore OIDC dependency resolution metadata.",
+      "total_tasks": 100,
+      "rfc_hits": 89,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 89,
+      "false_misses_ci_today": 73
+    },
+    {
+      "sha": "09b4887772",
+      "date": "2026-09-19",
+      "subject": "feat(email): align platform email with authoritative gateway design (#331)",
+      "total_tasks": 100,
+      "rfc_hits": 8,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 8,
+      "false_misses_ci_today": 5
+    },
+    {
+      "sha": "a6f497c7f5",
+      "date": "2026-09-22",
+      "subject": "fix(platform): preserve immutable cached asset responses (#334)",
+      "total_tasks": 100,
+      "rfc_hits": 97,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 97,
+      "false_misses_ci_today": 78
+    },
+    {
+      "sha": "d664f480c9",
+      "date": "2026-09-24",
+      "subject": "chore: Update pnpm.",
+      "total_tasks": 100,
+      "rfc_hits": 23,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 23,
+      "false_misses_ci_today": 15
+    },
+    {
+      "sha": "bc75459c9d",
+      "date": "2026-09-24",
+      "subject": "Restore managed Sandboxes with trusted lifecycle control.",
+      "total_tasks": 100,
+      "rfc_hits": 5,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 5,
+      "false_misses_ci_today": 5
+    },
+    {
+      "sha": "df28b3c370",
+      "date": "2026-09-25",
+      "subject": "Render admin overview and lists with Void React pages",
+      "total_tasks": 100,
+      "rfc_hits": 13,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 13,
+      "false_misses_ci_today": 13
+    },
+    {
+      "sha": "1adb27413d",
+      "date": "2026-09-28",
+      "subject": "Add Astryx neutral theme and admin shell",
+      "total_tasks": 100,
+      "rfc_hits": 20,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 20,
+      "false_misses_ci_today": 13
+    },
+    {
+      "sha": "3062ac0b64",
+      "date": "2026-09-28",
+      "subject": "Migrate admin data reads to Fate React adapter",
+      "total_tasks": 100,
+      "rfc_hits": 23,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 23,
+      "false_misses_ci_today": 15
+    },
+    {
+      "sha": "93e1c5aee1",
+      "date": "2026-09-28",
+      "subject": "Add admin sidebar icons and account menu",
+      "total_tasks": 100,
+      "rfc_hits": 88,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 88,
+      "false_misses_ci_today": 73
+    },
+    {
+      "sha": "e1c8457c86",
+      "date": "2026-09-29",
+      "subject": "feat: add typed Void config loading",
+      "total_tasks": 100,
+      "rfc_hits": 23,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 23,
+      "false_misses_ci_today": 15
+    },
+    {
+      "sha": "61af2263c8",
+      "date": "2026-09-29",
+      "subject": "feat: preserve typed config through Cloudflare adapters",
+      "total_tasks": 100,
+      "rfc_hits": 23,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 23,
+      "false_misses_ci_today": 15
+    },
+    {
+      "sha": "bddda27174",
+      "date": "2026-09-29",
+      "subject": "feat: build private cf deployment artifacts",
+      "total_tasks": 100,
+      "rfc_hits": 23,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 23,
+      "false_misses_ci_today": 15
+    },
+    {
+      "sha": "d2ace9d4ed",
+      "date": "2026-09-29",
+      "subject": "feat: replace remaining Wrangler CLI calls with cf",
+      "total_tasks": 100,
+      "rfc_hits": 20,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 20,
+      "false_misses_ci_today": 13
+    },
+    {
+      "sha": "9c8c3a8d9d",
+      "date": "2026-09-29",
+      "subject": "fix: honor HTTP proxies for cf Worker inspection",
+      "total_tasks": 100,
+      "rfc_hits": 23,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 23,
+      "false_misses_ci_today": 15
+    },
+    {
+      "sha": "6825f8e7d2",
+      "date": "2026-09-29",
+      "subject": "fix: use released Void CLI for docs deploys",
+      "total_tasks": 100,
+      "rfc_hits": 69,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 69,
+      "false_misses_ci_today": 49
+    },
+    {
+      "sha": "b464879078",
+      "date": "2026-09-30",
+      "subject": "chore: add cf docs support (#346)",
+      "total_tasks": 100,
+      "rfc_hits": 3,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 3,
+      "false_misses_ci_today": 3
+    },
+    {
+      "sha": "8b3b13b2ad",
+      "date": "2026-10-01",
+      "subject": "fix(void): preserve MIME types in versioned asset uploads",
+      "total_tasks": 100,
+      "rfc_hits": 23,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 23,
+      "false_misses_ci_today": 15
+    },
+    {
+      "sha": "3c16cc9100",
+      "date": "2026-09-30",
+      "subject": "Use one encrypted Cloudflare authentication profile",
+      "total_tasks": 100,
+      "rfc_hits": 23,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 23,
+      "false_misses_ci_today": 15
+    },
+    {
+      "sha": "6675aa54b4",
+      "date": "2026-10-01",
+      "subject": "Update deps.",
+      "total_tasks": 100,
+      "rfc_hits": 2,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 2,
+      "false_misses_ci_today": 2
+    },
+    {
+      "sha": "6df6dd0d74",
+      "date": "2026-10-01",
+      "subject": "Migrate to `@cloudflare/sandbox` v1.0.",
+      "total_tasks": 100,
+      "rfc_hits": 5,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 5,
+      "false_misses_ci_today": 5
+    },
+    {
+      "sha": "2df00dead1",
+      "date": "2026-10-01",
+      "subject": "Avoid redundant Cloudflare migration subprocesses.",
+      "total_tasks": 100,
+      "rfc_hits": 23,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 23,
+      "false_misses_ci_today": 15
+    },
+    {
+      "sha": "0a8ef7b84e",
+      "date": "2026-10-01",
+      "subject": "feat(platform): add project Zero Trust protection (#335)",
+      "total_tasks": 100,
+      "rfc_hits": 14,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 14,
+      "false_misses_ci_today": 9
+    },
+    {
+      "sha": "bad563dfde",
+      "date": "2026-10-02",
+      "subject": "Remove the unused deploy-core dependency from platform dispatch",
+      "total_tasks": 100,
+      "rfc_hits": 97,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 97,
+      "false_misses_ci_today": 78
+    },
+    {
+      "sha": "e0bc053ead",
+      "date": "2026-10-02",
+      "subject": "Add configurable installation plans.",
+      "total_tasks": 100,
+      "rfc_hits": 20,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 20,
+      "false_misses_ci_today": 13
+    },
+    {
+      "sha": "5041d782c3",
+      "date": "2026-10-02",
+      "subject": "Remove the unused docs minifier dependency.",
+      "total_tasks": 100,
+      "rfc_hits": 96,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 96,
+      "false_misses_ci_today": 77
+    },
+    {
+      "sha": "a98850d1b7",
+      "date": "2026-10-02",
+      "subject": "Remove the unused Rsbuild playground dependency.",
+      "total_tasks": 100,
+      "rfc_hits": 98,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 98,
+      "false_misses_ci_today": 78
+    },
+    {
+      "sha": "e98a96ffec",
+      "date": "2026-10-02",
+      "subject": "feat(ai)!: require explicit usage-limit handling",
+      "total_tasks": 100,
+      "rfc_hits": 14,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 14,
+      "false_misses_ci_today": 9
+    },
+    {
+      "sha": "395634a0e1",
+      "date": "2026-10-03",
+      "subject": "Vendor the shared Vite+ prompts build for Void CLIs",
+      "total_tasks": 100,
+      "rfc_hits": 13,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 13,
+      "false_misses_ci_today": 13
+    },
+    {
+      "sha": "01ba521877",
+      "date": "2026-10-03",
+      "subject": "Use the official Vite+ prompts package name for the vendor workspace",
+      "total_tasks": 100,
+      "rfc_hits": 20,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 20,
+      "false_misses_ci_today": 13
+    },
+    {
+      "sha": "b58b7bd2fa",
+      "date": "2026-10-03",
+      "subject": "Migrate Void terminal prompts to the shared Vite+ renderer",
+      "total_tasks": 100,
+      "rfc_hits": 20,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 20,
+      "false_misses_ci_today": 13
+    },
+    {
+      "sha": "d40e2ca222",
+      "date": "2026-10-05",
+      "subject": "Update deps.",
+      "total_tasks": 100,
+      "rfc_hits": 3,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 3,
+      "false_misses_ci_today": 3
+    },
+    {
+      "sha": "b114084516",
+      "date": "2026-10-05",
+      "subject": "Support SvelteKit v3.",
+      "total_tasks": 100,
+      "rfc_hits": 15,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 15,
+      "false_misses_ci_today": 15
+    },
+    {
+      "sha": "ef380c0809",
+      "date": "2026-10-05",
+      "subject": "Update npm packages (#369)",
+      "total_tasks": 100,
+      "rfc_hits": 2,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 2,
+      "false_misses_ci_today": 2
+    },
+    {
+      "sha": "a089d01eed",
+      "date": "2026-10-05",
+      "subject": "Share record validation across packages",
+      "total_tasks": 100,
+      "rfc_hits": 8,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 8,
+      "false_misses_ci_today": 5
+    },
+    {
+      "sha": "f0bf5bc198",
+      "date": "2026-10-07",
+      "subject": "Use official Vite+ prompts with temporary spacing patch",
+      "total_tasks": 100,
+      "rfc_hits": 13,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 13,
+      "false_misses_ci_today": 13
+    },
+    {
+      "sha": "91dea5e212",
+      "date": "2026-10-08",
+      "subject": "Align Cloudflare dependencies to deduplicate Worker runtimes",
+      "total_tasks": 100,
+      "rfc_hits": 23,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 23,
+      "false_misses_ci_today": 15
+    },
+    {
+      "sha": "a76befea13",
+      "date": "2026-10-08",
+      "subject": "Do not lock transitive deps at exact versions.",
+      "total_tasks": 100,
+      "rfc_hits": 20,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 20,
+      "false_misses_ci_today": 13
+    },
+    {
+      "sha": "db83a63ad1",
+      "date": "2026-10-08",
+      "subject": "Get rid of slop from Slopus who decided to use Acorn.",
+      "total_tasks": 100,
+      "rfc_hits": 23,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 23,
+      "false_misses_ci_today": 15
+    },
+    {
+      "sha": "5c22cecb69",
+      "date": "2026-10-08",
+      "subject": "refactor(void): replace es-module-lexer with Vite parsing",
+      "total_tasks": 100,
+      "rfc_hits": 23,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 23,
+      "false_misses_ci_today": 15
+    },
+    {
+      "sha": "c999c59ae7",
+      "date": "2026-10-08",
+      "subject": "refactor(void): replace undici with native fetch and proxy support",
+      "total_tasks": 100,
+      "rfc_hits": 23,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 23,
+      "false_misses_ci_today": 15
+    },
+    {
+      "sha": "3ae75ac27a",
+      "date": "2026-10-08",
+      "subject": "Unify Void browser sign-in and confirmation screens",
+      "total_tasks": 100,
+      "rfc_hits": 20,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 20,
+      "false_misses_ci_today": 13
+    },
+    {
+      "sha": "51ea046c9d",
+      "date": "2026-10-09",
+      "subject": "Update deps.",
+      "total_tasks": 100,
+      "rfc_hits": 3,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 3,
+      "false_misses_ci_today": 3
+    },
+    {
+      "sha": "b4b974ba0d",
+      "date": "2026-10-09",
+      "subject": "Upgrade Workers types to v5",
+      "total_tasks": 100,
+      "rfc_hits": 14,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 14,
+      "false_misses_ci_today": 8
+    },
+    {
+      "sha": "b4efa5e4bd",
+      "date": "2026-10-10",
+      "subject": "Update cf to 1.0.0-beta.14",
+      "total_tasks": 100,
+      "rfc_hits": 24,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 24,
+      "false_misses_ci_today": 15
+    },
+    {
+      "sha": "4c5ebb586a",
+      "date": "2026-10-10",
+      "subject": "Dedupe workers-types.",
+      "total_tasks": 100,
+      "rfc_hits": 98,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 98,
+      "false_misses_ci_today": 77
+    },
+    {
+      "sha": "899ab89c2f",
+      "date": "2026-10-12",
+      "subject": "chore: remove dead code, slop, over tests and comment noise before open source (#400)",
+      "total_tasks": 100,
+      "rfc_hits": 3,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 3,
+      "false_misses_ci_today": 3
+    },
+    {
+      "sha": "1bf20be0bb",
+      "date": "2026-10-12",
+      "subject": "Remove Tailwind from the dashboard frontend.",
+      "total_tasks": 100,
+      "rfc_hits": 96,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 96,
+      "false_misses_ci_today": 77
+    },
+    {
+      "sha": "ca45c0c7b8",
+      "date": "2026-10-12",
+      "subject": "Replace Base UI with Astryx in the dashboard.",
+      "total_tasks": 100,
+      "rfc_hits": 96,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 96,
+      "false_misses_ci_today": 77
+    },
+    {
+      "sha": "7e11a93e4a",
+      "date": "2026-10-12",
+      "subject": "Use Astryx buttons and stacks in the dashboard.",
+      "total_tasks": 100,
+      "rfc_hits": 96,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 96,
+      "false_misses_ci_today": 77
+    },
+    {
+      "sha": "045a1bee90",
+      "date": "2026-10-12",
+      "subject": "Bundle dashboard icons locally.",
+      "total_tasks": 100,
+      "rfc_hits": 96,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 96,
+      "false_misses_ci_today": 77
+    },
+    {
+      "sha": "6aab28c254",
+      "date": "2026-10-12",
+      "subject": "Make CLI URLs clickable without box borders",
+      "total_tasks": 100,
+      "rfc_hits": 23,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 23,
+      "false_misses_ci_today": 15
+    },
+    {
+      "sha": "dcac31962d",
+      "date": "2026-10-14",
+      "subject": "Update Cloudflare sandbox package.",
+      "total_tasks": 100,
+      "rfc_hits": 23,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 23,
+      "false_misses_ci_today": 15
+    },
+    {
+      "sha": "ca5e6a4c44",
+      "date": "2026-10-14",
+      "subject": "Align Cloudflare toolchain dependencies to reduce install size",
+      "total_tasks": 100,
+      "rfc_hits": 24,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 24,
+      "false_misses_ci_today": 15
+    },
+    {
+      "sha": "83ee0578af",
+      "date": "2026-10-14",
+      "subject": "Update deps.",
+      "total_tasks": 100,
+      "rfc_hits": 2,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 2,
+      "false_misses_ci_today": 2
+    },
+    {
+      "sha": "40cdf431b7",
+      "date": "2026-10-14",
+      "subject": "Highlight dashboard code with Shiki Licht and Dunkel themes",
+      "total_tasks": 100,
+      "rfc_hits": 88,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 88,
+      "false_misses_ci_today": 73
+    },
+    {
+      "sha": "1c4eceb680",
+      "date": "2026-10-14",
+      "subject": "Preserve managed Durable Object storage across deployments",
+      "total_tasks": 100,
+      "rfc_hits": 6,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 6,
+      "false_misses_ci_today": 4
+    },
+    {
+      "sha": "b58300ff84",
+      "date": "2026-10-14",
+      "subject": "fix(void): make PostgreSQL and MySQL void/db work across frameworks, builds and deploys (#413)",
+      "total_tasks": 100,
+      "rfc_hits": 15,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 15,
+      "false_misses_ci_today": 15
+    },
+    {
+      "sha": "0f560c2a35",
+      "date": "2026-10-14",
+      "subject": "Update Deps.",
+      "total_tasks": 100,
+      "rfc_hits": 3,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 3,
+      "false_misses_ci_today": 3
+    },
+    {
+      "sha": "23ddc6e353",
+      "date": "2026-10-14",
+      "subject": "Fix docs Vue dependency and verify the docs build in CI",
+      "total_tasks": 100,
+      "rfc_hits": 96,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 96,
+      "false_misses_ci_today": 77
+    },
+    {
+      "sha": "f8a0672aa9",
+      "date": "2026-10-15",
+      "subject": "Update Vite+ and generated toolchains to 1.2.0",
+      "total_tasks": 100,
+      "rfc_hits": 3,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 3,
+      "false_misses_ci_today": 3
+    },
+    {
+      "sha": "b6fd4c5ffa",
+      "date": "2026-10-19",
+      "subject": "Update deps.",
+      "total_tasks": 100,
+      "rfc_hits": 2,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 2,
+      "false_misses_ci_today": 2
+    },
+    {
+      "sha": "b7948e6af8",
+      "date": "2026-10-19",
+      "subject": "Update better-auth.",
+      "total_tasks": 100,
+      "rfc_hits": 24,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 24,
+      "false_misses_ci_today": 15
+    },
+    {
+      "sha": "fdd8fd7c08",
+      "date": "2026-10-19",
+      "subject": "Fix Analog TypeScript peer resolution.",
+      "total_tasks": 100,
+      "rfc_hits": 99,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 99,
+      "false_misses_ci_today": 78
+    },
+    {
+      "sha": "a466b7aebe",
+      "date": "2026-10-20",
+      "subject": "test(void): cover Markdown-only static builds on the Node target (#493)",
+      "total_tasks": 100,
+      "rfc_hits": 78,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 78,
+      "false_misses_ci_today": 78
+    },
+    {
+      "sha": "b369742a27",
+      "date": "2026-10-20",
+      "subject": "Update deps.",
+      "total_tasks": 100,
+      "rfc_hits": 23,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 23,
+      "false_misses_ci_today": 15
+    },
+    {
+      "sha": "a1f00e6683",
+      "date": "2026-10-27",
+      "subject": "fix(platform): stop large Worker uploads from timing out (#601)",
+      "total_tasks": 100,
+      "rfc_hits": 80,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 80,
+      "false_misses_ci_today": 66
+    },
+    {
+      "sha": "9daa1b6a09",
+      "date": "2026-10-28",
+      "subject": "Preserve package context in cf build output.",
+      "total_tasks": 100,
+      "rfc_hits": 23,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 23,
+      "false_misses_ci_today": 15
+    },
+    {
+      "sha": "04c23bd217",
+      "date": "2026-10-28",
+      "subject": "feat(react): add useForm onSuccess / onError callbacks (#621)",
+      "total_tasks": 100,
+      "rfc_hits": 3,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 3,
+      "false_misses_ci_today": 3
+    },
+    {
+      "sha": "8b26dba9bc",
+      "date": "2026-11-02",
+      "subject": "Upgrade the Cloudflare Vite Plugin.",
+      "total_tasks": 100,
+      "rfc_hits": 9,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 9,
+      "false_misses_ci_today": 5
+    },
+    {
+      "sha": "b2f26bc043",
+      "date": "2026-11-02",
+      "subject": "Update pnpm.",
+      "total_tasks": 100,
+      "rfc_hits": 68,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 68,
+      "false_misses_ci_today": 48
+    },
+    {
+      "sha": "275d4d7c4b",
+      "date": "2026-11-02",
+      "subject": "Update deps.",
+      "total_tasks": 100,
+      "rfc_hits": 3,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 3,
+      "false_misses_ci_today": 3
+    },
+    {
+      "sha": "368ef73141",
+      "date": "2026-11-04",
+      "subject": "fix(md): keep the dev server running on invalid frontmatter (#690)",
+      "total_tasks": 100,
+      "rfc_hits": 23,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 23,
+      "false_misses_ci_today": 15
+    },
+    {
+      "sha": "b5ac3c9a3c",
+      "date": "2026-11-08",
+      "subject": "Support Nitro 3 alongside Nitro 2, closes #465.",
+      "total_tasks": 100,
+      "rfc_hits": 23,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 23,
+      "false_misses_ci_today": 15
+    },
+    {
+      "sha": "a8bed13f33",
+      "date": "2026-11-08",
+      "subject": "Preserve rich values in Pages data, closes #606.",
+      "total_tasks": 100,
+      "rfc_hits": 15,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 15,
+      "false_misses_ci_today": 15
+    },
+    {
+      "sha": "2821bf2fb4",
+      "date": "2026-11-09",
+      "subject": "Update deps.",
+      "total_tasks": 100,
+      "rfc_hits": 2,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 2,
+      "false_misses_ci_today": 2
+    },
+    {
+      "sha": "e3de3913c5",
+      "date": "2026-11-10",
+      "subject": "docs: generate an llms.txt index for the docs site (#770)",
+      "total_tasks": 100,
+      "rfc_hits": 96,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 96,
+      "false_misses_ci_today": 77
+    },
+    {
+      "sha": "b105af5beb",
+      "date": "2026-11-11",
+      "subject": " docs: update vitepress-plugin-group-icons to 1.8.2 and use the vp icon for Vite+ tabs (#786)",
+      "total_tasks": 100,
+      "rfc_hits": 96,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 96,
+      "false_misses_ci_today": 77
+    },
+    {
+      "sha": "cd9de09e85",
+      "date": "2026-11-11",
+      "subject": "chore: upgrade Vite+ to 1.6 and apply `vp migrate` (#781)",
+      "total_tasks": 100,
+      "rfc_hits": 3,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 3,
+      "false_misses_ci_today": 3
+    },
+    {
+      "sha": "5716a3a06d",
+      "date": "2026-11-12",
+      "subject": "Update deps.",
+      "total_tasks": 100,
+      "rfc_hits": 2,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 2,
+      "false_misses_ci_today": 2
+    },
+    {
+      "sha": "bf08a6e412",
+      "date": "2026-11-12",
+      "subject": "ci: cache build:all with the remote task cache (#492)",
+      "total_tasks": 100,
+      "rfc_hits": 13,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 13,
+      "false_misses_ci_today": 13
+    },
+    {
+      "sha": "2c449deae9",
+      "date": "2026-11-13",
+      "subject": "Update fate to 2.0 and use new APIs.",
+      "total_tasks": 100,
+      "rfc_hits": 88,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 88,
+      "false_misses_ci_today": 73
+    },
+    {
+      "sha": "c31cdbbd66",
+      "date": "2026-11-13",
+      "subject": "Move inbound email routing into the gateway.",
+      "total_tasks": 100,
+      "rfc_hits": 95,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 95,
+      "false_misses_ci_today": 77
+    },
+    {
+      "sha": "d74ed2c06e",
+      "date": "2026-11-13",
+      "subject": "feat: add `throwRedirect` option to `requireAuth` (closes #785) (#812)",
+      "total_tasks": 100,
+      "rfc_hits": 23,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 23,
+      "false_misses_ci_today": 15
+    },
+    {
+      "sha": "a3ac67dafc",
+      "date": "2026-11-16",
+      "subject": "fix: preserve app-defined HTTP statuses in responses (#788)",
+      "total_tasks": 100,
+      "rfc_hits": 23,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 23,
+      "false_misses_ci_today": 15
+    },
+    {
+      "sha": "5cd48fd071",
+      "date": "2026-11-16",
+      "subject": "Support R2 location hints, closes #842.",
+      "total_tasks": 100,
+      "rfc_hits": 8,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 8,
+      "false_misses_ci_today": 5
+    },
+    {
+      "sha": "27f197431c",
+      "date": "2026-11-15",
+      "subject": "perf(md): make Markdown compilation 15\u00d7 faster (#847)",
+      "total_tasks": 100,
+      "rfc_hits": 88,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 88,
+      "false_misses_ci_today": 70
+    },
+    {
+      "sha": "4cb60ce36d",
+      "date": "2026-11-17",
+      "subject": "Keep Cloudflare builds on compatible Vite plugin betas (#854)",
+      "total_tasks": 100,
+      "rfc_hits": 100,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 100,
+      "false_misses_ci_today": 79
+    },
+    {
+      "sha": "9a43af65e8",
+      "date": "2026-11-17",
+      "subject": "perf(docs): highlight code with @pierre/highlights (#855)",
+      "total_tasks": 100,
+      "rfc_hits": 70,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 70,
+      "false_misses_ci_today": 70
+    },
+    {
+      "sha": "920a4b513a",
+      "date": "2026-11-17",
+      "subject": "Update deps.",
+      "total_tasks": 100,
+      "rfc_hits": 3,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 3,
+      "false_misses_ci_today": 3
+    },
+    {
+      "sha": "50f2cc842d",
+      "date": "2026-11-17",
+      "subject": "Migrate to Cloudflare Build Output v1.",
+      "total_tasks": 100,
+      "rfc_hits": 2,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 2,
+      "false_misses_ci_today": 2
+    },
+    {
+      "sha": "915ee748e5",
+      "date": "2026-11-17",
+      "subject": "Update deps.",
+      "total_tasks": 100,
+      "rfc_hits": 2,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 2,
+      "false_misses_ci_today": 2
+    },
+    {
+      "sha": "b0a8df0604",
+      "date": "2026-11-17",
+      "subject": "Update deps.",
+      "total_tasks": 100,
+      "rfc_hits": 3,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 3,
+      "false_misses_ci_today": 3
+    },
+    {
+      "sha": "7937843bbc",
+      "date": "2026-11-17",
+      "subject": "Enable workspace typechecking through vp check",
+      "total_tasks": 100,
+      "rfc_hits": 1,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 1,
+      "false_misses_ci_today": 1
+    },
+    {
+      "sha": "a0dab707d3",
+      "date": "2026-11-18",
+      "subject": "Pin deps.",
+      "total_tasks": 100,
+      "rfc_hits": 24,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 24,
+      "false_misses_ci_today": 15
+    },
+    {
+      "sha": "7c2af8e36f",
+      "date": "2026-11-18",
+      "subject": "fix: pre-release audit findings since v1.10.0 (#874)",
+      "total_tasks": 100,
+      "rfc_hits": 23,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 23,
+      "false_misses_ci_today": 15
+    },
+    {
+      "sha": "203971e5e1",
+      "date": "2026-11-19",
+      "subject": "build: type-check with tsrs instead of tsc",
+      "total_tasks": 100,
+      "rfc_hits": 3,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 3,
+      "false_misses_ci_today": 2
+    },
+    {
+      "sha": "ba2508e397",
+      "date": "2026-11-20",
+      "subject": "perf: translate Cloudflare settings in process",
+      "total_tasks": 100,
+      "rfc_hits": 23,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 23,
+      "false_misses_ci_today": 15
+    },
+    {
+      "sha": "37f50446be",
+      "date": "2026-11-24",
+      "subject": "Adopt @cloudflare/oxlint-config with a passing baseline",
+      "total_tasks": 100,
+      "rfc_hits": 15,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 15,
+      "false_misses_ci_today": 15
+    },
+    {
+      "sha": "a3c4721936",
+      "date": "2026-11-25",
+      "subject": "fix(cli): resolve tsconfig aliases in database seeds (#919)",
+      "total_tasks": 100,
+      "rfc_hits": 23,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 23,
+      "false_misses_ci_today": 15
+    },
+    {
+      "sha": "1f8c75b288",
+      "date": "2026-11-25",
+      "subject": "Security audits: AI scans for deploys and a scan-before-public gate (#886)",
+      "total_tasks": 100,
+      "rfc_hits": 11,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 11,
+      "false_misses_ci_today": 11
+    },
+    {
+      "sha": "09519c0836",
+      "date": "2026-11-25",
+      "subject": "Update the Cloudflare toolchain.",
+      "total_tasks": 100,
+      "rfc_hits": 12,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 12,
+      "false_misses_ci_today": 5
+    },
+    {
+      "sha": "d1c4010e34",
+      "date": "2026-11-25",
+      "subject": "Update Vite+ and pnpm.",
+      "total_tasks": 100,
+      "rfc_hits": 0,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 0,
+      "false_misses_ci_today": 0
+    },
+    {
+      "sha": "475faa8bf1",
+      "date": "2026-11-25",
+      "subject": "Update Svelte, SvelteKit, and their Cloudflare adapters.",
+      "total_tasks": 100,
+      "rfc_hits": 3,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 3,
+      "false_misses_ci_today": 3
+    },
+    {
+      "sha": "791c5d2369",
+      "date": "2026-11-25",
+      "subject": "Update PGlite without dropping PostgreSQL compatibility coverage.",
+      "total_tasks": 100,
+      "rfc_hits": 24,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 24,
+      "false_misses_ci_today": 15
+    },
+    {
+      "sha": "0b6c6902d0",
+      "date": "2026-11-25",
+      "subject": "Update Angular and the Analog 2 toolchain.",
+      "total_tasks": 100,
+      "rfc_hits": 3,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 3,
+      "false_misses_ci_today": 3
+    },
+    {
+      "sha": "9c1877f43d",
+      "date": "2026-11-25",
+      "subject": "Update deps.",
+      "total_tasks": 100,
+      "rfc_hits": 3,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 3,
+      "false_misses_ci_today": 3
+    },
+    {
+      "sha": "a9d58d7d4c",
+      "date": "2026-11-25",
+      "subject": "Preserve native asset fallback with Hono compression.",
+      "total_tasks": 100,
+      "rfc_hits": 24,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 24,
+      "false_misses_ci_today": 15
+    },
+    {
+      "sha": "60f9b88270",
+      "date": "2026-11-26",
+      "subject": "Repair the Vite+ lockfile.",
+      "total_tasks": 100,
+      "rfc_hits": 97,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 97,
+      "false_misses_ci_today": 77
+    },
+    {
+      "sha": "ebeaca42a3",
+      "date": "2026-11-30",
+      "subject": "Allow compatible Hono versions, closes #979.",
+      "total_tasks": 100,
+      "rfc_hits": 23,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 23,
+      "false_misses_ci_today": 15
+    },
+    {
+      "sha": "f6911ca89a",
+      "date": "2026-11-30",
+      "subject": "fix(svelte): publish types for the root export (#973)",
+      "total_tasks": 100,
+      "rfc_hits": 94,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 94,
+      "false_misses_ci_today": 75
+    },
+    {
+      "sha": "cb6864d157",
+      "date": "2026-11-30",
+      "subject": "feat(platform): turn on security audits for Void Cloud (#984)",
+      "total_tasks": 100,
+      "rfc_hits": 88,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 88,
+      "false_misses_ci_today": 73
+    },
+    {
+      "sha": "adcc22b3f7",
+      "date": "2026-12-01",
+      "subject": "Update deps.",
+      "total_tasks": 100,
+      "rfc_hits": 0,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 0,
+      "false_misses_ci_today": 0
+    },
+    {
+      "sha": "d39ff81499",
+      "date": "2026-12-01",
+      "subject": "Use the upstream in-process Wrangler config converter.",
+      "total_tasks": 100,
+      "rfc_hits": 23,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 23,
+      "false_misses_ci_today": 15
+    },
+    {
+      "sha": "601ce57fda",
+      "date": "2026-12-01",
+      "subject": "chore: remove the workspace cycle between `void` and `@void/md` (#991)",
+      "total_tasks": 100,
+      "rfc_hits": 23,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 23,
+      "false_misses_ci_today": 15
+    },
+    {
+      "sha": "1c856a2096",
+      "date": "2026-12-02",
+      "subject": "feat(void): add ImageResponse for Open Graph images in void/og (#688)",
+      "total_tasks": 100,
+      "rfc_hits": 5,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 5,
+      "false_misses_ci_today": 5
+    },
+    {
+      "sha": "2c986aa27e",
+      "date": "2026-12-02",
+      "subject": "Docs/theme 5.1.1 void variant (#998)",
+      "total_tasks": 100,
+      "rfc_hits": 96,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 96,
+      "false_misses_ci_today": 77
+    },
+    {
+      "sha": "5676874dba",
+      "date": "2026-12-03",
+      "subject": "Update deps.",
+      "total_tasks": 100,
+      "rfc_hits": 2,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 2,
+      "false_misses_ci_today": 2
+    },
+    {
+      "sha": "ce683b8f31",
+      "date": "2026-12-04",
+      "subject": "Update deps.",
+      "total_tasks": 100,
+      "rfc_hits": 0,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 0,
+      "false_misses_ci_today": 0
+    },
+    {
+      "sha": "1ffa73452d",
+      "date": "2026-12-04",
+      "subject": "Drop unused proxy and create-void dependencies.",
+      "total_tasks": 100,
+      "rfc_hits": 92,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 92,
+      "false_misses_ci_today": 75
+    },
+    {
+      "sha": "ab65ed2b51",
+      "date": "2026-12-07",
+      "subject": "feat: visit analytics (#1067)",
+      "total_tasks": 100,
+      "rfc_hits": 14,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 14,
+      "false_misses_ci_today": 9
+    },
+    {
+      "sha": "556cb47fad",
+      "date": "2026-12-07",
+      "subject": "feat(flags): add `void/flags` backed by Cloudflare Flagship (#1058)",
+      "total_tasks": 100,
+      "rfc_hits": 8,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 8,
+      "false_misses_ci_today": 5
+    },
+    {
+      "sha": "0142fa035d",
+      "date": "2026-12-08",
+      "subject": "Update deps.",
+      "total_tasks": 100,
+      "rfc_hits": 0,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 0,
+      "false_misses_ci_today": 0
+    },
+    {
+      "sha": "3a3e364e49",
+      "date": "2026-12-09",
+      "subject": "feat(framework): support TanStack Start for Solid (#1089)",
+      "total_tasks": 100,
+      "rfc_hits": 15,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 15,
+      "false_misses_ci_today": 15
+    },
+    {
+      "sha": "90258b5961",
+      "date": "2026-12-09",
+      "subject": "Update deps.",
+      "total_tasks": 100,
+      "rfc_hits": 2,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 2,
+      "false_misses_ci_today": 2
+    },
+    {
+      "sha": "eaae977bf6",
+      "date": "2026-12-09",
+      "subject": "Align Cloudflare runtime patches.",
+      "total_tasks": 100,
+      "rfc_hits": 24,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 24,
+      "false_misses_ci_today": 15
+    },
+    {
+      "sha": "cb8403c11b",
+      "date": "2026-12-10",
+      "subject": "feat(void): cache fingerprinted CSS, fonts, and other assets as immutable (#1106)",
+      "total_tasks": 100,
+      "rfc_hits": 0,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 0,
+      "false_misses_ci_today": 0
+    },
+    {
+      "sha": "ab5aa12d2c",
+      "date": "2026-12-10",
+      "subject": "Reuse an empty PostgreSQL snapshot in migration and lock tests.",
+      "total_tasks": 100,
+      "rfc_hits": 49,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 49,
+      "false_misses_ci_today": 49
+    },
+    {
+      "sha": "eb43d2bc7f",
+      "date": "2026-12-10",
+      "subject": "Update deps.",
+      "total_tasks": 100,
+      "rfc_hits": 23,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 23,
+      "false_misses_ci_today": 15
+    },
+    {
+      "sha": "94ad791722",
+      "date": "2026-12-12",
+      "subject": "feat(platform): bind and meter cloudflare.images through a proxy Images entrypoint (#1201)",
+      "total_tasks": 100,
+      "rfc_hits": 8,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 8,
+      "false_misses_ci_today": 5
+    },
+    {
+      "sha": "89ac8a1a0c",
+      "date": "2026-12-13",
+      "subject": "feat(auth): sign in with Cloudflare Access via void/auth/cloudflare-access (#1211)",
+      "total_tasks": 100,
+      "rfc_hits": 23,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 23,
+      "false_misses_ci_today": 15
+    },
+    {
+      "sha": "b49678e57b",
+      "date": "2026-12-13",
+      "subject": "Update deps.",
+      "total_tasks": 100,
+      "rfc_hits": 0,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 0,
+      "false_misses_ci_today": 0
+    },
+    {
+      "sha": "78e2c3dc64",
+      "date": "2026-12-13",
+      "subject": "Update pnpm.",
+      "total_tasks": 100,
+      "rfc_hits": 69,
+      "whole_hits": 0,
+      "false_misses_vs_rfc": 69,
+      "false_misses_ci_today": 49
+    }
+  ]
+}

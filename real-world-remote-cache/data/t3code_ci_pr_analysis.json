@@ -1,0 +1,429 @@
+{
+  "repo": "pingdotgg/t3code",
+  "observed_window_hours": 9.41,
+  "all_runs_count": 1000,
+  "push_runs_in_window": 134,
+  "pr_runs_in_window": 866,
+  "pr_to_main_ratio": 6.463,
+  "mean_runs_per_pr": 2.446,
+  "median_runs_per_pr": 2.0,
+  "p90_runs_per_pr": 5,
+  "fork_pr_runs_pct": 49.08,
+  "lockfile_commits_per_day_91d": 4.901,
+  "warm_min_primary": 1.5,
+  "p_lag_analytical_pct": 0.512,
+  "p_lag_observed_full_pct": 0.231,
+  "p_lag_observed_3m_pct": 0.231,
+  "job_stats": {
+    "Build": {
+      "lock_med_s": 107.0,
+      "lock_mean_s": 107.6,
+      "lock_n": 5,
+      "norm_med_s": 105.0,
+      "norm_mean_s": 105.53333333333333,
+      "norm_n": 15
+    },
+    "Changes": {
+      "lock_med_s": 4.0,
+      "lock_mean_s": 4.0,
+      "lock_n": 5,
+      "norm_med_s": 4.0,
+      "norm_mean_s": 4.4,
+      "norm_n": 15
+    },
+    "Check": {
+      "lock_med_s": 12.0,
+      "lock_mean_s": 11.8,
+      "lock_n": 5,
+      "norm_med_s": 11.0,
+      "norm_mean_s": 10.6,
+      "norm_n": 15
+    },
+    "Lint": {
+      "lock_med_s": 83.0,
+      "lock_mean_s": 83.6,
+      "lock_n": 5,
+      "norm_med_s": 82.0,
+      "norm_mean_s": 82.8,
+      "norm_n": 15
+    },
+    "Mobile Native Static Analysis": {
+      "lock_med_s": 0.0,
+      "lock_mean_s": -0.4,
+      "lock_n": 5,
+      "norm_med_s": 0.0,
+      "norm_mean_s": -0.4666666666666667,
+      "norm_n": 15
+    },
+    "Release Smoke": {
+      "lock_med_s": 37.0,
+      "lock_mean_s": 37.2,
+      "lock_n": 5,
+      "norm_med_s": 32.0,
+      "norm_mean_s": 32.06666666666667,
+      "norm_n": 15
+    },
+    "Rust": {
+      "lock_med_s": 45.0,
+      "lock_mean_s": 46.2,
+      "lock_n": 5,
+      "norm_med_s": 47.0,
+      "norm_mean_s": 47.266666666666666,
+      "norm_n": 15
+    },
+    "Test": {
+      "lock_med_s": 171.0,
+      "lock_mean_s": 170.6,
+      "lock_n": 5,
+      "norm_med_s": 168.0,
+      "norm_mean_s": 168.2,
+      "norm_n": 15
+    },
+    "Test Server 1": {
+      "lock_med_s": 81.0,
+      "lock_mean_s": 73.0,
+      "lock_n": 5,
+      "norm_med_s": 59.0,
+      "norm_mean_s": 57.93333333333333,
+      "norm_n": 15
+    },
+    "Test Server 2": {
+      "lock_med_s": 91.0,
+      "lock_mean_s": 83.6,
+      "lock_n": 5,
+      "norm_med_s": 75.0,
+      "norm_mean_s": 73.93333333333334,
+      "norm_n": 15
+    },
+    "Test Server 3": {
+      "lock_med_s": 92.0,
+      "lock_mean_s": 82.4,
+      "lock_n": 5,
+      "norm_med_s": 48.0,
+      "norm_mean_s": 57.6,
+      "norm_n": 15
+    },
+    "Test Server 4": {
+      "lock_med_s": 94.0,
+      "lock_mean_s": 82.6,
+      "lock_n": 5,
+      "norm_med_s": 75.0,
+      "norm_mean_s": 68.86666666666666,
+      "norm_n": 15
+    },
+    "Test Server 5": {
+      "lock_med_s": 91.0,
+      "lock_mean_s": 80.2,
+      "lock_n": 5,
+      "norm_med_s": 73.0,
+      "norm_mean_s": 72.4,
+      "norm_n": 15
+    },
+    "Test Server 6": {
+      "lock_med_s": 98.0,
+      "lock_mean_s": 84.0,
+      "lock_n": 5,
+      "norm_med_s": 70.0,
+      "norm_mean_s": 68.4,
+      "norm_n": 15
+    },
+    "Test Server 7": {
+      "lock_med_s": 93.0,
+      "lock_mean_s": 79.6,
+      "lock_n": 5,
+      "norm_med_s": 65.0,
+      "norm_mean_s": 68.06666666666666,
+      "norm_n": 15
+    },
+    "Test Server 8": {
+      "lock_med_s": 82.0,
+      "lock_mean_s": 80.0,
+      "lock_n": 5,
+      "norm_med_s": 62.0,
+      "norm_mean_s": 60.13333333333333,
+      "norm_n": 15
+    },
+    "Test Web 1": {
+      "lock_med_s": 85.0,
+      "lock_mean_s": 84.4,
+      "lock_n": 5,
+      "norm_med_s": 80.0,
+      "norm_mean_s": 81.73333333333333,
+      "norm_n": 15
+    },
+    "Test Web 2": {
+      "lock_med_s": 84.0,
+      "lock_mean_s": 83.8,
+      "lock_n": 5,
+      "norm_med_s": 82.0,
+      "norm_mean_s": 82.2,
+      "norm_n": 15
+    }
+  },
+  "step_stats": {
+    "Build :: Build desktop pipeline": {
+      "lock_med_s": 17.0,
+      "norm_med_s": 18.0,
+      "lock_n": 5,
+      "norm_n": 15
+    },
+    "Build :: Checkout": {
+      "lock_med_s": 14.0,
+      "norm_med_s": 14.0,
+      "lock_n": 5,
+      "norm_n": 15
+    },
+    "Check :: Require transfer measurements": {
+      "lock_med_s": 8.0,
+      "norm_med_s": 8.0,
+      "lock_n": 5,
+      "norm_n": 15
+    },
+    "Lint :: Check": {
+      "lock_med_s": 22.0,
+      "norm_med_s": 23.0,
+      "lock_n": 5,
+      "norm_n": 15
+    },
+    "Lint :: Check i18n catalogs": {
+      "lock_med_s": 13.0,
+      "norm_med_s": 15.0,
+      "lock_n": 5,
+      "norm_n": 15
+    },
+    "Lint :: Check unused code": {
+      "lock_med_s": 12.0,
+      "norm_med_s": 14.0,
+      "lock_n": 5,
+      "norm_n": 15
+    },
+    "Lint :: Checkout": {
+      "lock_med_s": 13.0,
+      "norm_med_s": 14.0,
+      "lock_n": 5,
+      "norm_n": 15
+    },
+    "Release Smoke :: Checkout": {
+      "lock_med_s": 14.0,
+      "norm_med_s": 12.0,
+      "lock_n": 5,
+      "norm_n": 15
+    },
+    "Rust :: Checkout": {
+      "lock_med_s": 14.0,
+      "norm_med_s": 14.0,
+      "lock_n": 5,
+      "norm_n": 15
+    },
+    "Rust :: Test Rust crates": {
+      "lock_med_s": 23.0,
+      "norm_med_s": 24.0,
+      "lock_n": 5,
+      "norm_n": 15
+    },
+    "Test :: Checkout": {
+      "lock_med_s": 13.0,
+      "norm_med_s": 13.0,
+      "lock_n": 5,
+      "norm_n": 15
+    },
+    "Test :: Run ./.github/actions/setup-apt-mirrors": {
+      "lock_med_s": 1.0,
+      "norm_med_s": 2.0,
+      "lock_n": 5,
+      "norm_n": 15
+    },
+    "Test :: Setup Vite+": {
+      "lock_med_s": 16.0,
+      "norm_med_s": 12.0,
+      "lock_n": 5,
+      "norm_n": 15
+    },
+    "Test :: Test": {
+      "lock_med_s": 135.0,
+      "norm_med_s": 135.0,
+      "lock_n": 5,
+      "norm_n": 15
+    },
+    "Test Server 1 :: Checkout": {
+      "lock_med_s": 13.0,
+      "norm_med_s": 14.0,
+      "lock_n": 5,
+      "norm_n": 15
+    },
+    "Test Server 1 :: Setup Vite+": {
+      "lock_med_s": 19.0,
+      "norm_med_s": 11.0,
+      "lock_n": 5,
+      "norm_n": 15
+    },
+    "Test Server 1 :: Test": {
+      "lock_med_s": 43.0,
+      "norm_med_s": 27.0,
+      "lock_n": 5,
+      "norm_n": 15
+    },
+    "Test Server 2 :: Checkout": {
+      "lock_med_s": 14.0,
+      "norm_med_s": 13.0,
+      "lock_n": 5,
+      "norm_n": 15
+    },
+    "Test Server 2 :: Setup Vite+": {
+      "lock_med_s": 20.0,
+      "norm_med_s": 12.0,
+      "lock_n": 5,
+      "norm_n": 15
+    },
+    "Test Server 2 :: Test": {
+      "lock_med_s": 52.0,
+      "norm_med_s": 45.0,
+      "lock_n": 5,
+      "norm_n": 15
+    },
+    "Test Server 3 :: Checkout": {
+      "lock_med_s": 14.0,
+      "norm_med_s": 13.0,
+      "lock_n": 5,
+      "norm_n": 15
+    },
+    "Test Server 3 :: Setup Vite+": {
+      "lock_med_s": 20.0,
+      "norm_med_s": 11.0,
+      "lock_n": 5,
+      "norm_n": 15
+    },
+    "Test Server 3 :: Test": {
+      "lock_med_s": 53.0,
+      "norm_med_s": 18.0,
+      "lock_n": 5,
+      "norm_n": 15
+    },
+    "Test Server 4 :: Checkout": {
+      "lock_med_s": 14.0,
+      "norm_med_s": 14.0,
+      "lock_n": 5,
+      "norm_n": 15
+    },
+    "Test Server 4 :: Setup Vite+": {
+      "lock_med_s": 20.0,
+      "norm_med_s": 11.0,
+      "lock_n": 5,
+      "norm_n": 15
+    },
+    "Test Server 4 :: Test": {
+      "lock_med_s": 54.0,
+      "norm_med_s": 40.0,
+      "lock_n": 5,
+      "norm_n": 15
+    },
+    "Test Server 5 :: Checkout": {
+      "lock_med_s": 13.0,
+      "norm_med_s": 13.0,
+      "lock_n": 5,
+      "norm_n": 15
+    },
+    "Test Server 5 :: Setup Vite+": {
+      "lock_med_s": 19.0,
+      "norm_med_s": 12.0,
+      "lock_n": 5,
+      "norm_n": 15
+    },
+    "Test Server 5 :: Test": {
+      "lock_med_s": 53.0,
+      "norm_med_s": 42.0,
+      "lock_n": 5,
+      "norm_n": 15
+    },
+    "Test Server 6 :: Checkout": {
+      "lock_med_s": 14.0,
+      "norm_med_s": 13.0,
+      "lock_n": 5,
+      "norm_n": 15
+    },
+    "Test Server 6 :: Setup Vite+": {
+      "lock_med_s": 19.0,
+      "norm_med_s": 12.0,
+      "lock_n": 5,
+      "norm_n": 15
+    },
+    "Test Server 6 :: Test": {
+      "lock_med_s": 60.0,
+      "norm_med_s": 38.0,
+      "lock_n": 5,
+      "norm_n": 15
+    },
+    "Test Server 7 :: Checkout": {
+      "lock_med_s": 15.0,
+      "norm_med_s": 13.0,
+      "lock_n": 5,
+      "norm_n": 15
+    },
+    "Test Server 7 :: Setup Vite+": {
+      "lock_med_s": 19.0,
+      "norm_med_s": 12.0,
+      "lock_n": 5,
+      "norm_n": 15
+    },
+    "Test Server 7 :: Test": {
+      "lock_med_s": 52.0,
+      "norm_med_s": 33.0,
+      "lock_n": 5,
+      "norm_n": 15
+    },
+    "Test Server 8 :: Checkout": {
+      "lock_med_s": 15.0,
+      "norm_med_s": 13.0,
+      "lock_n": 5,
+      "norm_n": 15
+    },
+    "Test Server 8 :: Setup Vite+": {
+      "lock_med_s": 19.0,
+      "norm_med_s": 12.0,
+      "lock_n": 5,
+      "norm_n": 15
+    },
+    "Test Server 8 :: Test": {
+      "lock_med_s": 41.0,
+      "norm_med_s": 31.0,
+      "lock_n": 5,
+      "norm_n": 15
+    },
+    "Test Web 1 :: Checkout": {
+      "lock_med_s": 13.0,
+      "norm_med_s": 13.0,
+      "lock_n": 5,
+      "norm_n": 15
+    },
+    "Test Web 1 :: Setup Vite+": {
+      "lock_med_s": 15.0,
+      "norm_med_s": 11.0,
+      "lock_n": 5,
+      "norm_n": 15
+    },
+    "Test Web 1 :: Test": {
+      "lock_med_s": 54.0,
+      "norm_med_s": 53.0,
+      "lock_n": 5,
+      "norm_n": 15
+    },
+    "Test Web 2 :: Checkout": {
+      "lock_med_s": 13.0,
+      "norm_med_s": 13.0,
+      "lock_n": 5,
+      "norm_n": 15
+    },
+    "Test Web 2 :: Setup Vite+": {
+      "lock_med_s": 15.0,
+      "norm_med_s": 11.0,
+      "lock_n": 5,
+      "norm_n": 15
+    },
+    "Test Web 2 :: Test": {
+      "lock_med_s": 52.0,
+      "norm_med_s": 54.0,
+      "lock_n": 5,
+      "norm_n": 15
+    }
+  }
+}

@@ -1,0 +1,235 @@
+{
+  "repo": "voidzero-dev/void",
+  "observed_window_hours": 450.3,
+  "all_runs_count": 1000,
+  "push_runs_in_window": 300,
+  "pr_runs_in_window": 700,
+  "pr_to_main_ratio": 2.333,
+  "mean_runs_per_pr": 2.734,
+  "median_runs_per_pr": 2.0,
+  "p90_runs_per_pr": 6,
+  "fork_pr_runs_pct": 26.86,
+  "lockfile_commits_per_day_91d": 1.582,
+  "warm_min_primary": 1.75,
+  "p_lag_analytical_pct": 0.192,
+  "p_lag_observed_full_pct": 0.857,
+  "p_lag_observed_3m_pct": 0.286,
+  "job_stats": {
+    "build and typecheck (ubuntu-latest)": {
+      "lock_med_s": 105.0,
+      "lock_mean_s": 108.83333333333333,
+      "lock_n": 12,
+      "norm_med_s": 72.0,
+      "norm_mean_s": 69.06666666666666,
+      "norm_n": 15
+    },
+    "build and typecheck (windows-latest)": {
+      "lock_med_s": 312.5,
+      "lock_mean_s": 288.9166666666667,
+      "lock_n": 12,
+      "norm_med_s": 217.0,
+      "norm_mean_s": 223.8,
+      "norm_n": 15
+    },
+    "done": {
+      "lock_med_s": 3.0,
+      "lock_mean_s": 3.8333333333333335,
+      "lock_n": 12,
+      "norm_med_s": 3.0,
+      "norm_mean_s": 2.6,
+      "norm_n": 15
+    },
+    "live-e2e": {
+      "lock_med_s": 88.5,
+      "lock_mean_s": 90.66666666666667,
+      "lock_n": 12,
+      "norm_med_s": 63.0,
+      "norm_mean_s": 63.333333333333336,
+      "norm_n": 15
+    },
+    "test (ubuntu-latest, 1/2)": {
+      "lock_med_s": 188.5,
+      "lock_mean_s": 210.0,
+      "lock_n": 12,
+      "norm_med_s": 185.0,
+      "norm_mean_s": 185.53333333333333,
+      "norm_n": 15
+    },
+    "test (ubuntu-latest, 2/2)": {
+      "lock_med_s": 196.5,
+      "lock_mean_s": 199.5,
+      "lock_n": 12,
+      "norm_med_s": 183.0,
+      "norm_mean_s": 184.4,
+      "norm_n": 15
+    },
+    "test (ubuntu-latest, unit)": {
+      "lock_med_s": 168.0,
+      "lock_mean_s": 178.91666666666666,
+      "lock_n": 12,
+      "norm_med_s": 143.0,
+      "norm_mean_s": 145.4,
+      "norm_n": 15
+    },
+    "test (windows-latest, 1/2)": {
+      "lock_med_s": 518.5,
+      "lock_mean_s": 543.25,
+      "lock_n": 4,
+      "norm_med_s": null,
+      "norm_mean_s": null,
+      "norm_n": 0
+    },
+    "test (windows-latest, 1/4)": {
+      "lock_med_s": 498.0,
+      "lock_mean_s": 498.25,
+      "lock_n": 8,
+      "norm_med_s": 461.0,
+      "norm_mean_s": 460.8,
+      "norm_n": 15
+    },
+    "test (windows-latest, 2/2)": {
+      "lock_med_s": 470.5,
+      "lock_mean_s": 459.5,
+      "lock_n": 4,
+      "norm_med_s": null,
+      "norm_mean_s": null,
+      "norm_n": 0
+    },
+    "test (windows-latest, 2/4)": {
+      "lock_med_s": 427.0,
+      "lock_mean_s": 448.375,
+      "lock_n": 8,
+      "norm_med_s": 500.0,
+      "norm_mean_s": 472.46666666666664,
+      "norm_n": 15
+    },
+    "test (windows-latest, 3/4)": {
+      "lock_med_s": 441.5,
+      "lock_mean_s": 432.875,
+      "lock_n": 8,
+      "norm_med_s": 397.0,
+      "norm_mean_s": 401.0,
+      "norm_n": 15
+    },
+    "test (windows-latest, 4/4)": {
+      "lock_med_s": 442.5,
+      "lock_mean_s": 426.125,
+      "lock_n": 8,
+      "norm_med_s": 388.0,
+      "norm_mean_s": 392.6666666666667,
+      "norm_n": 15
+    },
+    "test (windows-latest, unit)": {
+      "lock_med_s": 465.0,
+      "lock_mean_s": 442.9166666666667,
+      "lock_n": 12,
+      "norm_med_s": 386.0,
+      "norm_mean_s": 389.93333333333334,
+      "norm_n": 15
+    }
+  },
+  "step_stats": {
+    "build and typecheck (ubuntu-latest) :: Run vp run --cache build:all": {
+      "lock_med_s": 38.5,
+      "norm_med_s": 31.0,
+      "lock_n": 12,
+      "norm_n": 15
+    },
+    "build and typecheck (ubuntu-latest) :: Run vp run build:docs": {
+      "lock_med_s": 4.5,
+      "norm_med_s": 4.0,
+      "lock_n": 12,
+      "norm_n": 15
+    },
+    "build and typecheck (ubuntu-latest) :: Run vp run check:types": {
+      "lock_med_s": 4.0,
+      "norm_med_s": 3.0,
+      "lock_n": 12,
+      "norm_n": 15
+    },
+    "build and typecheck (windows-latest) :: Run vp run --cache build:all": {
+      "lock_med_s": 121.0,
+      "norm_med_s": 84.0,
+      "lock_n": 12,
+      "norm_n": 15
+    },
+    "build and typecheck (windows-latest) :: Run vp run build:docs": {
+      "lock_med_s": 14.0,
+      "norm_med_s": 14.0,
+      "lock_n": 12,
+      "norm_n": 15
+    },
+    "build and typecheck (windows-latest) :: Run vp run check:types": {
+      "lock_med_s": 15.0,
+      "norm_med_s": 12.0,
+      "lock_n": 12,
+      "norm_n": 15
+    },
+    "live-e2e :: Run vp run build:core": {
+      "lock_med_s": 8.5,
+      "norm_med_s": 7.0,
+      "lock_n": 12,
+      "norm_n": 15
+    },
+    "test (ubuntu-latest, 1/2) :: Run vp run build": {
+      "lock_med_s": 9.0,
+      "norm_med_s": 8.0,
+      "lock_n": 12,
+      "norm_n": 15
+    },
+    "test (ubuntu-latest, 2/2) :: Run vp run build": {
+      "lock_med_s": 10.0,
+      "norm_med_s": 8.0,
+      "lock_n": 12,
+      "norm_n": 15
+    },
+    "test (ubuntu-latest, unit) :: Run vp run build:core": {
+      "lock_med_s": 8.0,
+      "norm_med_s": 7.0,
+      "lock_n": 12,
+      "norm_n": 15
+    },
+    "test (windows-latest, 1/2) :: Run vp run build": {
+      "lock_med_s": 25.0,
+      "norm_med_s": null,
+      "lock_n": 4,
+      "norm_n": 0
+    },
+    "test (windows-latest, 1/4) :: Run vp run build": {
+      "lock_med_s": 24.0,
+      "norm_med_s": 23.0,
+      "lock_n": 8,
+      "norm_n": 15
+    },
+    "test (windows-latest, 2/2) :: Run vp run build": {
+      "lock_med_s": 22.0,
+      "norm_med_s": null,
+      "lock_n": 4,
+      "norm_n": 0
+    },
+    "test (windows-latest, 2/4) :: Run vp run build": {
+      "lock_med_s": 20.0,
+      "norm_med_s": 23.0,
+      "lock_n": 8,
+      "norm_n": 15
+    },
+    "test (windows-latest, 3/4) :: Run vp run build": {
+      "lock_med_s": 24.0,
+      "norm_med_s": 19.0,
+      "lock_n": 8,
+      "norm_n": 15
+    },
+    "test (windows-latest, 4/4) :: Run vp run build": {
+      "lock_med_s": 23.0,
+      "norm_med_s": 19.0,
+      "lock_n": 8,
+      "norm_n": 15
+    },
+    "test (windows-latest, unit) :: Run vp run build:core": {
+      "lock_med_s": 19.5,
+      "norm_med_s": 17.0,
+      "lock_n": 12,
+      "norm_n": 15
+    }
+  }
+}

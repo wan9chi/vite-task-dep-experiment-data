@@ -54,6 +54,16 @@ Captures `node_modules_tree.txt` and `node_modules_state/` (`.pnpm/lock.yaml`, `
   - `lockfile_snapshots_changed_pct`: percentage of individual lockfile snapshots whose identity/dependencies changed.
 - `sample_lockfiles/`: Real-world lockfile samples (`vite-task` 227 KB, `npm/cli` 427 KB, `astro` 882 KB, `nx` 2.1 MB) for parser benchmarking and format inspection.
 
-### 4. `scripts/`
+### 4. `real-world-remote-cache/` — Remote-Cache Workloads of Two Live `vp run` Monorepos
+
+Measurements from two public pnpm v12 monorepos that use `vp run` remote caching in GitHub Actions (`pingdotgg/t3code` and `voidzero-dev/void`), over a 91-day window (`2026-09-14` – `2026-12-14`):
+
+- `data/*_lockfile_anatomy.json`: Every lockfile-modifying first-parent commit on `main`, with changed importers, changed direct/transitive dependencies per importer, and a change category (single package, narrow subset, root toolchain, bulk/automated update, metadata-only).
+- `data/*_github_ci.json`: Sampled GitHub Actions workflow runs (push and pull request), PR metadata, and per-job timing samples.
+- `data/*_ci_pr_analysis.json`: Derived PR/CI statistics (PR-to-main run ratio, runs per PR, fork share, lockfile change rate, cache-lag probabilities).
+- `data/*_simulation.json`: Simulated cache hit/miss outcomes per commit and task under several dependency-fingerprint granularities, including per-lockfile-commit spikes.
+- `scripts/`: The fetch, analysis, and simulation scripts that produced the data (expect local clones of both repositories and a `SCRATCH` environment variable).
+
+### 5. `scripts/`
 
 - `setup_workspaces.py`: Script that generates the base 6 multi-PM monorepo fixtures (`pnpm-isolated`, `pnpm-gvs`, `pnpm-hoisted`, `npm-ws`, `bun-isolated`, `bun-hoisted`).
